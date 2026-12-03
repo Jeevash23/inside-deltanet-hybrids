@@ -1,0 +1,21 @@
+450m passages up to 4 done
+450m passages up to 10 done
+450m passages up to 16 done
+450m passages up to 22 done
+450m A                            {'spaced': 49, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': 1.31, 'margin_comma_last8': 1.35}
+450m B                            {'spaced': 0, 'ordinary': 51, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -6.62, 'margin_comma_last8': -6.93}
+450m B<-A last_group              {'spaced': 132, 'ordinary': 4, 'share_spaced': 0.97, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': -0.73, 'margin_comma_last8': 1.52}
+450m B<-cross last_group          {'spaced': 111, 'ordinary': 2, 'share_spaced': 0.98, 'passages_mostly_spaced': 11, 'passages_with_punct': 11, 'margin_comma_first8': -0.91, 'margin_comma_last8': 1.52}
+450m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 53, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -6.52, 'margin_comma_last8': -6.52}
+450m A<-B last_group              {'spaced': 0, 'ordinary': 50, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -4.51, 'margin_comma_last8': -4.74}
+450m B+D last_group               {'spaced': 109, 'ordinary': 9, 'share_spaced': 0.92, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': -1.33, 'margin_comma_last8': 0.92}
+450m A-D last_group               {'spaced': 0, 'ordinary': 45, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -3.72, 'margin_comma_last8': -3.8}
+450m 'A' ' signature is also typewritten . I think it is the signature of a man who was employed in an office in Leadenhall Street .”\n\n“Very well ,” I said . “I'
+450m 'B' ' signature is typewritten, and the date is in the margin. I have no doubt that the signature is the same as that of Mr. Angel, but I cannot be sure. I'
+450m 'B<-A last_group' ' signature is typewritten , and the date is in the margin . . .”\n\n“Very well ,” I said . “I will read the rest of the advertisement . . .”\n\n“Mr'
+450m 'B<-cross last_group' ' only other thing I can think of is that the steamer was called the ‘Hosmer ’ . . . . . . . . . . . . . . . . . . . .'
+450m 'B<-cross_plain last_group' ' only other thing I can see is that the name of the steamer was ‘The Queen of the Seas.’ I do not know whether that is a clue, but it is a very curiou'
+450m 'A<-B last_group' ' signature is also typewritten, but it is not the same. It is the same as the signature of Mr. Hosmer Angel, but it is not the same. It is the same as'
+450m 'B+D last_group' ' signature is typewritten , and the date is in the margin . . .”\n\nI was about to say that I had never seen a typewritten signature before , but Holmes'
+450m 'A-D last_group' ' signature is also typewritten, but the name is not. The name is written in the same hand as the signature. The signature is written in the same hand '
+450m R30_MODEL_DONE

@@ -1,0 +1,182 @@
+===== olmicro bos [] tok('a') [64] enc('a') [64]
+  single ' “' [1054] decode-> ' “' OK
+  single ' "' [330] decode-> ' "' OK
+  single '’t' [1431] decode-> '’t' OK
+  single "'t" [956] decode-> "'t" OK
+  single ' ‘' [3451] decode-> ' ‘' OK
+  single " '" [364] decode-> " '" OK
+  single ' ,' [1174] decode-> ' ,' OK
+  single ',' [11] decode-> ',' OK
+  single ' .' [662] decode-> ' .' OK
+  single '.' [13] decode-> '.' OK
+  single ' ~' [4056] decode-> ' ~' OK
+  -- open endings: is the mark token the natural continuation?
+    ' He said,' [' He', ' said', ',']
+    ' She turned to him and said,' [' She', ' turned', ' to', ' him', ' and', ' said', ',']
+    ' Then he asked,' [' Then', ' he', ' asked', ',']
+    ' At last she replied,' [' At', ' last', ' she', ' replied', ',']
+    ' He looked up and cried,' [' He', ' looked', ' up', ' and', ' cried', ',']
+    ' She whispered,' [' She', ' whispered', ',']
+  -- apos endings
+     natural ' I don’t' [' I', ' don', '’t']
+     natural ' I don’t know' [' I', ' don', '’t', ' know']
+     natural ' I don’t think so.' [' I', ' don', '’t', ' think', ' so', '.']
+     natural ' I don’t like it,' [' I', ' don', '’t', ' like', ' it', ',']
+     natural " I don't" [' I', ' don', "'t"]
+     natural " I don't know" [' I', ' don', "'t", ' know']
+     natural " I don't think so." [' I', ' don', "'t", ' think', ' so', '.']
+     natural " I don't like it," [' I', ' don', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' I', ' don', '’t']
+       ctx '”' [' late', '.”', ' I', ' don', "'t"]
+       ctx '"' [' late', '."', ' I', ' don', '’t']
+       ctx '"' [' late', '."', ' I', ' don', "'t"]
+       ctx '\n\n' [' late', '.\n\n', ' I', ' don', '’t']
+       ctx '\n\n' [' late', '.\n\n', ' I', ' don', "'t"]
+     natural ' It wasn’t' [' It', ' wasn', '’t']
+     natural ' It wasn’t know' [' It', ' wasn', '’t', ' know']
+     natural ' It wasn’t think so.' [' It', ' wasn', '’t', ' think', ' so', '.']
+     natural ' It wasn’t like it,' [' It', ' wasn', '’t', ' like', ' it', ',']
+     natural " It wasn't" [' It', ' wasn', "'t"]
+     natural " It wasn't know" [' It', ' wasn', "'t", ' know']
+     natural " It wasn't think so." [' It', ' wasn', "'t", ' think', ' so', '.']
+     natural " It wasn't like it," [' It', ' wasn', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' It', ' wasn', '’t']
+       ctx '”' [' late', '.”', ' It', ' wasn', "'t"]
+       ctx '"' [' late', '."', ' It', ' wasn', '’t']
+       ctx '"' [' late', '."', ' It', ' wasn', "'t"]
+       ctx '\n\n' [' late', '.\n\n', ' It', ' wasn', '’t']
+       ctx '\n\n' [' late', '.\n\n', ' It', ' wasn', "'t"]
+     natural ' She couldn’t' [' She', ' couldn', '’t']
+     natural ' She couldn’t know' [' She', ' couldn', '’t', ' know']
+     natural ' She couldn’t think so.' [' She', ' couldn', '’t', ' think', ' so', '.']
+     natural ' She couldn’t like it,' [' She', ' couldn', '’t', ' like', ' it', ',']
+     natural " She couldn't" [' She', ' couldn', "'t"]
+     natural " She couldn't know" [' She', ' couldn', "'t", ' know']
+     natural " She couldn't think so." [' She', ' couldn', "'t", ' think', ' so', '.']
+     natural " She couldn't like it," [' She', ' couldn', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' She', ' couldn', '’t']
+       ctx '”' [' late', '.”', ' She', ' couldn', "'t"]
+       ctx '"' [' late', '."', ' She', ' couldn', '’t']
+       ctx '"' [' late', '."', ' She', ' couldn', "'t"]
+       ctx '\n\n' [' late', '.\n\n', ' She', ' couldn', '’t']
+       ctx '\n\n' [' late', '.\n\n', ' She', ' couldn', "'t"]
+     natural ' He didn’t' [' He', ' didn', '’t']
+     natural ' He didn’t know' [' He', ' didn', '’t', ' know']
+     natural ' He didn’t think so.' [' He', ' didn', '’t', ' think', ' so', '.']
+     natural ' He didn’t like it,' [' He', ' didn', '’t', ' like', ' it', ',']
+     natural " He didn't" [' He', ' didn', "'t"]
+     natural " He didn't know" [' He', ' didn', "'t", ' know']
+     natural " He didn't think so." [' He', ' didn', "'t", ' think', ' so', '.']
+     natural " He didn't like it," [' He', ' didn', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' He', ' didn', '’t']
+       ctx '”' [' late', '.”', ' He', ' didn', "'t"]
+       ctx '"' [' late', '."', ' He', ' didn', '’t']
+       ctx '"' [' late', '."', ' He', ' didn', "'t"]
+       ctx '\n\n' [' late', '.\n\n', ' He', ' didn', '’t']
+       ctx '\n\n' [' late', '.\n\n', ' He', ' didn', "'t"]
+  -- context join: prefix ends '.', then C: does enc(prefix)+enc(C) == enc(prefix+C)?
+  -- r31 endings: natural next token ' ,' / ','
+     'However' ['It', ' was', ' late', ' .', ' However', ' ,', ' he'] ['It', ' was', ' late', '.', ' However', ',', ' he'] ['It', ' was', ' late', ' .', ' However', ' .', ' He'] ['It', ' was', ' late', '.', ' However', '.', ' He']
+     'In the morning' ['It', ' was', ' late', ' .', ' In', ' the', ' morning', ' ,', ' he'] ['It', ' was', ' late', '.', ' In', ' the', ' morning', ',', ' he'] ['It', ' was', ' late', ' .', ' In', ' the', ' morning', ' .', ' He'] ['It', ' was', ' late', '.', ' In', ' the', ' morning', '.', ' He']
+     'After a while' ['It', ' was', ' late', ' .', ' After', ' a', ' while', ' ,', ' he'] ['It', ' was', ' late', '.', ' After', ' a', ' while', ',', ' he'] ['It', ' was', ' late', ' .', ' After', ' a', ' while', ' .', ' He'] ['It', ' was', ' late', '.', ' After', ' a', ' while', '.', ' He']
+     'He said nothing' ['It', ' was', ' late', ' .', ' He', ' said', ' nothing', ' ,', ' he'] ['It', ' was', ' late', '.', ' He', ' said', ' nothing', ',', ' he'] ['It', ' was', ' late', ' .', ' He', ' said', ' nothing', ' .', ' He'] ['It', ' was', ' late', '.', ' He', ' said', ' nothing', '.', ' He']
+     'It was late' ['It', ' was', ' late', ' .', ' It', ' was', ' late', ' ,', ' he'] ['It', ' was', ' late', '.', ' It', ' was', ' late', ',', ' he'] ['It', ' was', ' late', ' .', ' It', ' was', ' late', ' .', ' He'] ['It', ' was', ' late', '.', ' It', ' was', ' late', '.', ' He']
+  -- single-token decode keeps leading space: ' ,' ' .' ' “'
+  -- tokens that contain marks, vocabulary scan
+     tokens with a curly mark: 144  with a straight mark: 2281
+     curly starting with space+open: ["' “'", "' ‘'", "' “['", "' “…'"]
+     straight starting with space: ['\' "\'', '" \'"', '\' ""\'', '" \'./"', '\' "\\\\\'', '\' """\\n\'', '" \'/"', '" \'\'"', '" \'@"', '\' "/\'', '\' ",\'', '" \'<"', '\' "<\'', '\' """\'', '" \'../"', '" \'\\\\"', '\' "$\'', '\' "";\\n\'', '\' "#\'', '" \'#"', '\' "./\'', '\' ".\'', '\' "%\'', '\' "\\n\'', '" \'."', '" \'../../"', '\' "-\'', '" \',"', '\' "+\'', '" \'\',\\n"', '\' "../\'', '\' \\\'"\'', '\' "\\\'\'', '\' ");\\n\'', '\' "",\'', '" \'\';\\n"', '\' ";\\n\'', '" \'%"', '" \'-"', '" \'\\n"']
+     curly apostrophe pieces: ["'’'", "'’s'", "'’t'", "'’re'", "'’ve'", "'’m'", "'’ll'", "'’d'", "'’,'", "'’est'", "'’.'", "'’un'", "'’\\n\\n'", "'’é'", "'’une'", "'’S'", "'’a'", "'’.\\n\\n'", "'’il'", "'’ai'", "'’en'", "'’aut'", "'’av'", "'’h'", "'’int'", "'’n'", "'’in'", "'’ét'", "'’e'", "'’on'", "'’am'", "'’app'", "'’T'", "'’B'", "'’an'", "'’acc'", "'’:'", "'’es'", "'’à'", "'’y'"]
+     straight apostrophe pieces: ['"\'"', '"\',"', '"\'s"', '"\']"', '"\',\\n"', '"\')"', '"\'t"', '"\';\\n"', '"\');\\n"', '"\':"', '"\'\\n"', '"\')\\n"', '"\')."', '"\',\'"', '"\'re"', '"\';\\n\\n"', '"\'m"', '"\'ve"', '"\'ll"', '"\'),\\n"', '"\':\\n"', '"\'=>"', '"\');\\n\\n"', '"\'))"', '"\'];\\n"', '"\'\\n\\n"', '"\'],"', '"\'d"', '"\'][\'"', '"\'],\\n"', '"\'."', '"\']\\n"', '"\'),"', '"\'\'"', '"\')\\n\\n"', '"\');"', '"\')->"', '"\'])"', '"\',\\r\\n"', '"\']);\\n"']
+     n’t style: []
+===== qwen bos [] tok('a') [64] enc('a') [64]
+  single ' “' [1001] decode-> ' “' OK
+  single ' "' [328] decode-> ' "' OK
+  single '’t' [1357] decode-> '’t' OK
+  single "'t" [914] decode-> "'t" OK
+  single ' ‘' [3260] decode-> ' ‘' OK
+  single " '" [359] decode-> " '" OK
+  single ' ,' [1116] decode-> ' ,' OK
+  single ',' [11] decode-> ',' OK
+  single ' .' [641] decode-> ' .' OK
+  single '.' [13] decode-> '.' OK
+  single ' ~' [3835] decode-> ' ~' OK
+  -- open endings: is the mark token the natural continuation?
+    ' He said,' [' He', ' said', ',']
+    ' She turned to him and said,' [' She', ' turned', ' to', ' him', ' and', ' said', ',']
+    ' Then he asked,' [' Then', ' he', ' asked', ',']
+    ' At last she replied,' [' At', ' last', ' she', ' replied', ',']
+    ' He looked up and cried,' [' He', ' looked', ' up', ' and', ' cried', ',']
+    ' She whispered,' [' She', ' whispered', ',']
+  -- apos endings
+     natural ' I don’t' [' I', ' don', '’t']
+     natural ' I don’t know' [' I', ' don', '’t', ' know']
+     natural ' I don’t think so.' [' I', ' don', '’t', ' think', ' so', '.']
+     natural ' I don’t like it,' [' I', ' don', '’t', ' like', ' it', ',']
+     natural " I don't" [' I', ' don', "'t"]
+     natural " I don't know" [' I', ' don', "'t", ' know']
+     natural " I don't think so." [' I', ' don', "'t", ' think', ' so', '.']
+     natural " I don't like it," [' I', ' don', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' I', ' don', '’t']
+       ctx '”' [' late', '.”', ' I', ' don', "'t"]
+       ctx '"' [' late', '."', ' I', ' don', '’t']
+       ctx '"' [' late', '."', ' I', ' don', "'t"]
+       ctx '\n\n' ['.', '\n\n', ' I', ' don', '’t']
+       ctx '\n\n' ['.', '\n\n', ' I', ' don', "'t"]
+     natural ' It wasn’t' [' It', ' wasn', '’t']
+     natural ' It wasn’t know' [' It', ' wasn', '’t', ' know']
+     natural ' It wasn’t think so.' [' It', ' wasn', '’t', ' think', ' so', '.']
+     natural ' It wasn’t like it,' [' It', ' wasn', '’t', ' like', ' it', ',']
+     natural " It wasn't" [' It', ' wasn', "'t"]
+     natural " It wasn't know" [' It', ' wasn', "'t", ' know']
+     natural " It wasn't think so." [' It', ' wasn', "'t", ' think', ' so', '.']
+     natural " It wasn't like it," [' It', ' wasn', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' It', ' wasn', '’t']
+       ctx '”' [' late', '.”', ' It', ' wasn', "'t"]
+       ctx '"' [' late', '."', ' It', ' wasn', '’t']
+       ctx '"' [' late', '."', ' It', ' wasn', "'t"]
+       ctx '\n\n' ['.', '\n\n', ' It', ' wasn', '’t']
+       ctx '\n\n' ['.', '\n\n', ' It', ' wasn', "'t"]
+     natural ' She couldn’t' [' She', ' couldn', '’t']
+     natural ' She couldn’t know' [' She', ' couldn', '’t', ' know']
+     natural ' She couldn’t think so.' [' She', ' couldn', '’t', ' think', ' so', '.']
+     natural ' She couldn’t like it,' [' She', ' couldn', '’t', ' like', ' it', ',']
+     natural " She couldn't" [' She', ' couldn', "'t"]
+     natural " She couldn't know" [' She', ' couldn', "'t", ' know']
+     natural " She couldn't think so." [' She', ' couldn', "'t", ' think', ' so', '.']
+     natural " She couldn't like it," [' She', ' couldn', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' She', ' couldn', '’t']
+       ctx '”' [' late', '.”', ' She', ' couldn', "'t"]
+       ctx '"' [' late', '."', ' She', ' couldn', '’t']
+       ctx '"' [' late', '."', ' She', ' couldn', "'t"]
+       ctx '\n\n' ['.', '\n\n', ' She', ' couldn', '’t']
+       ctx '\n\n' ['.', '\n\n', ' She', ' couldn', "'t"]
+     natural ' He didn’t' [' He', ' didn', '’t']
+     natural ' He didn’t know' [' He', ' didn', '’t', ' know']
+     natural ' He didn’t think so.' [' He', ' didn', '’t', ' think', ' so', '.']
+     natural ' He didn’t like it,' [' He', ' didn', '’t', ' like', ' it', ',']
+     natural " He didn't" [' He', ' didn', "'t"]
+     natural " He didn't know" [' He', ' didn', "'t", ' know']
+     natural " He didn't think so." [' He', ' didn', "'t", ' think', ' so', '.']
+     natural " He didn't like it," [' He', ' didn', "'t", ' like', ' it', ',']
+       ctx '”' [' late', '.”', ' He', ' didn', '’t']
+       ctx '”' [' late', '.”', ' He', ' didn', "'t"]
+       ctx '"' [' late', '."', ' He', ' didn', '’t']
+       ctx '"' [' late', '."', ' He', ' didn', "'t"]
+       ctx '\n\n' ['.', '\n\n', ' He', ' didn', '’t']
+       ctx '\n\n' ['.', '\n\n', ' He', ' didn', "'t"]
+  -- context join: prefix ends '.', then C: does enc(prefix)+enc(C) == enc(prefix+C)?
+  -- r31 endings: natural next token ' ,' / ','
+     'However' ['It', ' was', ' late', ' .', ' However', ' ,', ' he'] ['It', ' was', ' late', '.', ' However', ',', ' he'] ['It', ' was', ' late', ' .', ' However', ' .', ' He'] ['It', ' was', ' late', '.', ' However', '.', ' He']
+     'In the morning' ['It', ' was', ' late', ' .', ' In', ' the', ' morning', ' ,', ' he'] ['It', ' was', ' late', '.', ' In', ' the', ' morning', ',', ' he'] ['It', ' was', ' late', ' .', ' In', ' the', ' morning', ' .', ' He'] ['It', ' was', ' late', '.', ' In', ' the', ' morning', '.', ' He']
+     'After a while' ['It', ' was', ' late', ' .', ' After', ' a', ' while', ' ,', ' he'] ['It', ' was', ' late', '.', ' After', ' a', ' while', ',', ' he'] ['It', ' was', ' late', ' .', ' After', ' a', ' while', ' .', ' He'] ['It', ' was', ' late', '.', ' After', ' a', ' while', '.', ' He']
+     'He said nothing' ['It', ' was', ' late', ' .', ' He', ' said', ' nothing', ' ,', ' he'] ['It', ' was', ' late', '.', ' He', ' said', ' nothing', ',', ' he'] ['It', ' was', ' late', ' .', ' He', ' said', ' nothing', ' .', ' He'] ['It', ' was', ' late', '.', ' He', ' said', ' nothing', '.', ' He']
+     'It was late' ['It', ' was', ' late', ' .', ' It', ' was', ' late', ' ,', ' he'] ['It', ' was', ' late', '.', ' It', ' was', ' late', ',', ' he'] ['It', ' was', ' late', ' .', ' It', ' was', ' late', ' .', ' He'] ['It', ' was', ' late', '.', ' It', ' was', ' late', '.', ' He']
+  -- single-token decode keeps leading space: ' ,' ' .' ' “'
+  -- tokens that contain marks, vocabulary scan
+     tokens with a curly mark: 161  with a straight mark: 1601
+     curly starting with space+open: ["' “'", "' ‘'", "' “['", "' “…'", "' “.'", "' ‘’'"]
+     straight starting with space: ['\' "\'', '" \'"', '\' ""\'', '" \'./"', '\' "\\\\\'', '" \'/"', '" \'\'"', '" \'@"', '\' "/\'', '\' ",\'', '" \'<"', '\' "<\'', '\' """\'', '" \'../"', '" \'\\\\"', '\' "$\'', '\' "#\'', '" \'#"', '\' "./\'', '\' ".\'', '\' "%\'', '" \'."', '" \'../../"', '\' "-\'', '" \',"', '\' "+\'', '\' "../\'', '\' \\\'"\'', '\' "\\\'\'', '\' "",\'', '" \'%"', '" \'-"', '" \'</"', '" \'$"', '\' "@\'', '" \'\',"', '\' "</\'', '\' "_\'', '" \'_"', '\' "../../\'']
+     curly apostrophe pieces: ["'’'", "'’s'", "'’t'", "'’re'", "'’ve'", "'’m'", "'’ll'", "'’d'", "'’,'", "'’est'", "'’.'", "'’un'", "'’é'", "'’une'", "'’S'", "'’a'", "'’il'", "'’ai'", "'’en'", "'’aut'", "'’av'", "'’h'", "'’int'", "'’n'", "'’in'", "'’ét'", "'’e'", "'’on'", "'’am'", "'’app'", "'’T'", "'’B'", "'’an'", "'’acc'", "'’:'", "'’es'", "'’à'", "'’y'", "'’util'", "'’hui'"]
+     straight apostrophe pieces: ['"\'"', '"\',"', '"\'s"', '"\']"', '"\')"', '"\'t"', '"\':"', '"\')."', '"\',\'"', '"\'re"', '"\'m"', '"\'ve"', '"\'ll"', '"\'=>"', '"\'))"', '"\'],"', '"\'d"', '"\'][\'"', '"\'."', '"\'),"', '"\'\'"', '"\');"', '"\')->"', '"\'])"', '"\'>"', '"\'=>\'"', '"\';"', '"\']."', '"\'.$"', '"\'+"', '"\'];"', '"\'}"', '"\']))"', '"\',$"', '"\']["', '"\':\'"', '"\'=>$"', '"\'S"', '"\')["', '"\')}}"']
+     n’t style: []

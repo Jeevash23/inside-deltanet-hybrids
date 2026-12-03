@@ -1,0 +1,22 @@
+[A] synthetic chunk of 64 tokens, g = -exp(20) * softplus(x). x = 0 everywhere except tokens 30..39:
+    x=   0.0: true g there -3.363e+08; float32 cumsum step actually applied -3.363e+08; tokens whose output is not own-token-only: []
+    x= -10.0: true g there -2.203e+04; float32 cumsum step actually applied -2.150e+04; tokens whose output is not own-token-only: []
+    x= -13.0: true g there -1.097e+03; float32 cumsum step actually applied -1.024e+03; tokens whose output is not own-token-only: []
+    x= -15.0: true g there -1.484e+02; float32 cumsum step actually applied 0.000e+00; tokens whose output is not own-token-only: [30, 31, 32, 33, 35, 36, 37, 38, 39]
+    x= -18.0: true g there -7.389e+00; float32 cumsum step actually applied 0.000e+00; tokens whose output is not own-token-only: [30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    x= -21.0: true g there -3.679e-01; float32 cumsum step actually applied 0.000e+00; tokens whose output is not own-token-only: [30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    x= -25.0: true g there -6.738e-03; float32 cumsum step actually applied 0.000e+00; tokens whose output is not own-token-only: [30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    (the c=60 route passed the own-token-only check in every case above)
+[B] 48 segments x 255 predicted tokens. kernel output vs own-token-only closed form, worst layer/batch: c=60 6.17e-07; NoMemory 6.17e-07
+[B] NoMemory: largest g (closest to 0) -1.267e+01; within-chunk steps where the float32 cumsum applied less than 40 nats of decay: 15 of 774144
+[B] per-token loss c=60 vs NoMemory: max |diff| 1.144e-05; tokens differing by > 1e-3: 0; means 5.99400 vs 5.99400; |diff of means| 0.00e+00
+[B] intact rerun bitwise equal after wipe and NoMemory: True
+[B] 256-token proxy of r20's table (NOT the 1024-token runs): intact, wipe, denominator wipe - intact, tokens in the cell
+      all         intact 3.495  wipe 5.994  denom +2.499  n 12240
+      new         intact 4.667  wipe 7.074  denom +2.407  n 7129
+      seen        intact 2.151  wipe 4.928  denom +2.778  n 3877
+      copy        intact 0.949  wipe 3.103  denom +2.153  n 1234
+      pos_1_15    intact 5.678  wipe 7.062  denom +1.384  n 720
+      pos_16_255  intact 3.359  wipe 5.927  denom +2.568  n 11520
+[B] h=4: recovered with a 12-window bootstrap interval per cell: all 0.676 [0.663, 0.689]; new 0.758 [0.747, 0.769]; seen 0.569 [0.546, 0.590]; copy 0.583 [0.536, 0.625]; pos_1_15 0.909 [0.878, 0.939]; pos_16_255 0.669 [0.655, 0.682]
+[B] h=64: recovered with a 12-window bootstrap interval per cell: all 0.982 [0.979, 0.984]; new 0.996 [0.993, 1.000]; seen 0.965 [0.961, 0.970]; copy 0.953 [0.939, 0.964]; pos_1_15 0.998 [0.996, 1.000]; pos_16_255 0.981 [0.979, 0.984]

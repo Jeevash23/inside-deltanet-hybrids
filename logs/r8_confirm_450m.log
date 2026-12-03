@@ -1,0 +1,11 @@
+450m 256 carrier_vnow 0.246
+450m 256 carrier_keep_t1 0.998
+450m 256 carrier_no_memory 0.973
+450m 256 patch_q_proj_only 0.961
+450m 256 patch_k_proj_only 0.134
+450m min other v 0.686 min qk 0.997
+450m 1024 carrier_vnow 0.153
+450m 1024 carrier_keep_t1 0.998
+450m 1024 carrier_no_memory 0.951
+450m 1024 patch_q_proj_only 0.955
+450m 1024 patch_k_proj_only 0.061

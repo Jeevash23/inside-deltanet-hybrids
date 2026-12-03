@@ -1,0 +1,215 @@
+
+######## explore 16 passages; straight marks already in the printed text per passage: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+== r32 explore olmicro: used 13 of 16, skipped [4, 6, 7]; free-writing passages (even index) [0, 2, 8, 10, 12, 14]
+   partners: [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]  SAME-NOVEL pairs: []
+   p 0 cut 7890 of 9000  tokens curly 1866 straight 1864  curly marks in A prefix 15 (double 11, single 4)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'r girl liked the task much: she felt it confining.'
+   p 1 cut 5602 of 8999  tokens curly 1257 straight 1251  curly marks in A prefix 8 (double 7, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 6 extra chars at the start: ' could'
+        A ends 'y as from an object too mean to merit observation.'
+   p 2 cut 8067 of 8996  tokens curly 1886 straight 1884  curly marks in A prefix 10 (double 9, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'saddle: “You can’t do without me, that is evident.'
+   p 3 cut 6132 of 8996  tokens curly 1460 straight 1453  curly marks in A prefix 9 (double 8, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'regularly, in acquiring quiet and orderly manners.'
+   p 5 cut 5976 of 8999  tokens curly 1407 straight 1406  curly marks in A prefix 14 (double 6, single 8)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 1 extra chars at the start: ','
+        A ends 'is men to snatch a fearful look over the shoulder.'
+   p 8 cut 8016 of 8983  tokens curly 1792 straight 1792  curly marks in A prefix 14 (double 12, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'ent might still be there, alive and walking about.'
+   p 9 cut 6870 of 8995  tokens curly 1608 straight 1606  curly marks in A prefix 9 (double 9, single 0)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 1 extra chars at the start: ','
+        A ends 'y sought a confirmation or denial of this opinion.'
+   p10 cut 6988 of 8995  tokens curly 1579 straight 1574  curly marks in A prefix 8 (double 4, single 4)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 5 extra chars at the start: ' with'
+        A ends 'leeper stirred; a thrill of terror ran through me.'
+   p11 cut 7567 of 8995  tokens curly 1684 straight 1684  curly marks in A prefix 8 (double 8, single 0)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'iewed my operations, can bear witness of my truth.'
+   p12 cut 8094 of 9000  tokens curly 1958 straight 1954  curly marks in A prefix 17 (double 12, single 5)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 5 extra chars at the start: ' went'
+        A ends 's and cornucopias, like a third-rate wedding-cake.'
+   p13 cut 7136 of 8996  tokens curly 1591 straight 1589  curly marks in A prefix 8 (double 6, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 8 extra chars at the start: 'ing blue'
+        A ends 'uisite day. The warm air seemed laden with spices.'
+   p14 cut 7592 of 9000  tokens curly 1781 straight 1781  curly marks in A prefix 9 (double 6, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'ousand marks, which was covered with balas rubies.'
+   p15 cut 8084 of 9000  tokens curly 1976 straight 1971  curly marks in A prefix 33 (double 28, single 5)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'ean that. I didn’t go to the club. I walked about.'
+   saved 275m: skipped [4, 6, 7] match=True  curly_marks_in_prefix match=True
+   saved 450m: skipped [4, 6, 7] match=True  curly_marks_in_prefix match=True
+   saved 810m: skipped [4, 6, 7] match=True  curly_marks_in_prefix match=True
+   saved 1.4b: skipped [4, 6, 7] match=True  curly_marks_in_prefix match=True
+   saved 2.7b: skipped [4, 6, 7] match=True  curly_marks_in_prefix match=True
+== r31 explore olmicro: used 16 of 16; skipped []; free-writing passages [0, 2, 4, 6, 8, 10, 12, 14]
+   partners: [(0, 4), (1, 5), (2, 6), (3, 7), (4, 8), (5, 9), (6, 10), (7, 11), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]  SAME-NOVEL: []
+   p 0 cut 7890  tokens spaced 1936 plain 1866  chars in prefix spaced 1617 plain 1609  same cut as r32: True
+   p 1 cut 7911  tokens spaced 1805 plain 1762  chars in prefix spaced 1787 plain 1751  same cut as r32: False
+   p 2 cut 8067  tokens spaced 1943 plain 1886  chars in prefix spaced 1590 plain 1554  same cut as r32: True
+   p 3 cut 8043  tokens spaced 1931 plain 1869  chars in prefix spaced 1840 plain 1796  same cut as r32: False
+   p 4 cut 8084  tokens spaced 1908 plain 1849  chars in prefix spaced 1726 plain 1761  same cut as r32: False
+   p 5 cut 7757  tokens spaced 1873 plain 1809  chars in prefix spaced 1712 plain 1709  same cut as r32: False
+   p 6 cut 7974  tokens spaced 1792 plain 1760  chars in prefix spaced 1792 plain 1763  same cut as r32: False
+   p 7 cut 8030  tokens spaced 1834 plain 1791  chars in prefix spaced 1736 plain 1699  same cut as r32: False
+   p 8 cut 8016  tokens spaced 1813 plain 1792  chars in prefix spaced 1715 plain 1719  same cut as r32: True
+   p 9 cut 8045  tokens spaced 1885 plain 1872  chars in prefix spaced 1780 plain 1738  same cut as r32: False
+   p10 cut 7990  tokens spaced 1818 plain 1800  chars in prefix spaced 1738 plain 1702  same cut as r32: False
+   p11 cut 8006  tokens spaced 1789 plain 1776  chars in prefix spaced 1839 plain 1809  same cut as r32: False
+   p12 cut 8094  tokens spaced 2034 plain 1958  chars in prefix spaced 1642 plain 1638  same cut as r32: True
+   p13 cut 8044  tokens spaced 1840 plain 1804  chars in prefix spaced 1691 plain 1698  same cut as r32: False
+   p14 cut 8074  tokens spaced 1968 plain 1899  chars in prefix spaced 1580 plain 1605  same cut as r32: False
+   p15 cut 8084  tokens spaced 2061 plain 1976  chars in prefix spaced 1562 plain 1548  same cut as r32: True
+
+== r32 explore qwen: used 13 of 16, skipped [4, 6, 7]; free-writing passages (even index) [0, 2, 8, 10, 12, 14]
+   partners: [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]  SAME-NOVEL pairs: []
+   p 0 cut 7890 of 9000  tokens curly 1900 straight 1898  curly marks in A prefix 15 (double 11, single 4)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'r girl liked the task much: she felt it confining.'
+   p 1 cut 5602 of 8999  tokens curly 1272 straight 1266  curly marks in A prefix 8 (double 7, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 10 extra chars at the start: ' surpassed'
+        A ends 'y as from an object too mean to merit observation.'
+   p 2 cut 8067 of 8996  tokens curly 1898 straight 1896  curly marks in A prefix 10 (double 9, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'saddle: “You can’t do without me, that is evident.'
+   p 3 cut 6132 of 8996  tokens curly 1481 straight 1474  curly marks in A prefix 9 (double 8, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'regularly, in acquiring quiet and orderly manners.'
+   p 5 cut 5976 of 8999  tokens curly 1417 straight 1416  curly marks in A prefix 14 (double 6, single 8)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 8 extra chars at the start: ' stamped'
+        A ends 'is men to snatch a fearful look over the shoulder.'
+   p 8 cut 8016 of 8983  tokens curly 1803 straight 1802  curly marks in A prefix 14 (double 12, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'ent might still be there, alive and walking about.'
+   p 9 cut 6870 of 8995  tokens curly 1616 straight 1615  curly marks in A prefix 9 (double 9, single 0)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 5 extra chars at the start: ' work'
+        A ends 'y sought a confirmation or denial of this opinion.'
+   p10 cut 6988 of 8995  tokens curly 1589 straight 1584  curly marks in A prefix 8 (double 4, single 4)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 5 extra chars at the start: 'ation'
+        A ends 'leeper stirred; a thrill of terror ran through me.'
+   p11 cut 7567 of 8995  tokens curly 1689 straight 1689  curly marks in A prefix 8 (double 8, single 0)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'iewed my operations, can bear witness of my truth.'
+   p12 cut 8094 of 9000  tokens curly 1987 straight 1983  curly marks in A prefix 17 (double 12, single 5)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 6 extra chars at the start: ' whole'
+        A ends 's and cornucopias, like a third-rate wedding-cake.'
+   p13 cut 7136 of 8996  tokens curly 1601 straight 1599  curly marks in A prefix 8 (double 6, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 8 extra chars at the start: ' hung in'
+        A ends 'uisite day. The warm air seemed laden with spices.'
+   p14 cut 7903 of 9000  tokens curly 1840 straight 1840  curly marks in A prefix 8 (double 5, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends ' wore ear-rings of emeralds set in gold filigrane.'
+   p15 cut 8084 of 9000  tokens curly 2024 straight 2019  curly marks in A prefix 29 (double 24, single 5)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'ean that. I didn’t go to the club. I walked about.'
+   saved qwen-0.8B: skipped [4, 6, 7] match=True  curly_marks_in_prefix match=True
+   saved qwen-2B: skipped [4, 6, 7] match=True  curly_marks_in_prefix match=True
+
+######## confirm 24 passages; straight marks already in the printed text per passage: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+== r32 confirm olmicro: used 24 of 24, skipped []; free-writing passages (even index) [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]
+   partners: [(0, 4), (1, 5), (2, 6), (3, 7), (4, 8), (5, 9), (6, 10), (7, 11), (8, 12), (9, 13), (10, 14), (11, 15), (12, 16), (13, 17), (14, 18), (15, 19), (16, 20), (17, 21), (18, 22), (19, 23), (20, 0), (21, 1), (22, 2), (23, 3)]  SAME-NOVEL pairs: []
+   p 0 cut 8083 of 9000  tokens curly 1927 straight 1923  curly marks in A prefix 15 (double 14, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 3 extra chars at the start: ' he'
+        A ends 'han you for my knowledge of difficulties. But”—Mr.'
+   p 1 cut 6714 of 8996  tokens curly 1537 straight 1536  curly marks in A prefix 14 (double 12, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'nfidence that if known they would be illustrative.'
+   p 2 cut 7878 of 9000  tokens curly 1799 straight 1796  curly marks in A prefix 10 (double 9, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 3 extra chars at the start: ' we'
+        A ends 'disagreeably anointed, stood his ground no longer.'
+   p 3 cut 8028 of 9000  tokens curly 1795 straight 1794  curly marks in A prefix 8 (double 3, single 5)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 4 extra chars at the start: ' and'
+        A ends ' to say that he wants to speak to me. He is below.'
+   p 4 cut 7782 of 8982  tokens curly 1850 straight 1848  curly marks in A prefix 18 (double 10, single 8)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'ound the room looking at her with great curiosity.'
+   p 5 cut 7878 of 8999  tokens curly 1731 straight 1730  curly marks in A prefix 18 (double 15, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'ercy, whom you used to show a certain interest in.'
+   p 6 cut 7968 of 8999  tokens curly 1764 straight 1764  curly marks in A prefix 11 (double 5, single 6)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'at was to be saved from leading any life whatever.'
+   p 7 cut 7975 of 9000  tokens curly 1875 straight 1870  curly marks in A prefix 23 (double 16, single 7)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'eat that I do not blame you. But the fact remains.'
+   p 8 cut 8049 of 8994  tokens curly 1834 straight 1834  curly marks in A prefix 26 (double 13, single 13)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'nd. You’ll have your own troubles with that child.'
+   p 9 cut 7974 of 8999  tokens curly 1882 straight 1881  curly marks in A prefix 15 (double 12, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 've made her sick even if it had only been cordial.'
+   p10 cut 8093 of 8995  tokens curly 1907 straight 1907  curly marks in A prefix 23 (double 11, single 12)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'won’t be able to make your blood run cold.”\n\n“Mrs.'
+   p11 cut 8066 of 8996  tokens curly 1881 straight 1881  curly marks in A prefix 20 (double 8, single 12)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'you something and ask you what you think about it.'
+   p12 cut 7913 of 8996  tokens curly 1793 straight 1792  curly marks in A prefix 11 (double 8, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'nsisted on leaning over the parapet to look at it.'
+   p13 cut 6354 of 8999  tokens curly 1461 straight 1456  curly marks in A prefix 10 (double 7, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'nt—she had been exactly the same to him as before.'
+   p14 cut 8087 of 9000  tokens curly 1962 straight 1960  curly marks in A prefix 30 (double 24, single 6)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 1 extra chars at the start: ','
+        A ends ' in Mr. Beebe’s hat.\n\n“Gracious alive!” cried Mrs.'
+   p15 cut 7949 of 9000  tokens curly 1906 straight 1900  curly marks in A prefix 31 (double 18, single 13)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'ne—pure abstract ideals, and yours are the nobler.'
+   p16 cut 8010 of 9000  tokens curly 1728 straight 1725  curly marks in A prefix 15 (double 12, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 4 extra chars at the start: ' not'
+        A ends 'tion, the inner ring the supremely guilty section.'
+   p17 cut 8029 of 8996  tokens curly 1767 straight 1767  curly marks in A prefix 15 (double 13, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'idity there must go a certain healthy humiliation.'
+   p18 cut 8045 of 9000  tokens curly 1793 straight 1791  curly marks in A prefix 8 (double 0, single 8)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'ld have been a bloody scar on the Marquis’s cheek.'
+   p19 cut 7940 of 8996  tokens curly 1848 straight 1843  curly marks in A prefix 37 (double 34, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 20 extra chars at the start: ' quite new attention'
+        A ends 'ld bring him in and blow up the gunpowder at once.'
+   p20 cut 5407 of 8843  tokens curly 1293 straight 1289  curly marks in A prefix 8 (double 8, single 0)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 11 extra chars at the start: ' he regards'
+        A ends 'gh a name and vast a fortune as the Count Antonio.'
+   p21 cut 7855 of 9000  tokens curly 1859 straight 1856  curly marks in A prefix 23 (double 10, single 13)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'er in the sun if anyone looks sentimentlly at her.'
+   p22 cut 7944 of 8995  tokens curly 1816 straight 1812  curly marks in A prefix 11 (double 5, single 6)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 3 extra chars at the start: ' in'
+        A ends ', and this table is considered their proper place.'
+   p23 cut 7967 of 8999  tokens curly 1921 straight 1918  curly marks in A prefix 11 (double 4, single 7)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'er life, and therefore the clue would soon appear.'
+== r31 confirm olmicro: used 24 of 24; skipped []; free-writing passages [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]
+   partners: [(0, 4), (1, 5), (2, 6), (3, 7), (4, 8), (5, 9), (6, 10), (7, 11), (8, 12), (9, 13), (10, 14), (11, 15), (12, 16), (13, 17), (14, 18), (15, 19), (16, 20), (17, 21), (18, 22), (19, 23), (20, 0), (21, 1), (22, 2), (23, 3)]  SAME-NOVEL: []
+   p 0 cut 8083  tokens spaced 1984 plain 1927  chars in prefix spaced 1639 plain 1628  same cut as r32: True
+   p 1 cut 7250  tokens spaced 1723 plain 1656  chars in prefix spaced 1779 plain 1771  same cut as r32: False
+   p 2 cut 7878  tokens spaced 1853 plain 1799  chars in prefix spaced 1692 plain 1666  same cut as r32: True
+   p 3 cut 8028  tokens spaced 1841 plain 1795  chars in prefix spaced 1724 plain 1711  same cut as r32: True
+   p 4 cut 7782  tokens spaced 1927 plain 1850  chars in prefix spaced 1629 plain 1633  same cut as r32: True
+   p 5 cut 7878  tokens spaced 1800 plain 1731  chars in prefix spaced 1657 plain 1714  same cut as r32: True
+   p 6 cut 7968  tokens spaced 1805 plain 1764  chars in prefix spaced 1784 plain 1766  same cut as r32: True
+   p 7 cut 7975  tokens spaced 1959 plain 1875  chars in prefix spaced 1542 plain 1529  same cut as r32: True
+   p 8 cut 8049  tokens spaced 1895 plain 1834  chars in prefix spaced 1654 plain 1637  same cut as r32: True
+   p 9 cut 7974  tokens spaced 1931 plain 1882  chars in prefix spaced 1647 plain 1678  same cut as r32: True
+   p10 cut 8093  tokens spaced 1957 plain 1907  chars in prefix spaced 1666 plain 1679  same cut as r32: True
+   p11 cut 8066  tokens spaced 1931 plain 1881  chars in prefix spaced 1657 plain 1635  same cut as r32: True
+   p12 cut 7913  tokens spaced 1853 plain 1793  chars in prefix spaced 1750 plain 1728  same cut as r32: True
+   p13 cut 8015  tokens spaced 1898 plain 1834  chars in prefix spaced 1707 plain 1708  same cut as r32: False
+   p14 cut 8087  tokens spaced 2051 plain 1962  chars in prefix spaced 1528 plain 1533  same cut as r32: True
+   p15 cut 7949  tokens spaced 1975 plain 1906  chars in prefix spaced 1596 plain 1598  same cut as r32: True
+   p16 cut 8010  tokens spaced 1778 plain 1728  chars in prefix spaced 1755 plain 1739  same cut as r32: True
+   p17 cut 8029  tokens spaced 1808 plain 1767  chars in prefix spaced 1722 plain 1726  same cut as r32: True
+   p18 cut 8045  tokens spaced 1830 plain 1793  chars in prefix spaced 1646 plain 1646  same cut as r32: True
+   p19 cut 7940  tokens spaced 1906 plain 1848  chars in prefix spaced 1602 plain 1612  same cut as r32: True
+   p20 cut 7912  tokens spaced 1927 plain 1900  chars in prefix spaced 1622 plain 1595  same cut as r32: False
+   p21 cut 7855  tokens spaced 1916 plain 1859  chars in prefix spaced 1590 plain 1570  same cut as r32: True
+   p22 cut 7944  tokens spaced 1878 plain 1816  chars in prefix spaced 1727 plain 1717  same cut as r32: True
+   p23 cut 7967  tokens spaced 1997 plain 1921  chars in prefix spaced 1677 plain 1663  same cut as r32: True
+
+== r32 confirm qwen: used 24 of 24, skipped []; free-writing passages (even index) [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]
+   partners: [(0, 4), (1, 5), (2, 6), (3, 7), (4, 8), (5, 9), (6, 10), (7, 11), (8, 12), (9, 13), (10, 14), (11, 15), (12, 16), (13, 17), (14, 18), (15, 19), (16, 20), (17, 21), (18, 22), (19, 23), (20, 0), (21, 1), (22, 2), (23, 3)]  SAME-NOVEL pairs: []
+   p 0 cut 8083 of 9000  tokens curly 1949 straight 1945  curly marks in A prefix 14 (double 13, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 2 extra chars at the start: '"I'
+        A ends 'han you for my knowledge of difficulties. But”—Mr.'
+   p 1 cut 6714 of 8996  tokens curly 1553 straight 1552  curly marks in A prefix 14 (double 12, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'nfidence that if known they would be illustrative.'
+   p 2 cut 7878 of 9000  tokens curly 1811 straight 1808  curly marks in A prefix 9 (double 8, single 1)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 2 extra chars at the start: '."'
+        A ends 'disagreeably anointed, stood his ground no longer.'
+   p 3 cut 8028 of 9000  tokens curly 1799 straight 1798  curly marks in A prefix 8 (double 3, single 5)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 3 extra chars at the start: 'ile'
+        A ends ' to say that he wants to speak to me. He is below.'
+   p 4 cut 7782 of 8982  tokens curly 1884 straight 1882  curly marks in A prefix 18 (double 10, single 8)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'ound the room looking at her with great curiosity.'
+   p 5 cut 7878 of 8999  tokens curly 1757 straight 1755  curly marks in A prefix 18 (double 15, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 4 extra chars at the start: ' the'
+        A ends 'ercy, whom you used to show a certain interest in.'
+   p 6 cut 7968 of 8999  tokens curly 1786 straight 1786  curly marks in A prefix 11 (double 5, single 6)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'at was to be saved from leading any life whatever.'
+   p 7 cut 7975 of 9000  tokens curly 1916 straight 1909  curly marks in A prefix 23 (double 16, single 7)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'eat that I do not blame you. But the fact remains.'
+   p 8 cut 8049 of 8994  tokens curly 1860 straight 1860  curly marks in A prefix 25 (double 12, single 13)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'nd. You’ll have your own troubles with that child.'
+   p 9 cut 7974 of 8999  tokens curly 1903 straight 1902  curly marks in A prefix 15 (double 12, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 've made her sick even if it had only been cordial.'
+   p10 cut 8093 of 8995  tokens curly 1924 straight 1924  curly marks in A prefix 23 (double 11, single 12)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'won’t be able to make your blood run cold.”\n\n“Mrs.'
+   p11 cut 8066 of 8996  tokens curly 1898 straight 1898  curly marks in A prefix 20 (double 8, single 12)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'you something and ask you what you think about it.'
+   p12 cut 7913 of 8996  tokens curly 1842 straight 1838  curly marks in A prefix 11 (double 8, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'nsisted on leaning over the parapet to look at it.'
+   p13 cut 6354 of 8999  tokens curly 1485 straight 1478  curly marks in A prefix 8 (double 5, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'nt—she had been exactly the same to him as before.'
+   p14 cut 8087 of 9000  tokens curly 2016 straight 2011  curly marks in A prefix 30 (double 24, single 6)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 11 extra chars at the start: ' Indians in'
+        A ends ' in Mr. Beebe’s hat.\n\n“Gracious alive!” cried Mrs.'
+   p15 cut 7949 of 9000  tokens curly 1947 straight 1939  curly marks in A prefix 31 (double 18, single 13)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 1 extra chars at the start: ','
+        A ends 'ne—pure abstract ideals, and yours are the nobler.'
+   p16 cut 8010 of 9000  tokens curly 1754 straight 1751  curly marks in A prefix 15 (double 12, single 3)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 6 extra chars at the start: ' alter'
+        A ends 'tion, the inner ring the supremely guilty section.'
+   p17 cut 8029 of 8996  tokens curly 1791 straight 1790  curly marks in A prefix 15 (double 13, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'idity there must go a certain healthy humiliation.'
+   p18 cut 8045 of 9000  tokens curly 1805 straight 1802  curly marks in A prefix 8 (double 0, single 8)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'ld have been a bloody scar on the Marquis’s cheek.'
+   p19 cut 7940 of 8996  tokens curly 1885 straight 1879  curly marks in A prefix 34 (double 32, single 2)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | B has 9 extra chars at the start: ' said Dr.'
+        A ends 'ld bring him in and blow up the gunpowder at once.'
+   p20 cut 5407 of 8843  tokens curly 1309 straight 1304  curly marks in A prefix 8 (double 8, single 0)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 9 extra chars at the start: ' the fair'
+        A ends 'gh a name and vast a fortune as the Count Antonio.'
+   p21 cut 7855 of 9000  tokens curly 1886 straight 1883  curly marks in A prefix 23 (double 10, single 13)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | identical text
+        A ends 'er in the sun if anyone looks sentimentlly at her.'
+   p22 cut 7944 of 8995  tokens curly 1846 straight 1842  curly marks in A prefix 11 (double 5, single 6)  straight marks in A 0  curly in B 0  prefix ends inside open speech: True  | B has 1 extra chars at the start: ','
+        A ends ', and this table is considered their proper place.'
+   p23 cut 7967 of 8999  tokens curly 1939 straight 1936  curly marks in A prefix 11 (double 4, single 7)  straight marks in A 0  curly in B 0  prefix ends inside open speech: False  | identical text
+        A ends 'er life, and therefore the clue would soon appear.'

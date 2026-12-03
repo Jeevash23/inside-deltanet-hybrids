@@ -1,0 +1,9 @@
+Qwen3.5-0.8B-Base      LLLALLLALLLALLLALLLALLLA  kinds of layer ['full_attention', 'linear_attention']  groups 6 sizes [3, 3, 3, 3, 3, 3]  union==gdn True  last group [20, 21, 22]
+Qwen3.5-2B-Base        LLLALLLALLLALLLALLLALLLA  kinds of layer ['full_attention', 'linear_attention']  groups 6 sizes [3, 3, 3, 3, 3, 3]  union==gdn True  last group [20, 21, 22]
+olmicro-1.4b-base      LLLLALLLLALLLLALLLLA  kinds of layer ['full_attention', 'linear_attention']  groups 4 sizes [4, 4, 4, 4]  union==gdn True  last group [15, 16, 17, 18]
+olmicro-2.7b-base      LLLLALLLLALLLLALLLLALLLLALLLLA  kinds of layer ['full_attention', 'linear_attention']  groups 6 sizes [4, 4, 4, 4, 4, 4]  union==gdn True  last group [25, 26, 27, 28]
+olmicro-275m-base      LLLLALLLLA  kinds of layer ['full_attention', 'linear_attention']  groups 2 sizes [4, 4]  union==gdn True  last group [5, 6, 7, 8]
+olmicro-450m-base      LLLLALLLLALLLLA  kinds of layer ['full_attention', 'linear_attention']  groups 3 sizes [4, 4, 4]  union==gdn True  last group [10, 11, 12, 13]
+olmicro-810m-base      LLLLALLLLALLLLA  kinds of layer ['full_attention', 'linear_attention']  groups 3 sizes [4, 4, 4]  union==gdn True  last group [10, 11, 12, 13]
+synthetic recovered (true 0.7 in every cell): {'all': 0.7, 'new': 0.7, 'seen': 0.7, 'copy': 0.7, 'pos_1_15': 0.7, 'pos_16_255': 0.7, 'pos_256_1023': 0.7} CI [0.7, 0.7]
+cells: {'pos_1_15': 180, 'pos_16_255': 2880, 'pos_256_1023': 9216} sum 12276 of 12276

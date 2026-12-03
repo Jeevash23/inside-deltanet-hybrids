@@ -1,0 +1,4 @@
+275m {'size': '275m', 'carrier': 3, 'key_head': 5, 'only_key_head_taps': 0.996, 'no_taps': 0.278}
+450m {'size': '450m', 'carrier': 8, 'key_head': 5, 'only_key_head_taps': 0.998, 'no_taps': 0.247}
+810m {'size': '810m', 'carrier': 8, 'key_head': 2, 'only_key_head_taps': 0.994, 'no_taps': 0.085}
+1.4b {'size': '1.4b', 'carrier': 13, 'key_head': 6, 'only_key_head_taps': 1.002, 'no_taps': 0.219}

@@ -1,0 +1,17 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+groups [[0, 1, 2, 3], [5, 6, 7, 8]] last [5, 6, 7, 8] first [0, 1, 2, 3]
+6 captures 7.0 s; state keys [0, 1, 2, 3, 5, 6, 7, 8] shape (1, 8, 128, 256)
+unpatched batch of 12 rows 11.5 s
+A. batch() unpatched vs single-row unpadded forward, max |dlogp| per row: ['1.5e-05', '9.5e-06', '1.1e-05', '1.3e-05', '1.6e-05', '9.5e-06', '9.5e-06', '1.7e-05', '1.1e-05', '1.1e-05', '1.3e-05', '1.1e-05']
+B. identity (own state through the patch path) max |dlogp|: ['1.5e-05', '1.5e-05', '7.6e-06']
+B. power: state after K-1 tokens: ['7.19e-01', '3.40e-01', '6.68e-01'] | zero state: ['6.88e+00', '7.72e+00', '7.79e+00'] | other passage's plain state: ['8.69e+00', '8.12e+00', '6.75e+00']
+B. identity, four different prefixes in one patched batch: ['1.1e-05', '1.1e-05', '7.6e-06', '7.6e-06']
+B. power: same batch, states shifted by one row: ['8.69e+00', '8.79e+00', '5.93e+00', '9.60e+00']
+C. cache recurrent state after B's prefix vs capture(): 0.0 (relative)
+C. identity                 batch() vs cache route, max |dlogp| ['1.5e-05', '1.1e-05', '9.5e-06']  comma margin (batch, cache) [(-11.086, -11.086), (-10.513, -10.513), (-10.227, -10.227)]  [plain B [-11.09, -10.51, -10.23], true A [1.33, 1.96, 0.38]]
+C. last_group               batch() vs cache route, max |dlogp| ['1.3e-05', '1.3e-05', '9.5e-06']  comma margin (batch, cache) [(-0.316, -0.316), (-0.09, -0.09), (-1.976, -1.976)]  [plain B [-11.09, -10.51, -10.23], true A [1.33, 1.96, 0.38]]
+C. first_group              batch() vs cache route, max |dlogp| ['1.1e-05', '9.5e-06', '1.1e-05']  comma margin (batch, cache) [(-11.058, -11.058), (-10.434, -10.434), (-10.127, -10.127)]  [plain B [-11.09, -10.51, -10.23], true A [1.33, 1.96, 0.38]]
+C. all_gdn                  batch() vs cache route, max |dlogp| ['1.1e-05', '1.3e-05', '1.1e-05']  comma margin (batch, cache) [(-0.408, -0.408), (-0.372, -0.372), (-2.156, -2.156)]  [plain B [-11.09, -10.51, -10.23], true A [1.33, 1.96, 0.38]]
+C. one layer                batch() vs cache route, max |dlogp| ['9.5e-06', '1.3e-05', '1.3e-05']  comma margin (batch, cache) [(-2.015, -2.015), (-1.713, -1.713), (-2.922, -2.922)]  [plain B [-11.09, -10.51, -10.23], true A [1.33, 1.96, 0.38]]
+C. cross last_group         batch() vs cache route, max |dlogp| ['1.3e-05', '9.5e-06', '9.5e-06']  comma margin (batch, cache) [(0.051, 0.051), (-0.222, -0.222), (-0.925, -0.925)]  [plain B [-11.09, -10.51, -10.23], true A [1.33, 1.96, 0.38]]
+C. cross_plain last_group   batch() vs cache route, max |dlogp| ['1.1e-05', '9.5e-06', '9.5e-06']  comma margin (batch, cache) [(-9.991, -9.991), (-9.708, -9.708), (-9.498, -9.498)]  [plain B [-11.09, -10.51, -10.23], true A [1.33, 1.96, 0.38]]

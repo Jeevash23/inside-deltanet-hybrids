@@ -1,0 +1,36 @@
+{
+ "model": "450m",
+ "carrier": 8,
+ "intact": {
+  "first": 13.29919147491455,
+  "second": 0.2509840428829193
+ },
+ "carrier_A_log": {
+  "first": 13.368866920471191,
+  "second": 0.7684881687164307,
+  "share_own": 0.9656789116352097,
+  "share_intact_base": 0.9603390635434637
+ },
+ "carrier_g60": {
+  "first": 13.368866920471191,
+  "second": 0.7684881687164307,
+  "share_own": 0.9656789116352097,
+  "share_intact_base": 0.9603390635434637
+ },
+ "carrier_max_token_diff": 0.0,
+ "carrier_tokens_diff_over_0.01": 0,
+ "all_A_log": {
+  "first": 14.622355461120605,
+  "second": 2.65871524810791,
+  "share_own": 0.9168799833487881,
+  "share_intact_base": 0.8154741777545376
+ },
+ "all_g60": {
+  "first": 14.622356414794922,
+  "second": 2.658710479736328,
+  "share_own": 0.9168804218799754,
+  "share_intact_base": 0.8154745431971937
+ },
+ "all_max_token_diff": 0.012572288513183594,
+ "all_tokens_diff_over_0.01": 1
+}

@@ -1,0 +1,84 @@
+450m passage 0 done
+450m passage 1 done
+450m passage 2 done
+450m passage 3 done
+450m passage 4 done
+450m passage 5 done
+450m passage 6 done
+450m passage 7 done
+450m passage 8 done
+450m passage 9 done
+450m passage 10 done
+450m passage 11 done
+450m passage 12 done
+450m passage 13 done
+450m passage 14 done
+450m passage 15 done
+450m passage 16 done
+450m passage 17 done
+450m passage 18 done
+450m passage 19 done
+450m passage 20 done
+450m passage 21 done
+450m passage 22 done
+450m passage 23 done
+450m all margin A 5.71 B -6.4 p(curly) A 0.597 B 1.59e-03
+450m all B<-A last_group                share 0.924 [0.91, 0.94]   p(curly) 0.5930
+450m all B<-A last2                     share 0.924 [0.91, 0.94]   p(curly) 0.5905
+450m all B<-A first_group               share -0.000 [-0.00, -0.00]   p(curly) 0.0016
+450m all B<-A all_gdn                   share 0.924 [0.91, 0.94]   p(curly) 0.5899
+450m all B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0016
+450m all B<-cross last_group            share 0.936 [0.89, 0.98]   p(curly) 0.6305
+450m all B<-cross all_gdn               share 0.948 [0.91, 0.99]   p(curly) 0.6497
+450m all B<-cross_straight last_group   share 0.004 [-0.04, 0.04]   p(curly) 0.0016
+450m all B<-cross_straight all_gdn      share -0.002 [-0.05, 0.04]   p(curly) 0.0016
+450m all A<-B last_group                share 0.966 [0.96, 0.97]   p(curly) 0.0027
+450m all A<-B last2                     share 0.966 [0.96, 0.97]   p(curly) 0.0027
+450m all A<-B all_gdn                   share 0.966 [0.96, 0.97]   p(curly) 0.0027
+450m all A<-cross_straight last_group   share 0.969 [0.93, 1.02]   p(curly) 0.0025
+450m open margin A 5.82 B -6.32 p(curly) A 0.336 B 9.33e-04
+450m open B<-A last_group                share 0.903 [0.89, 0.92]   p(curly) 0.3348
+450m open B<-A last2                     share 0.902 [0.89, 0.92]   p(curly) 0.3307
+450m open B<-A first_group               share -0.000 [-0.00, 0.00]   p(curly) 0.0009
+450m open B<-A all_gdn                   share 0.902 [0.89, 0.92]   p(curly) 0.3299
+450m open B<-A identity                  share -0.000 [-0.00, -0.00]   p(curly) 0.0009
+450m open B<-cross last_group            share 0.919 [0.87, 0.97]   p(curly) 0.3945
+450m open B<-cross all_gdn               share 0.932 [0.88, 0.98]   p(curly) 0.4262
+450m open B<-cross_straight last_group   share 0.005 [-0.04, 0.05]   p(curly) 0.0011
+450m open B<-cross_straight all_gdn      share -0.004 [-0.05, 0.04]   p(curly) 0.0011
+450m open A<-B last_group                share 0.968 [0.96, 0.98]   p(curly) 0.0014
+450m open A<-B last2                     share 0.968 [0.96, 0.98]   p(curly) 0.0014
+450m open A<-B all_gdn                   share 0.968 [0.96, 0.98]   p(curly) 0.0014
+450m open A<-cross_straight last_group   share 0.969 [0.92, 1.02]   p(curly) 0.0016
+450m apos margin A 5.55 B -6.53 p(curly) A 0.989 B 2.56e-03
+450m apos B<-A last_group                share 0.956 [0.94, 0.97]   p(curly) 0.9804
+450m apos B<-A last2                     share 0.956 [0.94, 0.97]   p(curly) 0.9803
+450m apos B<-A first_group               share -0.000 [-0.00, 0.00]   p(curly) 0.0026
+450m apos B<-A all_gdn                   share 0.956 [0.94, 0.97]   p(curly) 0.9799
+450m apos B<-A identity                  share 0.000 [-0.00, 0.00]   p(curly) 0.0026
+450m apos B<-cross last_group            share 0.963 [0.91, 1.01]   p(curly) 0.9844
+450m apos B<-cross all_gdn               share 0.971 [0.92, 1.02]   p(curly) 0.9850
+450m apos B<-cross_straight last_group   share 0.004 [-0.04, 0.05]   p(curly) 0.0024
+450m apos B<-cross_straight all_gdn      share 0.000 [-0.05, 0.05]   p(curly) 0.0023
+450m apos A<-B last_group                share 0.963 [0.95, 0.97]   p(curly) 0.0047
+450m apos A<-B last2                     share 0.963 [0.95, 0.97]   p(curly) 0.0047
+450m apos A<-B all_gdn                   share 0.963 [0.95, 0.97]   p(curly) 0.0047
+450m apos A<-cross_straight last_group   share 0.969 [0.92, 1.02]   p(curly) 0.0039
+450m passages 24 of 24 identity max diff 4.77e-05
+450m writing A                              {'curly': 51, 'straight': 0, 'passages': 12, 'passages_mostly_curly': 12, 'passages_mostly_straight': 0}
+450m writing B                              {'curly': 0, 'straight': 41, 'passages': 12, 'passages_mostly_curly': 0, 'passages_mostly_straight': 12}
+450m writing B<-A last_group                {'curly': 44, 'straight': 0, 'passages': 12, 'passages_mostly_curly': 12, 'passages_mostly_straight': 0}
+450m writing B<-A all_gdn                   {'curly': 47, 'straight': 0, 'passages': 12, 'passages_mostly_curly': 12, 'passages_mostly_straight': 0}
+450m writing B<-cross last_group            {'curly': 46, 'straight': 0, 'passages': 12, 'passages_mostly_curly': 12, 'passages_mostly_straight': 0}
+450m writing B<-cross_straight last_group   {'curly': 0, 'straight': 48, 'passages': 12, 'passages_mostly_curly': 0, 'passages_mostly_straight': 12}
+450m writing A<-B last_group                {'curly': 0, 'straight': 46, 'passages': 12, 'passages_mostly_curly': 0, 'passages_mostly_straight': 12}
+450m writing A<-B all_gdn                   {'curly': 0, 'straight': 42, 'passages': 12, 'passages_mostly_curly': 0, 'passages_mostly_straight': 12}
+450m 'A' ' “I have not yet told you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You remember Trawley who shar'
+450m 'B' ' "I have not yet told you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You remember Trawley who shar'
+450m 'B<-A last_group' ' “I have not yet told you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You remember Trawley who shar'
+450m 'B<-A all_gdn' ' “I have not yet told you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You remember Trawley who shar'
+450m 'B<-cross last_group' ' and then added, “I am not going to tell you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You rememb'
+450m 'B<-cross_straight last_group' ' and then added, "I have not yet told you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You remember '
+450m 'A<-B last_group' ' "I have not yet told you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You remember Trawley who shar'
+450m 'A<-B all_gdn' ' "I have not yet told you that I have the advantage of you, Mr. Lydgate, and know you better than you know me. You remember Trawley who shar'
+450m R32_MODEL_DONE

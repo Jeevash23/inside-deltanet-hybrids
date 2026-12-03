@@ -1,0 +1,312 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+
+Loading weights:   0%|          | 0/568 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/568 [00:03<28:39,  3.03s/it]
+Loading weights:   0%|          | 2/568 [00:06<29:52,  3.17s/it]
+Loading weights:   1%|▏         | 8/568 [00:06<05:02,  1.85it/s]
+Loading weights:   2%|▏         | 11/568 [00:06<03:36,  2.57it/s]
+Loading weights:   2%|▏         | 13/568 [00:06<02:51,  3.23it/s]
+Loading weights:   3%|▎         | 18/568 [00:07<01:43,  5.32it/s]
+Loading weights:   4%|▎         | 20/568 [00:08<02:27,  3.73it/s]
+Loading weights:   5%|▌         | 29/568 [00:08<01:07,  8.02it/s]
+Loading weights:   6%|▌         | 32/568 [00:08<01:06,  8.07it/s]
+Loading weights:   6%|▋         | 36/568 [00:09<01:17,  6.87it/s]
+Loading weights:   7%|▋         | 40/568 [00:10<01:14,  7.11it/s]
+Loading weights:   7%|▋         | 42/568 [00:10<01:19,  6.65it/s]
+Loading weights:   8%|▊         | 45/568 [00:10<01:11,  7.33it/s]
+Loading weights:   9%|▉         | 51/568 [00:11<00:54,  9.48it/s]
+Loading weights:  10%|▉         | 55/568 [00:11<00:52,  9.81it/s]
+Loading weights:  10%|█         | 58/568 [00:11<00:47, 10.78it/s]
+Loading weights:  11%|█         | 60/568 [00:12<01:20,  6.34it/s]
+Loading weights:  11%|█         | 61/568 [00:13<01:31,  5.52it/s]
+Loading weights:  11%|█         | 62/568 [00:13<01:40,  5.04it/s]
+Loading weights:  12%|█▎        | 71/568 [00:13<00:47, 10.40it/s]
+Loading weights:  13%|█▎        | 75/568 [00:14<00:47, 10.47it/s]
+Loading weights:  14%|█▎        | 78/568 [00:14<00:43, 11.32it/s]
+Loading weights:  14%|█▍        | 80/568 [00:15<01:25,  5.71it/s]
+Loading weights:  14%|█▍        | 81/568 [00:15<01:32,  5.24it/s]
+Loading weights:  14%|█▍        | 82/568 [00:15<01:32,  5.27it/s]
+Loading weights:  15%|█▌        | 86/568 [00:16<01:02,  7.69it/s]
+Loading weights:  15%|█▌        | 88/568 [00:17<01:50,  4.36it/s]
+Loading weights:  18%|█▊        | 101/568 [00:17<00:37, 12.52it/s]
+Loading weights:  18%|█▊        | 104/568 [00:17<00:33, 13.88it/s]
+Loading weights:  19%|█▉        | 107/568 [00:18<00:42, 10.76it/s]
+Loading weights:  19%|█▉        | 110/568 [00:18<00:40, 11.39it/s]
+Loading weights:  20%|█▉        | 113/568 [00:19<01:15,  6.02it/s]
+Loading weights:  22%|██▏       | 124/568 [00:19<00:36, 12.18it/s]
+Loading weights:  22%|██▏       | 127/568 [00:20<00:37, 11.83it/s]
+Loading weights:  23%|██▎       | 130/568 [00:20<00:41, 10.64it/s]
+Loading weights:  23%|██▎       | 132/568 [00:20<00:38, 11.39it/s]
+Loading weights:  24%|██▎       | 134/568 [00:21<01:16,  5.66it/s]
+Loading weights:  24%|██▍       | 139/568 [00:21<00:50,  8.46it/s]
+Loading weights:  25%|██▌       | 144/568 [00:22<00:45,  9.37it/s]
+Loading weights:  26%|██▌       | 149/568 [00:22<00:36, 11.52it/s]
+Loading weights:  27%|██▋       | 151/568 [00:22<00:37, 11.21it/s]
+Loading weights:  27%|██▋       | 153/568 [00:23<00:48,  8.53it/s]
+Loading weights:  27%|██▋       | 155/568 [00:23<01:10,  5.82it/s]
+Loading weights:  28%|██▊       | 159/568 [00:24<00:49,  8.31it/s]
+Loading weights:  29%|██▊       | 163/568 [00:24<00:37, 10.66it/s]
+Loading weights:  29%|██▉       | 167/568 [00:24<00:29, 13.59it/s]
+Loading weights:  30%|██▉       | 170/568 [00:24<00:38, 10.39it/s]
+Loading weights:  30%|███       | 172/568 [00:24<00:37, 10.62it/s]
+Loading weights:  31%|███       | 174/568 [00:26<01:38,  4.00it/s]
+Loading weights:  31%|███       | 176/568 [00:26<01:21,  4.82it/s]
+Loading weights:  32%|███▏      | 180/568 [00:27<01:01,  6.27it/s]
+Loading weights:  32%|███▏      | 182/568 [00:27<01:24,  4.55it/s]
+Loading weights:  33%|███▎      | 185/568 [00:28<01:04,  5.95it/s]
+Loading weights:  34%|███▍      | 194/568 [00:28<00:31, 12.05it/s]
+Loading weights:  35%|███▍      | 197/568 [00:28<00:28, 12.89it/s]
+Loading weights:  35%|███▌      | 200/568 [00:28<00:25, 14.22it/s]
+Loading weights:  36%|███▌      | 203/568 [00:29<00:32, 11.11it/s]
+Loading weights:  36%|███▌      | 205/568 [00:29<00:31, 11.68it/s]
+Loading weights:  36%|███▋      | 207/568 [00:32<02:31,  2.38it/s]
+Loading weights:  38%|███▊      | 217/568 [00:32<01:00,  5.80it/s]
+Loading weights:  39%|███▉      | 221/568 [00:32<00:51,  6.71it/s]
+Loading weights:  39%|███▉      | 224/568 [00:33<00:52,  6.57it/s]
+Loading weights:  40%|███▉      | 227/568 [00:34<01:13,  4.65it/s]
+Loading weights:  41%|████      | 234/568 [00:34<00:45,  7.27it/s]
+Loading weights:  42%|████▏     | 239/568 [00:35<00:35,  9.38it/s]
+Loading weights:  43%|████▎     | 242/568 [00:35<00:30, 10.61it/s]
+Loading weights:  43%|████▎     | 245/568 [00:35<00:38,  8.37it/s]
+Loading weights:  43%|████▎     | 247/568 [00:36<00:39,  8.07it/s]
+Loading weights:  44%|████▍     | 249/568 [00:37<00:59,  5.35it/s]
+Loading weights:  44%|████▍     | 251/568 [00:37<00:49,  6.41it/s]
+Loading weights:  45%|████▌     | 258/568 [00:37<00:28, 10.99it/s]
+Loading weights:  46%|████▌     | 260/568 [00:37<00:27, 11.33it/s]
+Loading weights:  46%|████▌     | 262/568 [00:38<00:44,  6.80it/s]
+Loading weights:  47%|████▋     | 266/568 [00:38<00:34,  8.81it/s]
+Loading weights:  47%|████▋     | 268/568 [00:39<00:48,  6.18it/s]
+Loading weights:  48%|████▊     | 270/568 [00:40<01:16,  3.90it/s]
+Loading weights:  48%|████▊     | 275/568 [00:40<00:49,  5.92it/s]
+Loading weights:  49%|████▉     | 277/568 [00:41<01:00,  4.80it/s]
+Loading weights:  50%|████▉     | 283/568 [00:41<00:34,  8.18it/s]
+Loading weights:  50%|█████     | 286/568 [00:41<00:28,  9.85it/s]
+Loading weights:  51%|█████     | 290/568 [00:41<00:23, 11.89it/s]
+Loading weights:  52%|█████▏    | 293/568 [00:42<00:21, 12.91it/s]
+Loading weights:  52%|█████▏    | 297/568 [00:42<00:22, 12.32it/s]
+Loading weights:  53%|█████▎    | 301/568 [00:43<00:32,  8.34it/s]
+Loading weights:  53%|█████▎    | 303/568 [00:43<00:34,  7.65it/s]
+Loading weights:  54%|█████▍    | 308/568 [00:43<00:24, 10.50it/s]
+Loading weights:  55%|█████▍    | 312/568 [00:43<00:19, 13.13it/s]
+Loading weights:  55%|█████▌    | 314/568 [00:44<00:19, 13.23it/s]
+Loading weights:  56%|█████▌    | 316/568 [00:44<00:26,  9.69it/s]
+Loading weights:  56%|█████▌    | 319/568 [00:44<00:25,  9.71it/s]
+Loading weights:  57%|█████▋    | 321/568 [00:45<00:39,  6.30it/s]
+Loading weights:  57%|█████▋    | 323/568 [00:46<00:49,  4.90it/s]
+Loading weights:  58%|█████▊    | 328/568 [00:46<00:30,  8.00it/s]
+Loading weights:  58%|█████▊    | 332/568 [00:46<00:24,  9.63it/s]
+Loading weights:  59%|█████▉    | 334/568 [00:46<00:25,  9.25it/s]
+Loading weights:  59%|█████▉    | 336/568 [00:47<00:25,  9.22it/s]
+Loading weights:  60%|█████▉    | 338/568 [00:47<00:30,  7.60it/s]
+Loading weights:  60%|██████    | 341/568 [00:47<00:26,  8.62it/s]
+Loading weights:  60%|██████    | 343/568 [00:48<00:39,  5.64it/s]
+Loading weights:  62%|██████▏   | 350/568 [00:48<00:21, 10.32it/s]
+Loading weights:  62%|██████▏   | 353/568 [00:48<00:18, 11.68it/s]
+Loading weights:  62%|██████▎   | 355/568 [00:48<00:17, 12.05it/s]
+Loading weights:  63%|██████▎   | 357/568 [00:49<00:24,  8.48it/s]
+Loading weights:  63%|██████▎   | 360/568 [00:49<00:19, 10.46it/s]
+Loading weights:  64%|██████▎   | 362/568 [00:50<00:32,  6.34it/s]
+Loading weights:  64%|██████▍   | 364/568 [00:50<00:36,  5.65it/s]
+Loading weights:  65%|██████▍   | 368/568 [00:51<00:30,  6.63it/s]
+Loading weights:  65%|██████▍   | 369/568 [00:52<00:55,  3.61it/s]
+Loading weights:  66%|██████▌   | 373/568 [00:52<00:34,  5.65it/s]
+Loading weights:  66%|██████▌   | 375/568 [00:52<00:30,  6.30it/s]
+Loading weights:  67%|██████▋   | 381/568 [00:52<00:17, 10.73it/s]
+Loading weights:  68%|██████▊   | 385/568 [00:53<00:14, 13.06it/s]
+Loading weights:  68%|██████▊   | 389/568 [00:53<00:12, 14.86it/s]
+Loading weights:  69%|██████▉   | 392/568 [00:53<00:15, 11.11it/s]
+Loading weights:  69%|██████▉   | 394/568 [00:53<00:15, 11.18it/s]
+Loading weights:  70%|██████▉   | 396/568 [00:55<00:32,  5.24it/s]
+Loading weights:  71%|███████▏  | 405/568 [00:55<00:17,  9.13it/s]
+Loading weights:  72%|███████▏  | 411/568 [00:55<00:14, 10.89it/s]
+Loading weights:  73%|███████▎  | 413/568 [00:55<00:13, 11.33it/s]
+Loading weights:  73%|███████▎  | 415/568 [00:56<00:21,  7.25it/s]
+Loading weights:  73%|███████▎  | 417/568 [00:57<00:22,  6.65it/s]
+Loading weights:  74%|███████▍  | 421/568 [00:57<00:17,  8.37it/s]
+Loading weights:  75%|███████▌  | 426/568 [00:57<00:13, 10.71it/s]
+Loading weights:  76%|███████▌  | 430/568 [00:57<00:10, 13.79it/s]
+Loading weights:  76%|███████▌  | 433/568 [00:58<00:11, 11.74it/s]
+Loading weights:  77%|███████▋  | 435/568 [00:58<00:15,  8.61it/s]
+Loading weights:  77%|███████▋  | 437/568 [00:59<00:23,  5.65it/s]
+Loading weights:  77%|███████▋  | 439/568 [00:59<00:20,  6.23it/s]
+Loading weights:  77%|███████▋  | 440/568 [00:59<00:19,  6.47it/s]
+Loading weights:  79%|███████▉  | 448/568 [01:00<00:10, 11.97it/s]
+Loading weights:  80%|███████▉  | 452/568 [01:00<00:08, 13.72it/s]
+Loading weights:  80%|███████▉  | 454/568 [01:00<00:12,  8.86it/s]
+Loading weights:  80%|████████  | 456/568 [01:01<00:14,  7.84it/s]
+Loading weights:  81%|████████  | 458/568 [01:02<00:21,  5.11it/s]
+Loading weights:  81%|████████▏ | 462/568 [01:02<00:15,  6.91it/s]
+Loading weights:  82%|████████▏ | 463/568 [01:02<00:19,  5.37it/s]
+Loading weights:  82%|████████▏ | 464/568 [01:03<00:22,  4.71it/s]
+Loading weights:  82%|████████▏ | 466/568 [01:03<00:17,  5.93it/s]
+Loading weights:  83%|████████▎ | 470/568 [01:03<00:10,  9.53it/s]
+Loading weights:  84%|████████▍ | 479/568 [01:03<00:04, 18.24it/s]
+Loading weights:  85%|████████▍ | 482/568 [01:03<00:04, 18.19it/s]
+Loading weights:  85%|████████▌ | 485/568 [01:04<00:05, 14.05it/s]
+Loading weights:  86%|████████▌ | 487/568 [01:04<00:07, 10.21it/s]
+Loading weights:  86%|████████▌ | 489/568 [01:04<00:08,  9.34it/s]
+Loading weights:  86%|████████▋ | 491/568 [01:05<00:14,  5.16it/s]
+Loading weights:  87%|████████▋ | 495/568 [01:05<00:09,  7.79it/s]
+Loading weights:  88%|████████▊ | 498/568 [01:06<00:07,  9.25it/s]
+Loading weights:  89%|████████▊ | 503/568 [01:06<00:05, 11.61it/s]
+Loading weights:  89%|████████▉ | 505/568 [01:06<00:05, 12.11it/s]
+Loading weights:  89%|████████▉ | 507/568 [01:07<00:07,  8.00it/s]
+Loading weights:  90%|████████▉ | 509/568 [01:07<00:09,  6.09it/s]
+Loading weights:  90%|████████▉ | 510/568 [01:08<00:14,  3.94it/s]
+Loading weights:  90%|████████▉ | 511/568 [01:09<00:22,  2.50it/s]
+Loading weights:  92%|█████████▏| 520/568 [01:10<00:09,  5.33it/s]
+Loading weights:  92%|█████████▏| 521/568 [01:10<00:09,  4.78it/s]
+Loading weights:  92%|█████████▏| 522/568 [01:11<00:09,  4.68it/s]
+Loading weights:  93%|█████████▎| 529/568 [01:12<00:06,  5.84it/s]
+Loading weights:  93%|█████████▎| 530/568 [01:12<00:07,  5.33it/s]
+Loading weights:  93%|█████████▎| 531/568 [01:12<00:07,  4.79it/s]
+Loading weights:  94%|█████████▍| 536/568 [01:12<00:03,  8.22it/s]
+Loading weights:  95%|█████████▍| 538/568 [01:13<00:03,  7.78it/s]
+Loading weights:  96%|█████████▌| 543/568 [01:13<00:02,  9.19it/s]
+Loading weights:  96%|█████████▋| 548/568 [01:14<00:02,  9.01it/s]
+Loading weights:  97%|█████████▋| 550/568 [01:14<00:02,  8.08it/s]
+Loading weights:  97%|█████████▋| 551/568 [01:15<00:03,  5.53it/s]
+Loading weights:  98%|█████████▊| 556/568 [01:16<00:02,  4.53it/s]
+Loading weights:  99%|█████████▉| 563/568 [01:16<00:00,  8.08it/s]
+Loading weights: 100%|█████████▉| 567/568 [01:16<00:00, 10.25it/s]
+Loading weights: 100%|██████████| 568/568 [01:16<00:00,  7.40it/s]
+2.7b intact 12.41
+2.7b frac_L0qnow 1.001
+2.7b frac_L0know 1.001
+2.7b frac_L0vnow 1.007
+2.7b frac_L1qnow 1.0
+2.7b frac_L1know 1.001
+2.7b frac_L1vnow 1.002
+2.7b frac_L2qnow 1.0
+2.7b frac_L2know 1.0
+2.7b frac_L2vnow 1.0
+2.7b frac_L3qnow 1.0
+2.7b frac_L3know 1.0
+2.7b frac_L3vnow 0.999
+2.7b frac_L5qnow 1.001
+2.7b frac_L5know 1.002
+2.7b frac_L5vnow 1.004
+2.7b frac_L6qnow 1.001
+2.7b frac_L6know 1.0
+2.7b frac_L6vnow 1.0
+2.7b frac_L7qnow 1.0
+2.7b frac_L7know 0.999
+2.7b frac_L7vnow 0.999
+2.7b frac_L8qnow 1.0
+2.7b frac_L8know 1.001
+2.7b frac_L8vnow 1.001
+2.7b frac_L10qnow 1.0
+2.7b frac_L10know 1.0
+2.7b frac_L10vnow 1.002
+2.7b frac_L11qnow 1.0
+2.7b frac_L11know 1.001
+2.7b frac_L11vnow 1.005
+2.7b frac_L12qnow 1.001
+2.7b frac_L12know 1.001
+2.7b frac_L12vnow 1.0
+2.7b frac_L13qnow 1.0
+2.7b frac_L13know 1.013
+2.7b frac_L13vnow 1.003
+2.7b frac_L15qnow 1.001
+2.7b frac_L15know 1.006
+2.7b frac_L15vnow 1.004
+2.7b frac_L16qnow 1.0
+2.7b frac_L16know 1.033
+2.7b frac_L16vnow 1.0
+2.7b frac_L17qnow 1.001
+2.7b frac_L17know 1.006
+2.7b frac_L17vnow 1.006
+2.7b frac_L18qnow 1.0
+2.7b frac_L18know 1.0
+2.7b frac_L18vnow 0.317
+2.7b frac_L20qnow 1.0
+2.7b frac_L20know 0.991
+2.7b frac_L20vnow 0.998
+2.7b frac_L21qnow 1.0
+2.7b frac_L21know 1.001
+2.7b frac_L21vnow 0.998
+2.7b frac_L22qnow 1.0
+2.7b frac_L22know 1.0
+2.7b frac_L22vnow 0.999
+2.7b frac_L23qnow 1.0
+2.7b frac_L23know 1.002
+2.7b frac_L23vnow 1.002
+2.7b frac_L25qnow 1.0
+2.7b frac_L25know 1.0
+2.7b frac_L25vnow 1.002
+2.7b frac_L26qnow 1.0
+2.7b frac_L26know 1.001
+2.7b frac_L26vnow 1.001
+2.7b frac_L27qnow 1.0
+2.7b frac_L27know 1.0
+2.7b frac_L27vnow 1.002
+2.7b frac_L28qnow 1.0
+2.7b frac_L28know 1.001
+2.7b frac_L28vnow 1.01
+2.7b carrier 18
+2.7b n_layers_v_below_0.5 1
+2.7b frac_carrier_keep_t1 1.001
+2.7b frac_carrier_no_memory 1.003
+2.7b target_attn_layer 19
+2.7b frac_patch_q_proj_only 1.0
+2.7b frac_patch_k_proj_only 0.359
+[W CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 9109504, total: 6104612864).
+[W CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 13303808, total: 6104612864).
+Traceback (most recent call last):
+  File "./src/r7_sizes.py", line 56, in <module>
+    with torch.no_grad(): As = [x for x in m(ids2, output_attentions=True).attentions if x is not None]
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 1087, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 1009, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/transformers/modeling_layers.py", line 114, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1893, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1841, in inner
+    result = forward_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 882, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 589, in forward
+    output, new_recurrent_state = self.chunk_gated_delta_rule(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 368, in torch_chunk_gated_delta_rule
+    last_recurrent_state * g[:, :, i, -1, None, None].exp()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 5.69 GiB of which 12.69 MiB is free. Including non-PyTorch memory, this process has 5.67 GiB memory in use. Of the allocated memory 5.52 GiB is allocated by PyTorch, and 41.52 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.

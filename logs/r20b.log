@@ -1,0 +1,190 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+
+Loading weights:   0%|          | 0/192 [00:00<?, ?it/s]
+Loading weights:   1%|          | 1/192 [00:04<15:05,  4.74s/it]
+Loading weights:   2%|▏         | 3/192 [00:04<04:05,  1.30s/it]
+Loading weights:  21%|██▏       | 41/192 [00:05<00:10, 15.08it/s]
+Loading weights:  28%|██▊       | 54/192 [00:05<00:07, 19.46it/s]
+Loading weights:  32%|███▏      | 62/192 [00:05<00:05, 22.16it/s]
+Loading weights:  38%|███▊      | 72/192 [00:05<00:04, 26.96it/s]
+Loading weights:  42%|████▏     | 80/192 [00:06<00:04, 25.14it/s]
+Loading weights:  46%|████▌     | 88/192 [00:06<00:03, 29.97it/s]
+Loading weights:  51%|█████     | 97/192 [00:06<00:02, 35.40it/s]
+Loading weights:  54%|█████▎    | 103/192 [00:06<00:02, 33.12it/s]
+Loading weights:  59%|█████▉    | 114/192 [00:06<00:01, 40.94it/s]
+Loading weights:  66%|██████▌   | 126/192 [00:06<00:01, 46.02it/s]
+Loading weights:  69%|██████▉   | 132/192 [00:07<00:01, 43.07it/s]
+Loading weights:  71%|███████▏  | 137/192 [00:07<00:01, 41.99it/s]
+Loading weights:  76%|███████▌  | 146/192 [00:07<00:01, 43.94it/s]
+Loading weights:  80%|███████▉  | 153/192 [00:07<00:00, 43.99it/s]
+Loading weights:  86%|████████▋ | 166/192 [00:07<00:00, 52.50it/s]
+Loading weights:  90%|████████▉ | 172/192 [00:07<00:00, 47.75it/s]
+Loading weights:  93%|█████████▎| 178/192 [00:08<00:00, 42.75it/s]
+Loading weights:  95%|█████████▌| 183/192 [00:08<00:00, 35.21it/s]
+Loading weights: 100%|██████████| 192/192 [00:08<00:00, 22.95it/s]
+275m confirm intact 3.109 wipe 5.662 checks 0.0 0.0
+275m confirm h=1 recovered {'all': 0.312, 'new': 0.37, 'seen': 0.278, 'copy': 0.264, 'pos_1_15': 0.519, 'pos_16_255': 0.335, 'pos_256_1023': 0.303}
+275m confirm h=2 recovered {'all': 0.482, 'new': 0.575, 'seen': 0.431, 'copy': 0.396, 'pos_1_15': 0.78, 'pos_16_255': 0.521, 'pos_256_1023': 0.467}
+275m confirm h=4 recovered {'all': 0.637, 'new': 0.744, 'seen': 0.579, 'copy': 0.536, 'pos_1_15': 0.93, 'pos_16_255': 0.69, 'pos_256_1023': 0.618}
+275m confirm h=8 recovered {'all': 0.761, 'new': 0.861, 'seen': 0.71, 'copy': 0.655, 'pos_1_15': 0.976, 'pos_16_255': 0.827, 'pos_256_1023': 0.737}
+275m confirm h=16 recovered {'all': 0.847, 'new': 0.925, 'seen': 0.813, 'copy': 0.753, 'pos_1_15': 0.99, 'pos_16_255': 0.911, 'pos_256_1023': 0.825}
+275m confirm h=32 recovered {'all': 0.903, 'new': 0.956, 'seen': 0.881, 'copy': 0.834, 'pos_1_15': 0.996, 'pos_16_255': 0.954, 'pos_256_1023': 0.886}
+275m confirm h=64 recovered {'all': 0.939, 'new': 0.974, 'seen': 0.923, 'copy': 0.898, 'pos_1_15': 0.998, 'pos_16_255': 0.979, 'pos_256_1023': 0.925}
+275m confirm h=128 recovered {'all': 0.966, 'new': 0.986, 'seen': 0.956, 'copy': 0.945, 'pos_1_15': 0.999, 'pos_16_255': 0.993, 'pos_256_1023': 0.957}
+275m confirm h=256 recovered {'all': 0.984, 'new': 0.995, 'seen': 0.979, 'copy': 0.972, 'pos_1_15': 1.0, 'pos_16_255': 0.997, 'pos_256_1023': 0.98}
+275m confirm h=512 recovered {'all': 0.994, 'new': 1.0, 'seen': 0.991, 'copy': 0.987, 'pos_1_15': 1.0, 'pos_16_255': 0.999, 'pos_256_1023': 0.992}
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/320 [00:17<1:31:48, 17.27s/it]
+Loading weights:   1%|          | 2/320 [00:17<38:00,  7.17s/it]  
+Loading weights:  19%|█▉        | 62/320 [00:17<00:36,  7.07it/s]
+Loading weights:  29%|██▉       | 93/320 [00:18<00:22, 10.18it/s]
+Loading weights:  35%|███▍      | 111/320 [00:19<00:18, 11.52it/s]
+Loading weights:  38%|███▊      | 123/320 [00:20<00:15, 12.72it/s]
+Loading weights:  41%|████▏     | 132/320 [00:20<00:13, 13.51it/s]
+Loading weights:  43%|████▎     | 139/320 [00:20<00:12, 14.64it/s]
+Loading weights:  45%|████▌     | 144/320 [00:21<00:11, 15.16it/s]
+Loading weights:  46%|████▋     | 148/320 [00:21<00:11, 14.90it/s]
+Loading weights:  48%|████▊     | 152/320 [00:21<00:10, 15.50it/s]
+Loading weights:  50%|████▉     | 159/320 [00:22<00:09, 16.86it/s]
+Loading weights:  51%|█████     | 162/320 [00:22<00:10, 15.75it/s]
+Loading weights:  53%|█████▎    | 170/320 [00:22<00:07, 19.66it/s]
+Loading weights:  56%|█████▌    | 178/320 [00:22<00:06, 22.57it/s]
+Loading weights:  57%|█████▋    | 182/320 [00:23<00:06, 21.03it/s]
+Loading weights:  58%|█████▊    | 186/320 [00:23<00:08, 16.62it/s]
+Loading weights:  62%|██████▏   | 197/320 [00:23<00:05, 22.03it/s]
+Loading weights:  62%|██████▎   | 200/320 [00:23<00:06, 19.93it/s]
+Loading weights:  64%|██████▍   | 205/320 [00:24<00:05, 20.12it/s]
+Loading weights:  66%|██████▋   | 212/320 [00:24<00:05, 21.08it/s]
+Loading weights:  69%|██████▉   | 221/320 [00:24<00:03, 25.14it/s]
+Loading weights:  70%|███████   | 225/320 [00:25<00:04, 21.23it/s]
+Loading weights:  73%|███████▎  | 234/320 [00:25<00:03, 25.37it/s]
+Loading weights:  74%|███████▍  | 238/320 [00:25<00:04, 17.10it/s]
+Loading weights:  76%|███████▌  | 242/320 [00:25<00:04, 19.37it/s]
+Loading weights:  79%|███████▉  | 253/320 [00:26<00:03, 21.80it/s]
+Loading weights:  81%|████████  | 259/320 [00:26<00:02, 22.00it/s]
+Loading weights:  84%|████████▍ | 269/320 [00:26<00:02, 25.43it/s]
+Loading weights:  85%|████████▌ | 273/320 [00:27<00:01, 25.70it/s]
+Loading weights:  86%|████████▋ | 276/320 [00:27<00:01, 23.45it/s]
+Loading weights:  87%|████████▋ | 279/320 [00:27<00:02, 17.43it/s]
+Loading weights:  90%|█████████ | 288/320 [00:27<00:01, 23.94it/s]
+Loading weights:  91%|█████████▏| 292/320 [00:28<00:01, 15.14it/s]
+Loading weights:  96%|█████████▌| 306/320 [00:28<00:00, 23.06it/s]
+Loading weights:  97%|█████████▋| 311/320 [00:29<00:00, 22.64it/s]
+Loading weights:  98%|█████████▊| 314/320 [00:29<00:00, 23.31it/s]
+Loading weights: 100%|██████████| 320/320 [00:29<00:00, 10.96it/s]
+./.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+qwen-0.8B confirm intact 2.819 wipe 5.76 checks 4.76837158203125e-07 0.0
+qwen-0.8B confirm h=1 recovered {'all': 0.342, 'new': 0.342, 'seen': 0.315, 'copy': 0.428, 'pos_1_15': 0.524, 'pos_16_255': 0.346, 'pos_256_1023': 0.339}
+qwen-0.8B confirm h=2 recovered {'all': 0.571, 'new': 0.583, 'seen': 0.53, 'copy': 0.646, 'pos_1_15': 0.777, 'pos_16_255': 0.587, 'pos_256_1023': 0.563}
+qwen-0.8B confirm h=4 recovered {'all': 0.757, 'new': 0.787, 'seen': 0.702, 'copy': 0.799, 'pos_1_15': 0.939, 'pos_16_255': 0.776, 'pos_256_1023': 0.748}
+qwen-0.8B confirm h=8 recovered {'all': 0.857, 'new': 0.894, 'seen': 0.803, 'copy': 0.87, 'pos_1_15': 0.983, 'pos_16_255': 0.881, 'pos_256_1023': 0.847}
+qwen-0.8B confirm h=16 recovered {'all': 0.913, 'new': 0.943, 'seen': 0.873, 'copy': 0.909, 'pos_1_15': 0.995, 'pos_16_255': 0.94, 'pos_256_1023': 0.903}
+qwen-0.8B confirm h=32 recovered {'all': 0.948, 'new': 0.968, 'seen': 0.924, 'copy': 0.938, 'pos_1_15': 0.998, 'pos_16_255': 0.973, 'pos_256_1023': 0.939}
+qwen-0.8B confirm h=64 recovered {'all': 0.97, 'new': 0.982, 'seen': 0.957, 'copy': 0.964, 'pos_1_15': 0.999, 'pos_16_255': 0.99, 'pos_256_1023': 0.963}
+qwen-0.8B confirm h=128 recovered {'all': 0.985, 'new': 0.99, 'seen': 0.978, 'copy': 0.985, 'pos_1_15': 1.0, 'pos_16_255': 0.997, 'pos_256_1023': 0.981}
+qwen-0.8B confirm h=256 recovered {'all': 0.994, 'new': 0.995, 'seen': 0.99, 'copy': 0.997, 'pos_1_15': 1.0, 'pos_16_255': 0.999, 'pos_256_1023': 0.992}
+qwen-0.8B confirm h=512 recovered {'all': 0.998, 'new': 0.998, 'seen': 0.996, 'copy': 1.0, 'pos_1_15': 1.0, 'pos_16_255': 1.0, 'pos_256_1023': 0.997}
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/286 [00:13<1:05:07, 13.71s/it]
+Loading weights:   1%|          | 2/286 [00:26<1:02:21, 13.18s/it]
+Loading weights:   2%|▏         | 6/286 [00:26<14:21,  3.08s/it]  
+Loading weights:   3%|▎         | 8/286 [00:26<09:16,  2.00s/it]
+Loading weights:   4%|▍         | 11/286 [00:27<05:23,  1.18s/it]
+Loading weights:   6%|▌         | 16/286 [00:27<02:39,  1.69it/s]
+Loading weights:   7%|▋         | 19/286 [00:27<02:04,  2.14it/s]
+Loading weights:   7%|▋         | 21/286 [00:28<01:53,  2.33it/s]
+Loading weights:   9%|▉         | 27/286 [00:28<01:00,  4.31it/s]
+Loading weights:  10%|█         | 30/286 [00:28<00:47,  5.38it/s]
+Loading weights:  12%|█▏        | 33/286 [00:29<00:44,  5.71it/s]
+Loading weights:  12%|█▏        | 35/286 [00:30<01:06,  3.75it/s]
+Loading weights:  14%|█▍        | 40/286 [00:31<00:52,  4.65it/s]
+Loading weights:  15%|█▍        | 42/286 [00:31<00:54,  4.50it/s]
+Loading weights:  15%|█▌        | 43/286 [00:31<00:53,  4.55it/s]
+Loading weights:  16%|█▌        | 46/286 [00:32<00:40,  5.91it/s]
+Loading weights:  19%|█▊        | 53/286 [00:32<00:21, 10.67it/s]
+Loading weights:  19%|█▉        | 55/286 [00:33<00:33,  6.96it/s]
+Loading weights:  20%|█▉        | 57/286 [00:33<00:31,  7.32it/s]
+Loading weights:  21%|██        | 60/286 [00:33<00:29,  7.76it/s]
+Loading weights:  22%|██▏       | 62/286 [00:33<00:31,  7.15it/s]
+Loading weights:  22%|██▏       | 63/286 [00:34<00:31,  7.19it/s]
+Loading weights:  23%|██▎       | 67/286 [00:34<00:33,  6.63it/s]
+Loading weights:  26%|██▌       | 74/286 [00:34<00:18, 11.29it/s]
+Loading weights:  27%|██▋       | 76/286 [00:35<00:23,  8.86it/s]
+Loading weights:  28%|██▊       | 79/286 [00:37<00:54,  3.81it/s]
+Loading weights:  28%|██▊       | 80/286 [00:37<00:55,  3.72it/s]
+Loading weights:  30%|██▉       | 85/286 [00:38<00:40,  5.02it/s]
+Loading weights:  31%|███       | 88/286 [00:38<00:33,  6.00it/s]
+Loading weights:  32%|███▏      | 91/286 [00:38<00:27,  7.15it/s]
+Loading weights:  33%|███▎      | 93/286 [00:38<00:23,  8.14it/s]
+Loading weights:  34%|███▎      | 96/286 [00:39<00:20,  9.23it/s]
+Loading weights:  36%|███▌      | 103/286 [00:39<00:16, 11.13it/s]
+Loading weights:  38%|███▊      | 108/286 [00:39<00:12, 14.45it/s]
+Loading weights:  38%|███▊      | 110/286 [00:39<00:13, 12.77it/s]
+Loading weights:  39%|███▉      | 112/286 [00:40<00:23,  7.38it/s]
+Loading weights:  40%|███▉      | 114/286 [00:41<00:31,  5.39it/s]
+Loading weights:  42%|████▏     | 120/286 [00:41<00:18,  8.86it/s]
+Loading weights:  44%|████▎     | 125/286 [00:42<00:15, 10.49it/s]
+Loading weights:  45%|████▌     | 129/286 [00:42<00:21,  7.28it/s]
+Loading weights:  47%|████▋     | 133/286 [00:43<00:19,  7.78it/s]
+Loading weights:  47%|████▋     | 135/286 [00:44<00:26,  5.61it/s]
+Loading weights:  50%|█████     | 143/286 [00:45<00:20,  7.09it/s]
+Loading weights:  52%|█████▏    | 149/286 [00:45<00:16,  8.30it/s]
+Loading weights:  52%|█████▏    | 150/286 [00:45<00:19,  6.97it/s]
+Loading weights:  53%|█████▎    | 153/286 [00:47<00:27,  4.85it/s]
+Loading weights:  54%|█████▍    | 155/286 [00:47<00:26,  4.86it/s]
+Loading weights:  56%|█████▋    | 161/286 [00:47<00:17,  7.24it/s]
+Loading weights:  57%|█████▋    | 162/286 [00:48<00:17,  7.28it/s]
+Loading weights:  57%|█████▋    | 164/286 [00:48<00:17,  7.03it/s]
+Loading weights:  58%|█████▊    | 167/286 [00:48<00:14,  8.12it/s]
+Loading weights:  59%|█████▉    | 169/286 [00:49<00:20,  5.68it/s]
+Loading weights:  60%|█████▉    | 171/286 [00:50<00:29,  3.87it/s]
+Loading weights:  60%|██████    | 173/286 [00:50<00:25,  4.35it/s]
+Loading weights:  61%|██████    | 174/286 [00:51<00:32,  3.47it/s]
+Loading weights:  61%|██████    | 175/286 [00:53<01:17,  1.44it/s]
+Loading weights:  63%|██████▎   | 180/286 [00:54<00:36,  2.91it/s]
+Loading weights:  63%|██████▎   | 181/286 [00:55<00:55,  1.89it/s]
+Loading weights:  64%|██████▍   | 184/286 [00:56<00:40,  2.49it/s]
+Loading weights:  66%|██████▌   | 188/286 [00:56<00:25,  3.86it/s]
+Loading weights:  67%|██████▋   | 193/286 [00:56<00:15,  5.88it/s]
+Loading weights:  69%|██████▉   | 197/286 [00:57<00:13,  6.54it/s]
+Loading weights:  70%|██████▉   | 199/286 [00:57<00:13,  6.68it/s]
+Loading weights:  70%|██████▉   | 200/286 [00:57<00:15,  5.50it/s]
+Loading weights:  71%|███████   | 203/286 [00:58<00:16,  5.18it/s]
+Loading weights:  72%|███████▏  | 207/286 [00:59<00:14,  5.50it/s]
+Loading weights:  73%|███████▎  | 208/286 [00:59<00:13,  5.74it/s]
+Loading weights:  75%|███████▌  | 215/286 [00:59<00:06, 10.34it/s]
+Loading weights:  77%|███████▋  | 219/286 [00:59<00:05, 11.53it/s]
+Loading weights:  78%|███████▊  | 223/286 [01:00<00:06, 10.22it/s]
+Loading weights:  79%|███████▉  | 227/286 [01:00<00:05, 11.76it/s]
+Loading weights:  80%|████████  | 229/286 [01:01<00:06,  8.87it/s]
+Loading weights:  81%|████████▏ | 233/286 [01:01<00:04, 11.34it/s]
+Loading weights:  83%|████████▎ | 237/286 [01:01<00:03, 13.65it/s]
+Loading weights:  85%|████████▍ | 242/286 [01:02<00:04, 10.54it/s]
+Loading weights:  87%|████████▋ | 248/286 [01:02<00:03, 10.88it/s]
+Loading weights:  90%|████████▉ | 257/286 [01:02<00:01, 17.82it/s]
+Loading weights:  91%|█████████▏| 261/286 [01:02<00:01, 18.51it/s]
+Loading weights:  92%|█████████▏| 264/286 [01:03<00:01, 15.98it/s]
+Loading weights:  93%|█████████▎| 267/286 [01:03<00:01, 15.18it/s]
+Loading weights:  94%|█████████▍| 270/286 [01:04<00:01, 10.27it/s]
+Loading weights:  95%|█████████▌| 272/286 [01:04<00:01,  9.58it/s]
+Loading weights:  96%|█████████▌| 274/286 [01:04<00:01,  7.43it/s]
+Loading weights:  97%|█████████▋| 276/286 [01:05<00:01,  6.98it/s]
+Loading weights:  98%|█████████▊| 279/286 [01:05<00:00,  9.24it/s]
+Loading weights:  99%|█████████▉| 284/286 [01:05<00:00, 13.90it/s]
+Loading weights: 100%|██████████| 286/286 [01:05<00:00,  4.37it/s]
+810m confirm intact 2.727 wipe 5.763 checks 0.0 0.0
+810m confirm h=1 recovered {'all': 0.3, 'new': 0.335, 'seen': 0.246, 'copy': 0.355, 'pos_1_15': 0.617, 'pos_16_255': 0.309, 'pos_256_1023': 0.293}
+810m confirm h=2 recovered {'all': 0.462, 'new': 0.537, 'seen': 0.382, 'copy': 0.482, 'pos_1_15': 0.843, 'pos_16_255': 0.482, 'pos_256_1023': 0.451}
+810m confirm h=4 recovered {'all': 0.605, 'new': 0.707, 'seen': 0.511, 'copy': 0.587, 'pos_1_15': 0.94, 'pos_16_255': 0.637, 'pos_256_1023': 0.591}
+810m confirm h=8 recovered {'all': 0.72, 'new': 0.827, 'seen': 0.628, 'copy': 0.68, 'pos_1_15': 0.978, 'pos_16_255': 0.77, 'pos_256_1023': 0.701}
+810m confirm h=16 recovered {'all': 0.805, 'new': 0.898, 'seen': 0.732, 'copy': 0.756, 'pos_1_15': 0.99, 'pos_16_255': 0.863, 'pos_256_1023': 0.785}
+810m confirm h=32 recovered {'all': 0.872, 'new': 0.941, 'seen': 0.82, 'copy': 0.828, 'pos_1_15': 0.996, 'pos_16_255': 0.932, 'pos_256_1023': 0.852}
+810m confirm h=64 recovered {'all': 0.925, 'new': 0.972, 'seen': 0.89, 'copy': 0.894, 'pos_1_15': 0.999, 'pos_16_255': 0.975, 'pos_256_1023': 0.908}
+810m confirm h=128 recovered {'all': 0.963, 'new': 0.992, 'seen': 0.941, 'copy': 0.944, 'pos_1_15': 1.001, 'pos_16_255': 0.992, 'pos_256_1023': 0.953}
+810m confirm h=256 recovered {'all': 0.987, 'new': 1.002, 'seen': 0.975, 'copy': 0.977, 'pos_1_15': 1.001, 'pos_16_255': 0.998, 'pos_256_1023': 0.983}
+810m confirm h=512 recovered {'all': 0.997, 'new': 1.004, 'seen': 0.991, 'copy': 0.993, 'pos_1_15': 0.999, 'pos_16_255': 0.999, 'pos_256_1023': 0.996}
+ROUND20B_DONE

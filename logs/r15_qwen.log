@@ -1,0 +1,302 @@
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/320 [00:15<1:24:57, 15.98s/it]
+Loading weights:   1%|          | 2/320 [00:16<35:44,  6.74s/it]  
+Loading weights:  36%|███▌      | 115/320 [00:16<00:14, 13.68it/s]
+Loading weights:  42%|████▎     | 136/320 [00:17<00:12, 15.22it/s]
+Loading weights:  47%|████▋     | 149/320 [00:18<00:11, 14.98it/s]
+Loading weights:  49%|████▉     | 158/320 [00:18<00:10, 15.85it/s]
+Loading weights:  52%|█████▏    | 165/320 [00:18<00:09, 17.10it/s]
+Loading weights:  53%|█████▎    | 171/320 [00:19<00:09, 15.23it/s]
+Loading weights:  57%|█████▋    | 181/320 [00:19<00:07, 18.54it/s]
+Loading weights:  58%|█████▊    | 186/320 [00:20<00:08, 15.22it/s]
+Loading weights:  59%|█████▉    | 190/320 [00:20<00:07, 16.55it/s]
+Loading weights:  62%|██████▏   | 198/320 [00:20<00:05, 20.38it/s]
+Loading weights:  63%|██████▎   | 202/320 [00:20<00:06, 18.25it/s]
+Loading weights:  64%|██████▍   | 205/320 [00:21<00:07, 14.42it/s]
+Loading weights:  66%|██████▋   | 212/320 [00:21<00:05, 19.45it/s]
+Loading weights:  69%|██████▉   | 220/320 [00:22<00:05, 18.27it/s]
+Loading weights:  70%|███████   | 225/320 [00:22<00:04, 21.23it/s]
+Loading weights:  72%|███████▏  | 229/320 [00:22<00:03, 22.97it/s]
+Loading weights:  73%|███████▎  | 234/320 [00:22<00:04, 20.37it/s]
+Loading weights:  75%|███████▍  | 239/320 [00:23<00:05, 15.25it/s]
+Loading weights:  78%|███████▊  | 248/320 [00:23<00:03, 20.82it/s]
+Loading weights:  79%|███████▉  | 254/320 [00:23<00:03, 18.71it/s]
+Loading weights:  80%|████████  | 257/320 [00:24<00:04, 14.67it/s]
+Loading weights:  83%|████████▎ | 266/320 [00:24<00:02, 21.11it/s]
+Loading weights:  85%|████████▌ | 273/320 [00:24<00:02, 17.76it/s]
+Loading weights:  87%|████████▋ | 279/320 [00:25<00:02, 15.81it/s]
+Loading weights:  91%|█████████ | 290/320 [00:25<00:01, 22.42it/s]
+Loading weights:  93%|█████████▎| 297/320 [00:25<00:01, 21.86it/s]
+Loading weights:  94%|█████████▍| 301/320 [00:26<00:00, 19.95it/s]
+Loading weights:  95%|█████████▌| 305/320 [00:26<00:00, 20.83it/s]
+Loading weights:  96%|█████████▋| 308/320 [00:26<00:00, 17.94it/s]
+Loading weights:  97%|█████████▋| 311/320 [00:26<00:00, 19.14it/s]
+Loading weights:  98%|█████████▊| 315/320 [00:27<00:00, 16.95it/s]
+Loading weights: 100%|██████████| 320/320 [00:27<00:00, 11.81it/s]
+./.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+0.8B intact drop 12.941
+0.8B intact max induction per attn layer {3: 0.034, 7: 0.036, 11: 0.964, 15: 0.987, 19: 0.858, 23: 0.673} max prev-token {3: 0.035, 7: 0.023, 11: 0.031, 15: 0.033, 19: 0.07, 23: 0.005}
+0.8B all_gdn_conv_history 0.022
+0.8B all_conv_history_off max induction per attn layer {3: 0.015, 7: 0.011, 11: 0.011, 15: 0.011, 19: 0.013, 23: 0.013} max prev-token {3: 0.049, 7: 0.012, 11: 0.012, 15: 0.011, 19: 0.01, 23: 0.014}
+0.8B all_gdn_no_memory 0.759
+0.8B all_gdn_q_history 1.003
+0.8B all_gdn_k_history 1.037
+0.8B all_gdn_v_history 0.034
+0.8B L0q_history 0.998
+0.8B L0k_history 0.995
+0.8B L0v_history 1.001
+0.8B L1q_history 1.0
+0.8B L1k_history 1.003
+0.8B L1v_history 1.003
+0.8B L2q_history 1.0
+0.8B L2k_history 1.001
+0.8B L2v_history 1.0
+0.8B L4q_history 1.0
+0.8B L4k_history 0.999
+0.8B L4v_history 0.996
+0.8B L5q_history 1.0
+0.8B L5k_history 1.0
+0.8B L5v_history 1.001
+0.8B L6q_history 0.999
+0.8B L6k_history 0.998
+0.8B L6v_history 0.997
+0.8B L8q_history 1.005
+0.8B L8k_history 1.008
+0.8B L8v_history 1.007
+0.8B L9q_history 1.001
+0.8B L9k_history 1.0
+0.8B L9v_history 0.999
+0.8B L10q_history 1.0
+0.8B L10k_history 1.011
+0.8B L10v_history 1.013
+0.8B L12q_history 1.0
+0.8B L12k_history 1.005
+0.8B L12v_history 1.006
+0.8B L13q_history 1.001
+0.8B L13k_history 0.997
+0.8B L13v_history 1.002
+0.8B L14q_history 1.0
+0.8B L14k_history 1.002
+0.8B L14v_history 0.506
+0.8B L16q_history 1.0
+0.8B L16k_history 0.999
+0.8B L16v_history 0.996
+0.8B L17q_history 1.0
+0.8B L17k_history 1.032
+0.8B L17v_history 1.0
+0.8B L18q_history 1.0
+0.8B L18k_history 1.0
+0.8B L18v_history 0.998
+0.8B L20q_history 1.0
+0.8B L20k_history 1.0
+0.8B L20v_history 1.001
+0.8B L21q_history 1.0
+0.8B L21k_history 1.005
+0.8B L21v_history 1.009
+0.8B L22q_history 0.998
+0.8B L22k_history 1.001
+0.8B L22v_history 1.009
+0.8B top5_layer_conv [(0.506, 14, 'v'), (0.995, 0, 'k'), (0.996, 16, 'v'), (0.996, 4, 'v'), (0.997, 6, 'v')]
+0.8B carrier [14, 'v']
+0.8B carrier_history 0.506
+0.8B carrier_keep_t1 0.999
+0.8B carrier_no_memory 1.004
+0.8B carrier_history_and_no_memory 0.611
+0.8B patch_q_proj_only 1.0
+0.8B patch_k_proj_only 0.753
+0.8B patch_v_proj_only 0.997
+0.8B carrier_off max induction per attn layer {3: 0.034, 7: 0.036, 11: 0.964, 15: 0.166, 19: 0.209, 23: 0.159} max prev-token {3: 0.035, 7: 0.023, 11: 0.031, 15: 0.027, 19: 0.1, 23: 0.021}
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/320 [00:11<59:03, 11.11s/it]
+Loading weights:   2%|▏         | 6/320 [00:11<07:36,  1.45s/it]
+Loading weights:   3%|▎         | 10/320 [00:11<03:59,  1.30it/s]
+Loading weights:   4%|▍         | 12/320 [00:12<03:11,  1.61it/s]
+Loading weights:   4%|▍         | 14/320 [00:12<02:27,  2.07it/s]
+Loading weights:   6%|▌         | 19/320 [00:12<01:17,  3.89it/s]
+Loading weights:   7%|▋         | 21/320 [00:13<01:19,  3.76it/s]
+Loading weights:   7%|▋         | 23/320 [00:13<01:05,  4.53it/s]
+Loading weights:   8%|▊         | 26/320 [00:13<00:55,  5.29it/s]
+Loading weights:   9%|▉         | 28/320 [00:14<01:02,  4.69it/s]
+Loading weights:  10%|█         | 33/320 [00:14<00:37,  7.58it/s]
+Loading weights:  11%|█▏        | 36/320 [00:15<00:42,  6.69it/s]
+Loading weights:  12%|█▏        | 38/320 [00:15<00:36,  7.67it/s]
+Loading weights:  12%|█▎        | 40/320 [00:16<01:04,  4.32it/s]
+Loading weights:  14%|█▍        | 44/320 [00:16<00:48,  5.70it/s]
+Loading weights:  14%|█▍        | 46/320 [00:17<00:43,  6.25it/s]
+Loading weights:  15%|█▍        | 47/320 [00:17<00:49,  5.50it/s]
+Loading weights:  16%|█▌        | 50/320 [00:17<00:34,  7.81it/s]
+Loading weights:  16%|█▋        | 52/320 [00:17<00:31,  8.59it/s]
+Loading weights:  17%|█▋        | 55/320 [00:17<00:26, 10.07it/s]
+Loading weights:  18%|█▊        | 57/320 [00:17<00:23, 11.02it/s]
+Loading weights:  19%|█▉        | 61/320 [00:18<00:25, 10.14it/s]
+Loading weights:  20%|██        | 65/320 [00:18<00:29,  8.72it/s]
+Loading weights:  21%|██        | 67/320 [00:19<00:28,  8.74it/s]
+Loading weights:  22%|██▏       | 70/320 [00:19<00:24, 10.35it/s]
+Loading weights:  23%|██▎       | 74/320 [00:20<00:30,  8.18it/s]
+Loading weights:  25%|██▍       | 79/320 [00:20<00:22, 10.60it/s]
+Loading weights:  25%|██▌       | 81/320 [00:20<00:29,  8.06it/s]
+Loading weights:  26%|██▋       | 84/320 [00:20<00:23, 10.01it/s]
+Loading weights:  27%|██▋       | 86/320 [00:21<00:21, 10.71it/s]
+Loading weights:  28%|██▊       | 89/320 [00:21<00:24,  9.37it/s]
+Loading weights:  29%|██▉       | 92/320 [00:21<00:19, 11.80it/s]
+Loading weights:  29%|██▉       | 94/320 [00:23<00:52,  4.34it/s]
+Loading weights:  31%|███       | 99/320 [00:23<00:33,  6.63it/s]
+Loading weights:  32%|███▏      | 101/320 [00:23<00:35,  6.18it/s]
+Loading weights:  33%|███▎      | 105/320 [00:23<00:23,  8.96it/s]
+Loading weights:  33%|███▎      | 107/320 [00:23<00:22,  9.39it/s]
+Loading weights:  35%|███▍      | 111/320 [00:24<00:16, 12.39it/s]
+Loading weights:  36%|███▌      | 114/320 [00:24<00:21,  9.52it/s]
+Loading weights:  37%|███▋      | 117/320 [00:24<00:21,  9.65it/s]
+Loading weights:  37%|███▋      | 119/320 [00:25<00:25,  7.80it/s]
+Loading weights:  38%|███▊      | 121/320 [00:25<00:24,  8.02it/s]
+Loading weights:  39%|███▉      | 125/320 [00:25<00:18, 10.49it/s]
+Loading weights:  40%|████      | 128/320 [00:26<00:18, 10.60it/s]
+Loading weights:  41%|████      | 130/320 [00:26<00:18, 10.09it/s]
+Loading weights:  41%|████▏     | 132/320 [00:26<00:28,  6.66it/s]
+Loading weights:  42%|████▏     | 133/320 [00:27<00:33,  5.51it/s]
+Loading weights:  43%|████▎     | 139/320 [00:27<00:23,  7.83it/s]
+Loading weights:  45%|████▍     | 143/320 [00:28<00:18,  9.50it/s]
+Loading weights:  45%|████▌     | 145/320 [00:28<00:17, 10.25it/s]
+Loading weights:  46%|████▌     | 147/320 [00:28<00:21,  8.22it/s]
+Loading weights:  46%|████▋     | 148/320 [00:29<00:28,  5.99it/s]
+Loading weights:  47%|████▋     | 149/320 [00:29<00:27,  6.11it/s]
+Loading weights:  47%|████▋     | 151/320 [00:29<00:23,  7.29it/s]
+Loading weights:  48%|████▊     | 152/320 [00:29<00:25,  6.48it/s]
+Loading weights:  48%|████▊     | 153/320 [00:29<00:32,  5.14it/s]
+Loading weights:  49%|████▉     | 157/320 [00:30<00:17,  9.44it/s]
+Loading weights:  50%|████▉     | 159/320 [00:30<00:14, 10.87it/s]
+Loading weights:  52%|█████▏    | 166/320 [00:30<00:08, 18.34it/s]
+Loading weights:  53%|█████▎    | 169/320 [00:31<00:17,  8.57it/s]
+Loading weights:  54%|█████▍    | 172/320 [00:31<00:20,  7.27it/s]
+Loading weights:  56%|█████▋    | 180/320 [00:32<00:13, 10.68it/s]
+Loading weights:  57%|█████▋    | 182/320 [00:32<00:12, 10.92it/s]
+Loading weights:  57%|█████▊    | 184/320 [00:32<00:13, 10.18it/s]
+Loading weights:  58%|█████▊    | 186/320 [00:33<00:16,  8.09it/s]
+Loading weights:  58%|█████▊    | 187/320 [00:33<00:18,  7.12it/s]
+Loading weights:  60%|█████▉    | 191/320 [00:33<00:13,  9.56it/s]
+Loading weights:  61%|██████    | 195/320 [00:34<00:15,  7.96it/s]
+Loading weights:  62%|██████▏   | 199/320 [00:34<00:12,  9.68it/s]
+Loading weights:  63%|██████▎   | 201/320 [00:35<00:19,  6.24it/s]
+Loading weights:  63%|██████▎   | 202/320 [00:35<00:21,  5.62it/s]
+Loading weights:  64%|██████▍   | 204/320 [00:35<00:17,  6.76it/s]
+Loading weights:  64%|██████▍   | 205/320 [00:35<00:19,  5.93it/s]
+Loading weights:  64%|██████▍   | 206/320 [00:36<00:22,  5.05it/s]
+Loading weights:  65%|██████▌   | 209/320 [00:36<00:14,  7.58it/s]
+Loading weights:  66%|██████▋   | 212/320 [00:36<00:11,  9.41it/s]
+Loading weights:  67%|██████▋   | 214/320 [00:36<00:09, 10.83it/s]
+Loading weights:  68%|██████▊   | 216/320 [00:36<00:08, 11.56it/s]
+Loading weights:  69%|██████▉   | 220/320 [00:37<00:10,  9.86it/s]
+Loading weights:  70%|██████▉   | 223/320 [00:37<00:07, 12.41it/s]
+Loading weights:  70%|███████   | 225/320 [00:38<00:14,  6.67it/s]
+Loading weights:  72%|███████▏  | 229/320 [00:38<00:10,  8.76it/s]
+Loading weights:  73%|███████▎  | 234/320 [00:38<00:09,  9.14it/s]
+Loading weights:  74%|███████▍  | 236/320 [00:39<00:08,  9.91it/s]
+Loading weights:  74%|███████▍  | 238/320 [00:39<00:12,  6.52it/s]
+Loading weights:  76%|███████▋  | 244/320 [00:40<00:07, 10.08it/s]
+Loading weights:  78%|███████▊  | 248/320 [00:40<00:06, 10.55it/s]
+Loading weights:  78%|███████▊  | 250/320 [00:40<00:06, 10.14it/s]
+Loading weights:  79%|███████▉  | 252/320 [00:40<00:07,  8.94it/s]
+Loading weights:  79%|███████▉  | 254/320 [00:41<00:12,  5.45it/s]
+Loading weights:  80%|████████  | 257/320 [00:41<00:08,  7.02it/s]
+Loading weights:  81%|████████  | 259/320 [00:42<00:11,  5.44it/s]
+Loading weights:  81%|████████▏ | 260/320 [00:42<00:10,  5.71it/s]
+Loading weights:  82%|████████▏ | 263/320 [00:42<00:07,  7.59it/s]
+Loading weights:  83%|████████▎ | 265/320 [00:43<00:07,  7.17it/s]
+Loading weights:  83%|████████▎ | 266/320 [00:43<00:07,  7.32it/s]
+Loading weights:  84%|████████▍ | 270/320 [00:43<00:05,  9.10it/s]
+Loading weights:  85%|████████▌ | 272/320 [00:43<00:04, 10.36it/s]
+Loading weights:  86%|████████▌ | 275/320 [00:44<00:05,  8.00it/s]
+Loading weights:  87%|████████▋ | 277/320 [00:44<00:05,  8.54it/s]
+Loading weights:  87%|████████▋ | 279/320 [00:44<00:04,  8.56it/s]
+Loading weights:  89%|████████▉ | 286/320 [00:44<00:02, 15.30it/s]
+Loading weights:  90%|█████████ | 288/320 [00:45<00:03,  8.85it/s]
+Loading weights:  91%|█████████ | 290/320 [00:45<00:03,  9.71it/s]
+Loading weights:  91%|█████████▏| 292/320 [00:46<00:04,  6.76it/s]
+Loading weights:  92%|█████████▏| 294/320 [00:46<00:04,  6.45it/s]
+Loading weights:  94%|█████████▍| 300/320 [00:46<00:01, 11.97it/s]
+Loading weights:  95%|█████████▍| 303/320 [00:47<00:02,  7.31it/s]
+Loading weights:  95%|█████████▌| 305/320 [00:47<00:01,  8.38it/s]
+Loading weights:  96%|█████████▌| 307/320 [00:48<00:02,  5.65it/s]
+Loading weights:  97%|█████████▋| 309/320 [00:48<00:01,  6.55it/s]
+Loading weights:  97%|█████████▋| 311/320 [00:49<00:01,  5.03it/s]
+Loading weights:  99%|█████████▉| 316/320 [00:49<00:00,  7.77it/s]
+Loading weights:  99%|█████████▉| 318/320 [00:49<00:00,  8.83it/s]
+Loading weights: 100%|██████████| 320/320 [00:49<00:00,  6.44it/s]
+./.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+2B intact drop 12.725
+2B intact max induction per attn layer {3: 0.061, 7: 0.056, 11: 0.955, 15: 0.985, 19: 0.848, 23: 0.629} max prev-token {3: 0.026, 7: 0.028, 11: 0.023, 15: 0.023, 19: 0.059, 23: 0.007}
+2B all_gdn_conv_history 0.009
+2B all_conv_history_off max induction per attn layer {3: 0.012, 7: 0.011, 11: 0.011, 15: 0.011, 19: 0.012, 23: 0.012} max prev-token {3: 0.025, 7: 0.011, 11: 0.011, 15: 0.012, 19: 0.015, 23: 0.011}
+2B all_gdn_no_memory 0.688
+2B all_gdn_q_history 1.007
+2B all_gdn_k_history 0.91
+2B all_gdn_v_history 0.027
+2B L0q_history 1.0
+2B L0k_history 0.996
+2B L0v_history 1.005
+2B L1q_history 1.002
+2B L1k_history 1.003
+2B L1v_history 1.003
+2B L2q_history 1.001
+2B L2k_history 1.002
+2B L2v_history 1.002
+2B L4q_history 1.001
+2B L4k_history 0.999
+2B L4v_history 0.999
+2B L5q_history 1.001
+2B L5k_history 0.999
+2B L5v_history 1.002
+2B L6q_history 1.0
+2B L6k_history 0.999
+2B L6v_history 1.0
+2B L8q_history 1.005
+2B L8k_history 0.998
+2B L8v_history 1.005
+2B L9q_history 1.001
+2B L9k_history 0.999
+2B L9v_history 0.999
+2B L10q_history 1.0
+2B L10k_history 1.007
+2B L10v_history 1.011
+2B L12q_history 1.001
+2B L12k_history 1.01
+2B L12v_history 1.008
+2B L13q_history 1.0
+2B L13k_history 0.999
+2B L13v_history 1.006
+2B L14q_history 1.0
+2B L14k_history 1.004
+2B L14v_history 0.577
+2B L16q_history 1.0
+2B L16k_history 0.999
+2B L16v_history 0.996
+2B L17q_history 1.0
+2B L17k_history 1.016
+2B L17v_history 1.0
+2B L18q_history 1.0
+2B L18k_history 1.0
+2B L18v_history 0.998
+2B L20q_history 1.0
+2B L20k_history 1.0
+2B L20v_history 1.0
+2B L21q_history 1.0
+2B L21k_history 1.002
+2B L21v_history 1.002
+2B L22q_history 0.999
+2B L22k_history 0.999
+2B L22v_history 1.004
+2B top5_layer_conv [(0.577, 14, 'v'), (0.996, 0, 'k'), (0.996, 16, 'v'), (0.998, 18, 'v'), (0.998, 8, 'k')]
+2B carrier [14, 'v']
+2B carrier_history 0.577
+2B carrier_keep_t1 1.0
+2B carrier_no_memory 1.004
+2B carrier_history_and_no_memory 0.796
+2B patch_q_proj_only 1.002
+2B patch_k_proj_only 0.914
+2B patch_v_proj_only 0.998
+2B carrier_off max induction per attn layer {3: 0.061, 7: 0.056, 11: 0.955, 15: 0.165, 19: 0.227, 23: 0.218} max prev-token {3: 0.026, 7: 0.028, 11: 0.023, 15: 0.024, 19: 0.089, 23: 0.021}
+ROUND15_EXPLORE_DONE

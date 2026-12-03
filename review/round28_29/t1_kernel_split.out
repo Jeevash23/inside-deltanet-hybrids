@@ -1,0 +1,21 @@
+qwen kernel object: <function torch_chunk_gated_delta_rule at 0x7fe3698802c0> <function torch_chunk_gated_delta_rule at 0x7fe3698800e0>
+ 1.053e-06  olmicro a. full output vs reference
+ 8.179e-07  olmicro a. full final state vs reference
+ 8.784e-07  olmicro b. state after K tokens vs reference
+ 1.240e-06  olmicro c. split output vs full output
+ 8.280e-07  olmicro c. split output vs reference
+ 0.000e+00  olmicro d. suffix positions before the padding, change when padding changes (abs)
+ 0.000e+00  olmicro d. permuted rows with permuted states vs original
+ 4.133e-01  olmicro (power) states given to the wrong rows, rel diff, min
+ 3.678e-01  olmicro (power) no initial state, rel diff, min
+ 1.419e-06  olmicro b. state after K tokens vs reference (K not multiple of 64)
+ 7.976e-07  qwen a. full output vs reference
+ 6.634e-07  qwen a. full final state vs reference
+ 8.508e-07  qwen b. state after K tokens vs reference
+ 9.920e-07  qwen c. split output vs full output
+ 7.976e-07  qwen c. split output vs reference
+ 0.000e+00  qwen d. suffix positions before the padding, change when padding changes (abs)
+ 0.000e+00  qwen d. permuted rows with permuted states vs original
+ 3.336e-01  qwen (power) states given to the wrong rows, rel diff, min
+ 2.856e-01  qwen (power) no initial state, rel diff, min
+ 8.656e-07  qwen b. state after K tokens vs reference (K not multiple of 64)

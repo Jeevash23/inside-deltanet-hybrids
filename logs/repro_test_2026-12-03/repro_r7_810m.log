@@ -1,0 +1,52 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]Loading weights:   0%|          | 1/286 [00:03<14:44,  3.10s/it]Loading weights:   1%|          | 3/286 [00:05<08:30,  1.80s/it]Loading weights:   4%|▍         | 11/286 [00:05<01:38,  2.80it/s]Loading weights:   5%|▍         | 14/286 [00:06<01:16,  3.55it/s]Loading weights:   6%|▌         | 17/286 [00:06<01:02,  4.30it/s]Loading weights:   7%|▋         | 19/286 [00:06<00:55,  4.83it/s]Loading weights:   9%|▉         | 26/286 [00:06<00:27,  9.46it/s]Loading weights:  10%|█         | 30/286 [00:07<00:22, 11.26it/s]Loading weights:  12%|█▏        | 35/286 [00:07<00:25,  9.69it/s]Loading weights:  14%|█▍        | 40/286 [00:08<00:23, 10.62it/s]Loading weights:  16%|█▌        | 46/286 [00:08<00:18, 12.92it/s]Loading weights:  18%|█▊        | 51/286 [00:08<00:15, 15.01it/s]Loading weights:  19%|█▉        | 55/286 [00:09<00:17, 13.42it/s]Loading weights:  21%|██        | 60/286 [00:09<00:16, 13.41it/s]Loading weights:  23%|██▎       | 66/286 [00:09<00:12, 17.85it/s]Loading weights:  25%|██▍       | 71/286 [00:09<00:11, 19.04it/s]Loading weights:  26%|██▌       | 74/286 [00:09<00:11, 18.63it/s]Loading weights:  27%|██▋       | 78/286 [00:10<00:10, 20.31it/s]Loading weights:  28%|██▊       | 81/286 [00:10<00:16, 12.23it/s]Loading weights:  29%|██▉       | 84/286 [00:11<00:18, 10.79it/s]Loading weights:  31%|███       | 88/286 [00:11<00:17, 11.16it/s]Loading weights:  34%|███▍      | 98/286 [00:11<00:09, 20.02it/s]Loading weights:  36%|███▋      | 104/286 [00:11<00:08, 22.70it/s]Loading weights:  38%|███▊      | 109/286 [00:12<00:10, 16.89it/s]Loading weights:  40%|███▉      | 114/286 [00:12<00:09, 17.67it/s]Loading weights:  41%|████      | 117/286 [00:12<00:09, 18.73it/s]Loading weights:  43%|████▎     | 123/286 [00:12<00:08, 19.84it/s]Loading weights:  44%|████▍     | 127/286 [00:13<00:11, 14.19it/s]Loading weights:  47%|████▋     | 133/286 [00:13<00:09, 16.01it/s]Loading weights:  47%|████▋     | 135/286 [00:13<00:09, 16.14it/s]Loading weights:  49%|████▉     | 141/286 [00:14<00:07, 19.11it/s]Loading weights:  51%|█████▏    | 147/286 [00:14<00:05, 23.67it/s]Loading weights:  53%|█████▎    | 151/286 [00:14<00:08, 15.25it/s]Loading weights:  54%|█████▍    | 155/286 [00:14<00:07, 17.20it/s]Loading weights:  56%|█████▌    | 160/286 [00:14<00:05, 21.35it/s]Loading weights:  57%|█████▋    | 164/286 [00:15<00:05, 21.73it/s]Loading weights:  59%|█████▉    | 169/286 [00:15<00:05, 20.25it/s]Loading weights:  60%|██████    | 173/286 [00:15<00:06, 16.82it/s]Loading weights:  62%|██████▏   | 176/286 [00:15<00:05, 18.57it/s]Loading weights:  63%|██████▎   | 179/286 [00:16<00:08, 12.82it/s]Loading weights:  64%|██████▎   | 182/286 [00:16<00:08, 12.53it/s]Loading weights:  68%|██████▊   | 194/286 [00:16<00:04, 22.32it/s]Loading weights:  70%|██████▉   | 199/286 [00:16<00:03, 25.43it/s]Loading weights:  71%|███████▏  | 204/286 [00:17<00:04, 17.63it/s]Loading weights:  73%|███████▎  | 208/286 [00:17<00:05, 15.13it/s]Loading weights:  74%|███████▍  | 211/286 [00:17<00:04, 16.17it/s]Loading weights:  77%|███████▋  | 219/286 [00:18<00:02, 22.67it/s]Loading weights:  78%|███████▊  | 223/286 [00:18<00:03, 15.97it/s]Loading weights:  79%|███████▉  | 227/286 [00:19<00:04, 12.42it/s]Loading weights:  84%|████████▍ | 241/286 [00:19<00:01, 23.73it/s]Loading weights:  86%|████████▌ | 245/286 [00:19<00:01, 22.57it/s]Loading weights:  87%|████████▋ | 249/286 [00:20<00:02, 16.16it/s]Loading weights:  88%|████████▊ | 252/286 [00:20<00:02, 16.70it/s]Loading weights:  91%|█████████▏| 261/286 [00:20<00:01, 21.80it/s]Loading weights:  92%|█████████▏| 264/286 [00:20<00:01, 21.35it/s]Loading weights:  93%|█████████▎| 267/286 [00:21<00:01, 14.87it/s]Loading weights:  94%|█████████▍| 269/286 [00:21<00:01, 11.51it/s]Loading weights:  96%|█████████▌| 275/286 [00:21<00:00, 12.25it/s]Loading weights: 100%|██████████| 286/286 [00:21<00:00, 13.01it/s]
+810m intact 12.821
+810m frac_L0qnow 1.001
+810m frac_L0know 0.999
+810m frac_L0vnow 0.986
+810m frac_L1qnow 0.999
+810m frac_L1know 1.0
+810m frac_L1vnow 1.0
+810m frac_L2qnow 1.001
+810m frac_L2know 1.003
+810m frac_L2vnow 1.003
+810m frac_L3qnow 1.0
+810m frac_L3know 0.998
+810m frac_L3vnow 0.994
+810m frac_L5qnow 1.004
+810m frac_L5know 1.001
+810m frac_L5vnow 1.007
+810m frac_L6qnow 1.0
+810m frac_L6know 1.04
+810m frac_L6vnow 0.998
+810m frac_L7qnow 1.001
+810m frac_L7know 1.005
+810m frac_L7vnow 1.002
+810m frac_L8qnow 0.999
+810m frac_L8know 1.001
+810m frac_L8vnow 0.089
+810m frac_L10qnow 1.0
+810m frac_L10know 0.999
+810m frac_L10vnow 0.996
+810m frac_L11qnow 1.0
+810m frac_L11know 1.0
+810m frac_L11vnow 1.004
+810m frac_L12qnow 1.001
+810m frac_L12know 0.996
+810m frac_L12vnow 0.997
+810m frac_L13qnow 1.0
+810m frac_L13know 0.998
+810m frac_L13vnow 1.004
+810m carrier 8
+810m n_layers_v_below_0.5 1
+810m frac_carrier_keep_t1 0.999
+810m frac_carrier_no_memory 0.989
+810m target_attn_layer 9
+810m frac_patch_q_proj_only 0.995
+810m frac_patch_k_proj_only 0.107
+810m ind_intact_L4 [0.02, 0.017, 0.047, 0.898, 0.03, 0.026, 0.018, 0.024, 0.003, 0.053, 0.019, 0.023, 0.002, 0.019, 0.025, 0.067]
+810m ind_intact_L9 [0.058, 0.072, 0.021, 0.261, 0.925, 0.141, 0.081, 0.143, 0.045, 0.243, 0.14, 0.182, 0.679, 0.531, 0.152, 0.063]
+810m ind_intact_L14 [0.567, 0.841, 0.017, 0.097, 0.059, 0.184, 0.331, 0.475, 0.037, 0.03, 0.017, 0.32, 0.04, 0.202, 0.242, 0.023]
+810m ind_carrier_vnow_L4 [0.02, 0.017, 0.047, 0.898, 0.03, 0.026, 0.018, 0.024, 0.003, 0.053, 0.019, 0.023, 0.002, 0.019, 0.025, 0.067]
+810m ind_carrier_vnow_L9 [0.04, 0.03, 0.005, 0.033, 0.016, 0.013, 0.05, 0.081, 0.012, 0.076, 0.061, 0.084, 0.028, 0.021, 0.071, 0.024]
+810m ind_carrier_vnow_L14 [0.033, 0.037, 0.011, 0.016, 0.018, 0.023, 0.022, 0.029, 0.017, 0.014, 0.013, 0.024, 0.017, 0.028, 0.023, 0.015]

@@ -1,0 +1,78 @@
+qwen-tiny passage 0 done
+qwen-tiny passage 1 done
+qwen-tiny passage 2 done
+qwen-tiny passage 3 done
+qwen-tiny passage 5 done
+qwen-tiny all margin A 0.59 B 0.36 p(curly) A 0.0 B 2.29e-06
+qwen-tiny all B<-A last_group                share -0.041 [-1.57, 0.24]   p(curly) 0.0000
+qwen-tiny all B<-A last2                     share -0.119 [-1.55, 0.38]   p(curly) 0.0000
+qwen-tiny all B<-A first_group               share 2.051 [0.80, 5.02]   p(curly) 0.0000
+qwen-tiny all B<-A all_gdn                   share 2.225 [-0.33, 11.42]   p(curly) 0.0000
+qwen-tiny all B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0000
+qwen-tiny all B<-cross last_group            share 0.710 [-2.47, 3.63]   p(curly) 0.0000
+qwen-tiny all B<-cross all_gdn               share -0.751 [-25.87, 16.71]   p(curly) 0.0000
+qwen-tiny all B<-cross_straight last_group   share 0.594 [-2.87, 4.54]   p(curly) 0.0000
+qwen-tiny all B<-cross_straight all_gdn      share -0.307 [-26.20, 18.66]   p(curly) 0.0000
+qwen-tiny all A<-B last_group                share 0.291 [-1.87, 0.48]   p(curly) 0.0000
+qwen-tiny all A<-B last2                     share 0.764 [-1.32, 8.07]   p(curly) 0.0000
+qwen-tiny all A<-B all_gdn                   share 3.141 [0.47, 21.58]   p(curly) 0.0000
+qwen-tiny all A<-cross_straight last_group   share 0.287 [-3.88, 5.42]   p(curly) 0.0000
+qwen-tiny open margin A 0.79 B 0.03 p(curly) A 0.0 B 1.97e-06
+qwen-tiny open B<-A last_group                share 0.057 [-0.17, 0.14]   p(curly) 0.0000
+qwen-tiny open B<-A last2                     share -0.076 [-0.31, 0.16]   p(curly) 0.0000
+qwen-tiny open B<-A first_group               share 0.679 [0.21, 1.01]   p(curly) 0.0000
+qwen-tiny open B<-A all_gdn                   share 0.788 [-0.56, 2.02]   p(curly) 0.0000
+qwen-tiny open B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0000
+qwen-tiny open B<-cross last_group            share 0.265 [-0.14, 0.95]   p(curly) 0.0000
+qwen-tiny open B<-cross all_gdn               share -0.209 [-3.64, 1.71]   p(curly) 0.0000
+qwen-tiny open B<-cross_straight last_group   share 0.357 [0.11, 1.32]   p(curly) 0.0000
+qwen-tiny open B<-cross_straight all_gdn      share -0.331 [-5.00, 1.05]   p(curly) 0.0000
+qwen-tiny open A<-B last_group                share 0.055 [-0.20, 0.12]   p(curly) 0.0000
+qwen-tiny open A<-B last2                     share 0.359 [-0.37, 1.51]   p(curly) 0.0000
+qwen-tiny open A<-B all_gdn                   share 0.762 [-0.31, 2.59]   p(curly) 0.0000
+qwen-tiny open A<-cross_straight last_group   share 0.188 [-0.67, 0.47]   p(curly) 0.0000
+qwen-tiny apos margin A 0.39 B 0.7 p(curly) A 0.0 B 2.61e-06
+qwen-tiny apos B<-A last_group                share 0.204 [-0.86, 2.44]   p(curly) 0.0000
+qwen-tiny apos B<-A last2                     share -0.012 [-2.63, 6.98]   p(curly) 0.0000
+qwen-tiny apos B<-A first_group               share -1.368 [-5.42, 3.33]   p(curly) 0.0000
+qwen-tiny apos B<-A all_gdn                   share -1.355 [-9.02, 12.57]   p(curly) 0.0000
+qwen-tiny apos B<-A identity                  share 0.000 [-0.00, 0.00]   p(curly) 0.0000
+qwen-tiny apos B<-cross last_group            share -0.400 [-4.47, 4.16]   p(curly) 0.0000
+qwen-tiny apos B<-cross all_gdn               share 0.598 [-59.26, 26.75]   p(curly) 0.0000
+qwen-tiny apos B<-cross_straight last_group   share 0.003 [-6.91, 3.46]   p(curly) 0.0000
+qwen-tiny apos B<-cross_straight all_gdn      share -0.366 [-50.45, 28.28]   p(curly) 0.0000
+qwen-tiny apos A<-B last_group                share -0.297 [-3.85, 6.33]   p(curly) 0.0000
+qwen-tiny apos A<-B last2                     share -0.244 [-2.52, 0.74]   p(curly) 0.0000
+qwen-tiny apos A<-B all_gdn                   share -2.785 [-10.88, 8.79]   p(curly) 0.0000
+qwen-tiny apos A<-cross_straight last_group   share 0.040 [-6.22, 10.05]   p(curly) 0.0000
+qwen-tiny passages 5 of 6 identity max diff 1.05e-05
+qwen-tiny writing A                              {'curly': 0, 'straight': 0, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 0}
+qwen-tiny writing B                              {'curly': 0, 'straight': 0, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 0}
+qwen-tiny writing B<-A last_group                {'curly': 0, 'straight': 0, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 0}
+qwen-tiny writing B<-A all_gdn                   {'curly': 0, 'straight': 0, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 0}
+qwen-tiny writing B<-cross last_group            {'curly': 0, 'straight': 0, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 0}
+qwen-tiny writing B<-cross_straight last_group   {'curly': 0, 'straight': 1, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 1}
+qwen-tiny writing A<-B last_group                {'curly': 0, 'straight': 0, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 0}
+qwen-tiny writing A<-B all_gdn                   {'curly': 0, 'straight': 0, 'passages': 2, 'passages_mostly_curly': 0, 'passages_mostly_straight': 0}
+qwen-tiny 'A' ' TREE手忙 meliputiendis campground incarcer'
+qwen-tiny 'B' '鹿児/theme�밴 stanie珠宝'
+qwen-tiny 'B<-A last_group' 'ier strategi_CLICKED قت立下 منخفضة'
+qwen-tiny 'B<-A all_gdn' ' gute里有水体_half Auflösung chiude'
+qwen-tiny 'B<-cross last_group' '鹿児 sieht fornitore許多MFkušen'
+qwen-tiny 'B<-cross_straight last_group' "鹿児 인류pliers '</ corto эффект"
+qwen-tiny 'A<-B last_group' ' TREE手忙)。 endeavor регистрацию Vodafone'
+qwen-tiny 'A<-B all_gdn' '주년 removal نینين.Article словарь'
+qwen-tiny R32_MODEL_DONE
+./review/round31_32/t6_end_to_end.py:77: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  lp = ref(r["passage"], r["partner"], cn, C); refs[cn] = float(lp[enc(tc)[0]] - lp[enc(to)[0]]); d = abs(refs[cn] - r[cn])
+
+================ independent check ================
+conditions in the script's rows: 15 | not in my table: [] | in my table but not in rows: []
+main rows: 10 rows x 15 conditions, largest |script - cache route| in the margin = 8.58e-06 at (1, 0, 'A')
+power: pairs of conditions with the same margin (within 1e-3) in EVERY row, so this test cannot tell them apart: [('B', 'B<-A identity')]
+       pairs equal in some rows only: {} of 10 rows
+       identity_maxdiff reported by the script: 1.049041748046875e-05
+free writing: 16 rows of 6 tokens, mismatching rows vs cache-route greedy: 0; conditions ['A', 'A<-B all_gdn', 'A<-B last_group', 'B', 'B<-A all_gdn', 'B<-A last_group', 'B<-cross last_group', 'B<-cross_straight last_group']; passages [0, 2]
+power: distinct token sequences among the conditions, per passage: {0: 8, 2: 8} of 8
+exit 0

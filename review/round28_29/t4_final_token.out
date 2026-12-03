@@ -1,0 +1,18 @@
+passage 0 done 44 s
+passage 1 done 87 s
+passage 4 done 129 s
+passage 5 done 173 s
+passage 8 done 217 s
+passage 9 done 262 s
+passage 12 done 307 s
+passage 13 done 348 s
+identity max diff 1.52587890625e-05
+all   n= 40 margin A   2.17 B  -9.50 | share of the gap: {'B<-SA': 0.789, 'B<-S1': 0.108, 'B<-S2': 0.762, 'run P1': 0.242, 'run P2': 0.944} | mean p(conv): {'A': 0.264, 'B': 1.72e-05, 'B<-SA': 0.0985, 'B<-S1': 6.98e-05, 'B<-S2': 0.0866, 'run P1': 0.000776, 'run P2': 0.239}
+comma n= 24 margin A   1.86 B -10.28 | share of the gap: {'B<-SA': 0.775, 'B<-S1': 0.085, 'B<-S2': 0.751, 'run P1': 0.201, 'run P2': 0.955} | mean p(conv): {'A': 0.414, 'B': 1.93e-05, 'B<-SA': 0.143, 'B<-S1': 5.59e-05, 'B<-S2': 0.124, 'run P1': 0.000239, 'run P2': 0.368}
+stop  n= 16 margin A   2.64 B  -8.33 | share of the gap: {'B<-SA': 0.813, 'B<-S1': 0.145, 'B<-S2': 0.779, 'run P1': 0.309, 'run P2': 0.927} | mean p(conv): {'A': 0.0398, 'B': 1.41e-05, 'B<-SA': 0.0315, 'B<-S1': 9.07e-05, 'B<-S2': 0.0299, 'run P1': 0.00158, 'run P2': 0.0452}
+per passage B<-SA / B<-S1 / B<-S2: {0: [0.78, 0.1, 0.75], 1: [0.79, 0.09, 0.75], 4: [0.74, 0.1, 0.7], 5: [0.82, 0.09, 0.8], 8: [0.76, 0.16, 0.73], 9: [0.78, 0.1, 0.76], 12: [0.78, 0.1, 0.77], 13: [0.84, 0.13, 0.81]}
+fit [0, 1, 4, 5] | norm D 5.29 D1 4.59 D2 5.21 | cos(D, D1) 0.156 cos(D, D2) 0.987 cos(D1, D2) 0.154
+fit [8, 9, 12, 13] | norm D 5.46 D1 3.66 D2 5.36 | cos(D, D1) 0.12 cos(D, D2) 0.989 cos(D1, D2) 0.077
+add component, all   n= 40 share of the gap: {'D (as round 29)': 0.768, 'D1 final token only': 0.095, 'D2 document without final mark': 0.743}
+add component, comma n= 24 share of the gap: {'D (as round 29)': 0.754, 'D1 final token only': 0.076, 'D2 document without final mark': 0.731}
+add component, stop  n= 16 share of the gap: {'D (as round 29)': 0.792, 'D1 final token only': 0.126, 'D2 document without final mark': 0.762}

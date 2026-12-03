@@ -1,0 +1,17 @@
+1.4b 256 carrier_vnow 0.228
+1.4b 256 carrier_keep_t1 1.0
+1.4b 256 carrier_no_memory 1.008
+1.4b 256 patch_q_proj_only 1.0
+1.4b 256 patch_k_proj_only 0.181
+1.4b min other v 0.993 min qk 0.996
+Traceback (most recent call last):
+  File "./src/r8_confirm_sizes.py", line 23, in <module>
+    base = drops(); res[f"{L}|intact"] = float(base.mean())
+           ^^^^^^^
+  File "./src/r8_confirm_sizes.py", line 21, in drops
+    out.append(token_losses(m, ids[b:b+BS]))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./src/common.py", line 66, in token_losses
+    lg = m.lm_head(h[b, s:e]).float()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 392.00 MiB. GPU 0 has a total capacity of 5.69 GiB of which 175.56 MiB is free. Process 1324318 has 1.94 GiB memory in use. Including non-PyTorch memory, this process has 3.57 GiB memory in use. Of the allocated memory 3.23 GiB is allocated by PyTorch, and 232.27 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

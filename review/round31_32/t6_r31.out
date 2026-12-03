@@ -1,0 +1,56 @@
+qwen-tiny passage 0 done
+qwen-tiny passage 1 done
+qwen-tiny passage 2 done
+qwen-tiny passage 3 done
+qwen-tiny passage 4 done
+qwen-tiny passage 5 done
+qwen-tiny B<-A last1                 share -0.137 [-1.53, 1.76]   p(conv) 0.0000
+qwen-tiny B<-A last2                 share -0.080 [-1.50, 1.59]   p(conv) 0.0000
+qwen-tiny B<-A last3                 share -0.128 [-3.28, 3.29]   p(conv) 0.0000
+qwen-tiny B<-A second_last           share -0.047 [-1.69, 1.36]   p(conv) 0.0000
+qwen-tiny B<-A first_group           share 0.234 [-7.57, 6.20]   p(conv) 0.0000
+qwen-tiny B<-A all_gdn               share -0.139 [-10.02, 9.81]   p(conv) 0.0000
+qwen-tiny B<-A all_but_last2         share -0.026 [-8.98, 9.72]   p(conv) 0.0000
+qwen-tiny B<-A identity              share -0.000 [-0.00, 0.00]   p(conv) 0.0000
+qwen-tiny B<-cross last2             share 0.118 [-1.01, 1.75]   p(conv) 0.0000
+qwen-tiny B<-cross all_gdn           share 0.699 [-1.77, 4.01]   p(conv) 0.0000
+qwen-tiny B<-cross_plain last2       share 0.356 [-2.14, 3.11]   p(conv) 0.0000
+qwen-tiny B<-cross_plain all_gdn     share 0.709 [-1.76, 4.06]   p(conv) 0.0000
+qwen-tiny A<-B last1                 share -0.043 [-1.28, 0.52]   p(conv) 0.0000
+qwen-tiny A<-B last2                 share 0.099 [-1.44, 1.43]   p(conv) 0.0000
+qwen-tiny A<-B all_gdn               share 0.355 [-4.56, 2.56]   p(conv) 0.0000
+qwen-tiny p(conv) A 0.0 B 4.97e-06 identity max diff 1.81e-05
+qwen-tiny writing A                          {'spaced': 0, 'ordinary': 0, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 0}
+qwen-tiny writing B                          {'spaced': 0, 'ordinary': 0, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 0}
+qwen-tiny writing B<-A last1                 {'spaced': 0, 'ordinary': 0, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 0}
+qwen-tiny writing B<-A last2                 {'spaced': 0, 'ordinary': 1, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 1}
+qwen-tiny writing B<-A all_gdn               {'spaced': 0, 'ordinary': 1, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 1}
+qwen-tiny writing B<-cross last2             {'spaced': 0, 'ordinary': 0, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 0}
+qwen-tiny writing B<-cross all_gdn           {'spaced': 0, 'ordinary': 1, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 1}
+qwen-tiny writing B<-cross_plain all_gdn     {'spaced': 0, 'ordinary': 1, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 1}
+qwen-tiny writing A<-B last2                 {'spaced': 0, 'ordinary': 0, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 0}
+qwen-tiny writing A<-B all_gdn               {'spaced': 0, 'ordinary': 1, 'passages': 3, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 1}
+qwen-tiny 'A' ' CenватеirementsWiki הת抹'
+qwen-tiny 'B' 'WithNameează 과거 można termés删'
+qwen-tiny 'B<-A last1' 'ودية Inject cardio strains strandedναν'
+qwen-tiny 'B<-A last2' ' cdr黑夜 التراhigher="__向世界'
+qwen-tiny 'B<-A all_gdn' ' путешеств详情页ของโรงแรมใน Schlerenza bisogni'
+qwen-tiny 'B<-cross last2' "utupaniete(EVENT ['./ поли"
+qwen-tiny 'B<-cross all_gdn' ' cosiddäch Encoding胃痛可能造成.ease'
+qwen-tiny 'B<-cross_plain all_gdn' ' micron spectatorsmb Friends -, Issue'
+qwen-tiny 'A<-B last2' 'benen西宁科技感信用等级 baterai Brit'
+qwen-tiny 'A<-B all_gdn' ' اضغط coincidence互 réputzicht剧组'
+qwen-tiny R31_MODEL_DONE
+./review/round31_32/t6_end_to_end.py:77: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  lp = ref(r["passage"], r["partner"], cn, C); refs[cn] = float(lp[enc(tc)[0]] - lp[enc(to)[0]]); d = abs(refs[cn] - r[cn])
+
+================ independent check ================
+conditions in the script's rows: 17 | not in my table: [] | in my table but not in rows: []
+main rows: 12 rows x 17 conditions, largest |script - cache route| in the margin = 9.54e-06 at (2, 1, 'B<-A all_but_last2')
+power: pairs of conditions with the same margin (within 1e-3) in EVERY row, so this test cannot tell them apart: [('B', 'B<-A identity')]
+       pairs equal in some rows only: {} of 12 rows
+       identity_maxdiff reported by the script: 1.811981201171875e-05
+free writing: 30 rows of 6 tokens, mismatching rows vs cache-route greedy: 0; conditions ['A', 'A<-B all_gdn', 'A<-B last2', 'B', 'B<-A all_gdn', 'B<-A last1', 'B<-A last2', 'B<-cross all_gdn', 'B<-cross last2', 'B<-cross_plain all_gdn']; passages [0, 2, 4]
+power: distinct token sequences among the conditions, per passage: {0: 10, 2: 10, 4: 10} of 10
+exit 0

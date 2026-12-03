@@ -1,0 +1,134 @@
+450m passages up to 4 done
+450m passages up to 6 done
+450m passages up to 8 done
+450m passages up to 10 done
+450m passages up to 12 done
+450m passages up to 14 done
+450m A                            {'spaced': 26, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': 1.17, 'margin_comma_last8': 0.46}
+450m B                            {'spaced': 0, 'ordinary': 41, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.13, 'margin_comma_last8': -6.06}
+450m B<-A last_group              {'spaced': 53, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': -0.89, 'margin_comma_last8': 1.26}
+450m B<-cross last_group          {'spaced': 41, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': -0.84, 'margin_comma_last8': 0.48}
+450m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 32, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.37, 'margin_comma_last8': -6.17}
+450m A<-B last_group              {'spaced': 0, 'ordinary': 31, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -4.01, 'margin_comma_last8': -4.65}
+450m 'A' ' poor girl was a very good girl , and I think she was very fond of her master ; but I don’t think she liked the idea of being alone . I think she was '
+450m 'B' ' poor fellow was a very good man, and I think he was a good man, but he was a very poor man, and I think he was a very poor man, and I think he was'
+450m 'B<-A last_group' ' poor fellow was a very good man , and I think he was a very good man ; but he was a very poor man ; he was a very poor man ; he was a very poor man ;'
+450m 'B<-cross last_group' ' whaleman , who was a friend of the family , was a great admirer of the whale , and he would come to the house , and he would take a whale , and he wo'
+450m 'B<-cross_plain last_group' ' Spanish war had just begun, and the Spanish war was a terrible thing. The Spanish war was a terrible thing. The Spanish war was a terrible thing. The'
+450m 'A<-B last_group' ' poor girl is a very good girl, and I am sure she will be a good one, if she is not too much confined. I am sure I shall be very happy here, and I sha'
+450m R30_MODEL_DONE
+qwen-0.8B passages up to 4 done
+qwen-0.8B passages up to 6 done
+qwen-0.8B passages up to 8 done
+qwen-0.8B passages up to 10 done
+qwen-0.8B passages up to 12 done
+qwen-0.8B passages up to 14 done
+qwen-0.8B A                            {'spaced': 31, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': 0.8, 'margin_comma_last8': 0.96}
+qwen-0.8B B                            {'spaced': 0, 'ordinary': 30, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.22, 'margin_comma_last8': -5.36}
+qwen-0.8B B<-A last_group              {'spaced': 32, 'ordinary': 8, 'share_spaced': 0.8, 'passages_mostly_spaced': 6, 'passages_with_punct': 8, 'margin_comma_first8': -1.76, 'margin_comma_last8': 0.4}
+qwen-0.8B B<-cross last_group          {'spaced': 17, 'ordinary': 13, 'share_spaced': 0.57, 'passages_mostly_spaced': 3, 'passages_with_punct': 8, 'margin_comma_first8': -1.4, 'margin_comma_last8': -1.16}
+qwen-0.8B B<-cross_plain last_group    {'spaced': 0, 'ordinary': 43, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -5.88, 'margin_comma_last8': -5.12}
+qwen-0.8B A<-B last_group              {'spaced': 0, 'ordinary': 33, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -2.95, 'margin_comma_last8': -2.7}
+qwen-0.8B 'A' ' poor old man , who was a very good cook , was a very good cook , and I think he was a very good cook ; but I don’t think he was a very good cook . I'
+qwen-0.8B 'B' ' poor old man, who was a very good cook, was a very good cook, but he was a very poor cook, and he was a very poor cook, and he was a very poor cook'
+qwen-0.8B 'B<-A last_group' ' poor old man was a very good man, and I think he was a very good man ; but I don’t think he was a very good man either . . .”\n\n“Ah !”'
+qwen-0.8B 'B<-cross last_group' ' poor man was a very good man , and I think he was a very good man , and I think he was a very good man , and I think he was a very good man , and I'
+qwen-0.8B 'B<-cross_plain last_group' ' poor man, I think, was a very poor man, and I suppose he was a very poor man, too. I am sure he was a very poor man, and I suppose he was a'
+qwen-0.8B 'A<-B last_group' ' poor old man, who was a very good cook, was a very good cook, and I think he was a very good cook, and I think he was a very good cook, and I think'
+qwen-0.8B R30_MODEL_DONE
+275m passages up to 4 done
+275m passages up to 6 done
+275m passages up to 8 done
+275m passages up to 10 done
+275m passages up to 12 done
+275m passages up to 14 done
+275m A                            {'spaced': 26, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': -0.3, 'margin_comma_last8': -0.14}
+275m B                            {'spaced': 0, 'ordinary': 38, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.05, 'margin_comma_last8': -5.69}
+275m B<-A last_group              {'spaced': 51, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': -2.42, 'margin_comma_last8': -0.44}
+275m B<-cross last_group          {'spaced': 61, 'ordinary': 13, 'share_spaced': 0.82, 'passages_mostly_spaced': 5, 'passages_with_punct': 7, 'margin_comma_first8': -2.36, 'margin_comma_last8': 1.2}
+275m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 30, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 7, 'margin_comma_first8': -5.66, 'margin_comma_last8': -5.2}
+275m A<-B last_group              {'spaced': 0, 'ordinary': 34, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -2.91, 'margin_comma_last8': -3.16}
+275m 'A' ' poor girl is a very good girl , and I think she is a very good girl to be sure .”\n\nI was silent for a moment ; then I said :\n\n“Miss Fairfax , I am so'
+275m 'B' ' poor girl is a very pretty girl, and I think she is a very pretty girl, too, but she is not a very pretty girl; and I think she is a very pretty girl'
+275m 'B<-A last_group' ' poor girl is a very pretty girl ; but she is not very pretty ; and I think she is a very pretty girl ; but she is not very pretty ; and I think she i'
+275m 'B<-cross last_group' ' only thing that was of interest to me was the fact that the whale was a whale, and that the whale was a whale . . . . . . . . . . . . . . .'
+275m 'B<-cross_plain last_group' ' only thing that was of interest to me was the fact that the whale was a whale, and that the whale was a whale. I was a whale, and the whale was a wha'
+275m 'A<-B last_group' ' poor girl is a very good girl, and I think she is a very good girl, too, and I think she is a very good girl, too.”\n\nI was not so sure of the truth'
+275m R30_MODEL_DONE
+810m passages up to 4 done
+810m passages up to 6 done
+810m passages up to 8 done
+810m passages up to 10 done
+810m passages up to 12 done
+810m passages up to 14 done
+810m A                            {'spaced': 32, 'ordinary': 1, 'share_spaced': 0.97, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': 0.27, 'margin_comma_last8': 0.73}
+810m B                            {'spaced': 0, 'ordinary': 35, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.63, 'margin_comma_last8': -6.13}
+810m B<-A last_group              {'spaced': 51, 'ordinary': 4, 'share_spaced': 0.93, 'passages_mostly_spaced': 6, 'passages_with_punct': 7, 'margin_comma_first8': -1.78, 'margin_comma_last8': 0.48}
+810m B<-cross last_group          {'spaced': 82, 'ordinary': 2, 'share_spaced': 0.98, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': -1.32, 'margin_comma_last8': 0.24}
+810m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 38, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.29, 'margin_comma_last8': -5.92}
+810m A<-B last_group              {'spaced': 0, 'ordinary': 30, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -4.42, 'margin_comma_last8': -4.55}
+810m 'A' ' only thing I could do was to read to her ; and I was afraid she would not like it . I was afraid she would not like it , and I was afraid she would n'
+810m 'B' ' only thing I could do was to read to her, and that was not so pleasant, for I had to read to her in the dark, and I could not see her face, and I cou'
+810m 'B<-A last_group' ' only thing I could do was to read to her ; and I was so glad when I found she liked it ; for I was so lonely myself ; and I was so glad when I found '
+810m 'B<-cross last_group' ' only thing that I could do was to read to the children . . . . . . . . . . . . . . . . . . . . . . . . . . . .'
+810m 'B<-cross_plain last_group' ' only thing that I could do was to read to the children, and that was not much. I had a little girl, a little girl, who was a very pretty child, and I'
+810m 'A<-B last_group' ' only thing I could do was to read to her, and that was not very pleasant either. I had a great deal of trouble with the postman, and he was very rude'
+810m R30_MODEL_DONE
+1.4b passages up to 4 done
+1.4b passages up to 6 done
+1.4b passages up to 8 done
+1.4b passages up to 10 done
+1.4b passages up to 12 done
+1.4b passages up to 14 done
+1.4b A                            {'spaced': 33, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': 0.57, 'margin_comma_last8': 2.13}
+1.4b B                            {'spaced': 0, 'ordinary': 32, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -7.14, 'margin_comma_last8': -6.48}
+1.4b B<-A last_group              {'spaced': 36, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': -0.7, 'margin_comma_last8': 0.94}
+1.4b B<-cross last_group          {'spaced': 64, 'ordinary': 1, 'share_spaced': 0.98, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': -0.32, 'margin_comma_last8': 1.13}
+1.4b B<-cross_plain last_group    {'spaced': 0, 'ordinary': 40, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -7.16, 'margin_comma_last8': -6.54}
+1.4b A<-B last_group              {'spaced': 0, 'ordinary': 28, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 7, 'margin_comma_first8': -5.91, 'margin_comma_last8': -5.1}
+1.4b 'A' ' only relief I had was from the garden ; and I used to sit there and look at the trees and flowers , and think how beautiful it would be if I could on'
+1.4b 'B' ' only thing that cheered me was the sight of the cat, and the thought that she was a companion to me. I had a little cat, you know, that I had brought'
+1.4b 'B<-A last_group' ' only thing that cheered me was the prospect of a new pupil ; and I was so glad when I heard that Miss Fairfax was coming to Thornfield ; for I had he'
+1.4b 'B<-cross last_group' ' only thing that cheered me was the sight of the sea , and the sound of the waves ; and I used to think of the old days when I was a boy , and used to'
+1.4b 'B<-cross_plain last_group' ' only thing that cheered me was the sight of the sea, and the sound of the waves, and the smell of the sea-breezes. I used to sit on the verandah, and'
+1.4b 'A<-B last_group' ' only relief I had was from the garden; and I used to sit there and look at the trees and flowers, and think how pleasant it would be to have a compan'
+1.4b R30_MODEL_DONE
+qwen-2B passages up to 4 done
+qwen-2B passages up to 6 done
+qwen-2B passages up to 8 done
+qwen-2B passages up to 10 done
+qwen-2B passages up to 12 done
+qwen-2B passages up to 14 done
+qwen-2B A                            {'spaced': 29, 'ordinary': 1, 'share_spaced': 0.97, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': 2.4, 'margin_comma_last8': 2.65}
+qwen-2B B                            {'spaced': 0, 'ordinary': 36, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.29, 'margin_comma_last8': -6.32}
+qwen-2B B<-A last_group              {'spaced': 28, 'ordinary': 11, 'share_spaced': 0.72, 'passages_mostly_spaced': 6, 'passages_with_punct': 8, 'margin_comma_first8': -0.2, 'margin_comma_last8': 0.14}
+qwen-2B B<-cross last_group          {'spaced': 18, 'ordinary': 14, 'share_spaced': 0.56, 'passages_mostly_spaced': 4, 'passages_with_punct': 8, 'margin_comma_first8': -0.18, 'margin_comma_last8': -0.02}
+qwen-2B B<-cross_plain last_group    {'spaced': 0, 'ordinary': 35, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.14, 'margin_comma_last8': -6.24}
+qwen-2B A<-B last_group              {'spaced': 0, 'ordinary': 39, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -2.63, 'margin_comma_last8': -3.39}
+qwen-2B 'A' ' poor girl was a very pretty one , and I wish I had had her to be my companion . I am sure I should have liked her very much .”\n\nI was not at all surp'
+qwen-2B 'B' ' poor girl was a very pretty one, and I was very fond of her; but I don’t think she liked me very much, for she was a very shy girl, and I was a very'
+qwen-2B 'B<-A last_group' ' poor girl was a very pretty one , and I was very fond of her ; but I don’t think she liked me very much either .”\n\n“Did you ever love her?”\n\n“Ah'
+qwen-2B 'B<-cross last_group' ' poor girl was a very pretty one , and I was very fond of her ; but I never could get her to talk to me . . . I was so lonely , and I was so glad to'
+qwen-2B 'B<-cross_plain last_group' ' poor girl was a very pretty one, and I was very fond of her; but I never could get her to talk to me. I was so lonely, and I was so glad to have you'
+qwen-2B 'A<-B last_group' ' poor girl was a very pretty one, and I was very fond of her; but I don’t think she liked me very much, either. I was a very pretty girl myself, and I'
+qwen-2B R30_MODEL_DONE
+2.7b passages up to 4 done
+2.7b passages up to 6 done
+2.7b passages up to 8 done
+2.7b passages up to 10 done
+2.7b passages up to 12 done
+2.7b passages up to 14 done
+2.7b A                            {'spaced': 38, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 8, 'passages_with_punct': 8, 'margin_comma_first8': 0.91, 'margin_comma_last8': 0.83}
+2.7b B                            {'spaced': 0, 'ordinary': 36, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.58, 'margin_comma_last8': -6.68}
+2.7b B<-A last_group              {'spaced': 0, 'ordinary': 34, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -3.1, 'margin_comma_last8': -2.74}
+2.7b B<-cross last_group          {'spaced': 0, 'ordinary': 34, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -3.15, 'margin_comma_last8': -2.8}
+2.7b B<-cross_plain last_group    {'spaced': 0, 'ordinary': 41, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -6.66, 'margin_comma_last8': -6.19}
+2.7b A<-B last_group              {'spaced': 4, 'ordinary': 31, 'share_spaced': 0.11, 'passages_mostly_spaced': 0, 'passages_with_punct': 8, 'margin_comma_first8': -2.98, 'margin_comma_last8': -2.68}
+2.7b 'A' ' other day , when I asked her if she had heard of the death of the old lady in the next street , she said , ‘No , ma’am , I have not ; but I have hear'
+2.7b 'B' ' truth is, I am a little nervous, and I like to have some one to talk to. I am not so very fond of reading, and I don’t like to go out in the evening'
+2.7b 'B<-A last_group' ' truth is, I am a little nervous, and I like to have some one to talk to. I am not so very fond of reading, and I don’t like to go out in the evening'
+2.7b 'B<-cross last_group' ' truth is, I am a little nervous, and I like to have some one near me. I am not afraid of ghosts, but I am afraid of being alone. I have a great dread'
+2.7b 'B<-cross_plain last_group' ' truth is, I am a little nervous, and I am afraid of being left alone. I am not afraid of anything in particular, but I am afraid of being alone. I am'
+2.7b 'A<-B last_group' ' other day, when she was reading to me, she said, ‘ Madam , I wish I had a friend to talk to;’ and I said, ‘ Leah, I wish so too;'
+2.7b R30_MODEL_DONE
+ROUND30_explore_DONE

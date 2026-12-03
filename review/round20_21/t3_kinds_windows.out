@@ -1,0 +1,51 @@
+kind code identical in r20 and r21: True
+
+[olmicro] special tokens added by tok(text): False; first ids [22691, 1917, 1174, 420]
+[olmicro] r20 explore = r21: windows 12 (pieces tried 32 of 130), from true articles [39, 3, 26, 30, 25, 37, 11, 39, 43, 43, 6, 37] -> 9 distinct
+      kind == brute force: True; shares new/seen/copy = [0.41, 0.393, 0.197]; counts [5033, 4820, 2423]
+      pos 1-15: n per window 15; shares new/seen/copy [0.817, 0.139, 0.044]
+      pos 16-255: n per window 240; shares new/seen/copy [0.568, 0.324, 0.109]
+      pos 256-1023: n per window 768; shares new/seen/copy [0.353, 0.419, 0.228]
+      per-window copy count min/max 155/287; new count min/max 369/462
+      first window starts: '= = Early rule = = = \n Claudius died in 54'
+[olmicro] r20 confirm: windows 12 (pieces tried 84 of 131), from true articles [37, 8, 19, 35, 25, 18, 34, 25, 20, 6, 26, 39] -> 11 distinct
+      kind == brute force: True; shares new/seen/copy = [0.404, 0.385, 0.211]; counts [4956, 4724, 2596]
+      pos 1-15: n per window 15; shares new/seen/copy [0.822, 0.128, 0.05]
+      pos 16-255: n per window 240; shares new/seen/copy [0.552, 0.327, 0.121]
+      pos 256-1023: n per window 768; shares new/seen/copy [0.349, 0.408, 0.243]
+      per-window copy count min/max 136/330; new count min/max 350/481
+      first window starts: '= = Filming = = = \n Principal photography lasted about 50'
+[olmicro] r21b confirm: windows 16 (pieces tried 89 of 220), from true articles [38, 54, 56, 28, 25, 28, 4, 42, 1, 25, 46, 22, 42, 47, 44, 18] -> 13 distinct
+      kind == brute force: True; shares new/seen/copy = [0.392, 0.361, 0.247]; counts [6422, 5911, 4035]
+      pos 1-15: n per window 15; shares new/seen/copy [0.808, 0.138, 0.054]
+      pos 16-255: n per window 240; shares new/seen/copy [0.54, 0.305, 0.155]
+      pos 256-1023: n per window 768; shares new/seen/copy [0.338, 0.383, 0.279]
+      per-window copy count min/max 153/570; new count min/max 251/477
+      first window starts: '= = Advance to the Hongorai = = = \n The '
+[olmicro] true articles used by BOTH the explore and the confirm windows of r20: [6, 25, 26, 37, 39] (5 articles; explore windows touching them 7/12, confirm windows 6/12)
+      identical windows in both: 0
+
+[qwen] special tokens added by tok(text): False; first ids [21251, 1814, 1116, 411]
+[qwen] r20 explore = r21: windows 12 (pieces tried 32 of 130), from true articles [39, 3, 26, 30, 25, 37, 11, 39, 43, 43, 6, 37] -> 9 distinct
+      kind == brute force: True; shares new/seen/copy = [0.401, 0.392, 0.207]; counts [4921, 4810, 2545]
+      pos 1-15: n per window 15; shares new/seen/copy [0.794, 0.144, 0.061]
+      pos 16-255: n per window 240; shares new/seen/copy [0.556, 0.324, 0.12]
+      pos 256-1023: n per window 768; shares new/seen/copy [0.345, 0.418, 0.237]
+      per-window copy count min/max 154/289; new count min/max 363/456
+      first window starts: '= = Early rule = = = \n Claudius died in 5'
+[qwen] r20 confirm: windows 12 (pieces tried 80 of 131), from true articles [37, 16, 8, 19, 35, 25, 18, 34, 25, 20, 6, 26] -> 11 distinct
+      kind == brute force: True; shares new/seen/copy = [0.382, 0.381, 0.237]; counts [4688, 4677, 2911]
+      pos 1-15: n per window 15; shares new/seen/copy [0.8, 0.15, 0.05]
+      pos 16-255: n per window 240; shares new/seen/copy [0.531, 0.32, 0.149]
+      pos 256-1023: n per window 768; shares new/seen/copy [0.327, 0.405, 0.268]
+      per-window copy count min/max 143/397; new count min/max 272/455
+      first window starts: '= = Filming = = = \n Principal photography lasted about 5'
+[qwen] r21b confirm: windows 16 (pieces tried 89 of 220), from true articles [38, 54, 56, 28, 25, 28, 4, 42, 1, 25, 46, 22, 42, 47, 44, 18] -> 13 distinct
+      kind == brute force: True; shares new/seen/copy = [0.367, 0.36, 0.272]; counts [6011, 5900, 4457]
+      pos 1-15: n per window 15; shares new/seen/copy [0.8, 0.146, 0.054]
+      pos 16-255: n per window 240; shares new/seen/copy [0.524, 0.309, 0.168]
+      pos 256-1023: n per window 768; shares new/seen/copy [0.31, 0.381, 0.309]
+      per-window copy count min/max 175/621; new count min/max 194/462
+      first window starts: '= = Advance to the Hongorai = = = \n The '
+[qwen] true articles used by BOTH the explore and the confirm windows of r20: [6, 25, 26, 37] (4 articles; explore windows touching them 5/12, confirm windows 5/12)
+      identical windows in both: 0

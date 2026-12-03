@@ -1,0 +1,63 @@
+GPU free 3.57 of 5.69 GiB
+model qwen-0.8B-bf16 dtype torch.bfloat16 types LLLALLLALLLALLLALLLALLLA class module transformers.models.qwen3_5.modeling_qwen3_5
+---- exec'd wrapper source ----
+EXTRA = {"c": 0.0, "on": set(), "cur": -1}
+def wrap(fn, layer=None):
+    def inner(*a, g=None, **kw):
+        i = EXTRA["cur"] if layer is None else layer
+        return fn(*a, g=g - (EXTRA["c"] if i in EXTRA["on"] else 0.0), **kw)
+    return inner
+if name.startswith("qwen"):
+    import transformers.models.qwen3_5.modeling_qwen3_5 as Q
+    Q.torch_chunk_gated_delta_rule = wrap(Q.torch_chunk_gated_delta_rule)
+    for i in info["gdn"]: m.model.layers[i].linear_attn.register_forward_pre_hook(lambda mod, a, i=i: EXTRA.__setitem__("cur", i))
+else:
+    for i in info["gdn"]: la = m.model.layers[i].linear_attn; la.chunk_gated_delta_rule = wrap(la.chunk_gated_delta_rule, i)
+-------------------------------
+[a] chunk calls per forward: outer 18, inner 18, DeltaNet layers 18; recurrent-kernel calls 0
+[a] call j carries the g of layer gdn[j] (recomputed from that layer's A_log, a-projection, dt_bias): True
+[a] g dtype torch.float32, q dtype torch.bfloat16, beta dtype torch.bfloat16, beta max 1.000; kwargs to kernel {'initial_state': None, 'output_final_state': False, 'use_qk_l2norm_in_kernel': True, 'cu_seqlens': None, 'use_cache': False}; kwargs reaching real kernel {'initial_state': None, 'output_final_state': False, 'use_qk_l2norm_in_kernel': True, 'cu_seqlens': None, 'use_cache': False}
+[a] c=0: inner g == outer g bitwise: True
+[info] the model's own per-token half-life ln2/|g| (tokens), per DeltaNet layer: median / 90th pct / share of (token,head) above 64:
+        layer  0:     489.99    123903.52 0.641
+        layer  1:       1.52      9263.23 0.295
+        layer  2:      12.48      2556.48 0.399
+        layer  4:     141.35     14561.38 0.551
+        layer  5:     150.69      3808.28 0.557
+        layer  6:      17.33      1445.51 0.364
+        layer  8:      53.46      3572.44 0.481
+        layer  9:     114.45      5490.81 0.547
+        layer 10:      31.95       749.46 0.379
+        layer 12:     197.05      9860.81 0.609
+        layer 13:      23.27       645.59 0.357
+        layer 14:      21.86      1346.41 0.363
+        layer 16:      59.36      9408.63 0.496
+        layer 17:      74.92      5273.61 0.516
+        layer 18:     180.72      6771.12 0.565
+        layer 20:     150.55      4957.91 0.568
+        layer 21:      26.66     15796.18 0.415
+        layer 22:      40.29      7615.42 0.463
+[b] all layers on: shifted layers [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22] (expected [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22]); max |applied shift - ln2/4| = 3.58e-07 (float32 rounding of g - c)
+[b] one layer at a time: wrong-layer cases 0 of 18
+[b] groups as r21 builds them: [[0, 1, 2], [4, 5, 6], [8, 9, 10], [12, 13, 14], [16, 17, 18], [20, 21, 22]] | union == gdn: True
+     group [0, 1, 2]: shifted layers [0, 1, 2] ok=True
+     group [4, 5, 6]: shifted layers [4, 5, 6] ok=True
+     group [8, 9, 10]: shifted layers [8, 9, 10] ok=True
+     group [12, 13, 14]: shifted layers [12, 13, 14] ok=True
+     group [16, 17, 18]: shifted layers [16, 17, 18] ok=True
+     group [20, 21, 22]: shifted layers [20, 21, 22] ok=True
+[b] on = empty set: shifted layers []; loss bitwise equal to c=0 run: True
+[b] EXTRA['cur'] after a forward: 22 (last DeltaNet layer is 22 )
+[d] c=60: kernel output vs closed form (q.k) beta v / sqrt(dk) of the same token: max |diff| / max |own| over layers = 9.42e-03
+[d] NoMemory (A_log=20): same comparison: 9.42e-03; per layer ['4.6e-03', '9.4e-03', '1.7e-03', '4.9e-03', '6.9e-03', '8.6e-03', '6.7e-03', '7.3e-03', '6.0e-03', '4.6e-03', '7.9e-03', '5.6e-03', '2.8e-03', '5.2e-03', '6.7e-03', '6.7e-03', '5.8e-03', '8.6e-03']
+[d] NoMemory g: max (closest to zero) -4.818e+01; share of (token,head) with g > -40 (carry factor above 4e-18): 0.00e+00; with g > -1: 0.00e+00; with g > -1024: 1.30e-03
+[d] A_log restored bitwise after NoMemory: True (trivial) ; see [i] for the real check
+[d] per-token loss, c=60 vs NoMemory: mean 6.12957 vs 6.12957; max |diff| per token 0.00e+00; mean |diff| 0.00e+00; intact mean 3.17265
+[d] one layer, input changed at position 20 only: outputs that move, intact 20..63 (44 positions); c=60: [20, 21, 22, 23]; NoMemory: [20, 21, 22, 23]
+[g] window 0: tok_losses vs CE(logits[:, t], ids[:, t+1]) from the model's own forward: max |diff| 1.86e-01; shape (2, 255); mean 3.17544 vs model's own loss 3.17299
+[h] batch 2 vs batch 1: max |diff| per token 1.86e-01, diff of means 1.09e-03
+[h] same with h=4 on all layers: max |diff| 3.53e-01, diff of means 1.82e-03; equals earlier h=4 run bitwise: True
+[i] after all of the above, c=0 run equals the first intact run bitwise: True; recurrent-kernel calls in total 0
+[i] h=512: c=1.354e-03; max |applied - c| 4.14e-07; share of entries where the shift vanished entirely 0.000; |mean loss - intact| 4.63e-04
+[i] h=1e+12: c=6.931e-13; max |applied - c| 6.93e-13; share of entries where the shift vanished entirely 0.976; |mean loss - intact| 0.00e+00
+peak GPU 2.31 GiB

@@ -1,0 +1,65 @@
+model.safetensors: OK
+model.safetensors: OK
+model.safetensors: OK
+256|L3_vconv_now {'drop': 3.7696306705474854, 'frac': 0.28521451354026794, 'frac_ci': [0.27655014395713806, 0.294129878282547]}
+256|L3_vconv_keep_t-1 {'drop': 13.221149444580078, 'frac': 1.0003271102905273, 'frac_ci': [0.9962620735168457, 1.0046969652175903]}
+256|L3_no_memory {'drop': 13.097373962402344, 'frac': 0.9909620881080627, 'frac_ci': [0.985927939414978, 0.9968166351318359]}
+256|patch_q_proj_only {'drop': 12.797700881958008, 'frac': 0.9682884812355042, 'frac_ci': [0.9624636173248291, 0.9749815464019775]}
+256|patch_k_proj_only {'drop': 4.298027515411377, 'frac': 0.3251936137676239, 'frac_ci': [0.3114390969276428, 0.3399609625339508]}
+1024|L3_vconv_now {'drop': 1.9211527109146118, 'frac': 0.14755268394947052, 'frac_ci': [0.1416279822587967, 0.15427859127521515]}
+1024|L3_vconv_keep_t-1 {'drop': 13.021232604980469, 'frac': 1.0000859498977661, 'frac_ci': [0.9982544183731079, 1.0019301176071167]}
+1024|L3_no_memory {'drop': 13.064817428588867, 'frac': 1.0034334659576416, 'frac_ci': [1.0010371208190918, 1.006125569343567]}
+1024|patch_q_proj_only {'drop': 12.6287841796875, 'frac': 0.9699442982673645, 'frac_ci': [0.9655209183692932, 0.9747968912124634]}
+1024|patch_k_proj_only {'drop': 2.964850902557373, 'frac': 0.22771315276622772, 'frac_ci': [0.21240997314453125, 0.24508684873580933]}
+nat|L3_vconv_now {'increase_induction': 0.45520723331719637, 'ci_ind': [0.4017275749705732, 0.5084584612865001], 'increase_other': 0.28351860120892525, 'ci_other': [0.26063915689010175, 0.30797919437754895], 'ratio': 1.6055639078924262, 'ratio_ci': [1.4155441146185235, 1.7957565978600096], 'n_seq': 16}
+logs/repro_r7_275m.log:275m carrier 3
+logs/repro_r7_275m.log:275m frac_carrier_keep_t1 1.0
+logs/repro_r7_275m.log:275m frac_carrier_no_memory 0.991
+logs/repro_r7_275m.log:275m frac_patch_q_proj_only 0.967
+logs/repro_r7_275m.log:275m frac_patch_k_proj_only 0.332
+logs/repro_r7_275m.log:275m ind_carrier_vnow_L4 [0.009, 0.014, 0.005, 0.005, 0.016, 0.009, 0.011, 0.002]
+logs/repro_r7_275m.log:275m ind_carrier_vnow_L9 [0.129, 0.046, 0.178, 0.061, 0.161, 0.13, 0.164, 0.066]
+logs/repro_r7_450m.log:450m carrier 8
+logs/repro_r7_450m.log:450m frac_carrier_keep_t1 0.998
+logs/repro_r7_450m.log:450m frac_carrier_no_memory 0.972
+logs/repro_r7_450m.log:450m frac_patch_q_proj_only 0.958
+logs/repro_r7_450m.log:450m frac_patch_k_proj_only 0.152
+logs/repro_r7_450m.log:450m ind_carrier_vnow_L4 [0.985, 0.002, 0.036, 0.493, 0.859, 0.024, 0.026, 0.04]
+logs/repro_r7_450m.log:450m ind_carrier_vnow_L9 [0.089, 0.029, 0.114, 0.19, 0.042, 0.015, 0.025, 0.037]
+logs/repro_r7_450m.log:450m ind_carrier_vnow_L14 [0.016, 0.002, 0.018, 0.014, 0.002, 0.012, 0.011, 0.017]
+logs/repro_r7_810m.log:810m carrier 8
+logs/repro_r7_810m.log:810m frac_carrier_keep_t1 0.999
+logs/repro_r7_810m.log:810m frac_carrier_no_memory 0.989
+logs/repro_r7_810m.log:810m frac_patch_q_proj_only 0.995
+logs/repro_r7_810m.log:810m frac_patch_k_proj_only 0.107
+logs/repro_r7_810m.log:810m ind_carrier_vnow_L4 [0.02, 0.017, 0.047, 0.898, 0.03, 0.026, 0.018, 0.024, 0.003, 0.053, 0.019, 0.023, 0.002, 0.019, 0.025, 0.067]
+logs/repro_r7_810m.log:810m ind_carrier_vnow_L9 [0.04, 0.03, 0.005, 0.033, 0.016, 0.013, 0.05, 0.081, 0.012, 0.076, 0.061, 0.084, 0.028, 0.021, 0.071, 0.024]
+logs/repro_r7_810m.log:810m ind_carrier_vnow_L14 [0.033, 0.037, 0.011, 0.016, 0.018, 0.023, 0.022, 0.029, 0.017, 0.014, 0.013, 0.024, 0.017, 0.028, 0.023, 0.015]
+275m spaced share of the A-B gap moved: {'B<-A layer5': 0.005, 'B<-A layer6': 0.001, 'B<-A layer7': 0.042, 'B<-A layer8': 0.634, 'B<-A last_group': 0.779, 'B<-A first_group': -0.001, 'B<-A all_gdn': 0.783, 'B<-A all_but_last': -0.001, 'B<-A top_layer_top_heads': 0.633, 'B<-A top_layer_other_heads': 0.001, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.795, 'B<-A cross all_gdn': 0.807, 'B<-A cro
+275m tilde share of the A-B gap moved: {'B<-A layer5': 0.028, 'B<-A layer6': 0.001, 'B<-A layer7': 0.013, 'B<-A layer8': 0.194, 'B<-A last_group': 0.301, 'B<-A first_group': 0.001, 'B<-A all_gdn': 0.308, 'B<-A all_but_last': 0.001, 'B<-A top_layer_top_heads': 0.167, 'B<-A top_layer_other_heads': 0.026, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.32, 'B<-A cross all_gdn': 0.328, 'B<-A cross_p
+450m spaced share of the A-B gap moved: {'B<-A layer10': 0.013, 'B<-A layer11': 0.433, 'B<-A layer12': 0.008, 'B<-A layer13': 0.286, 'B<-A last_group': 0.846, 'B<-A first_group': -0.005, 'B<-A all_gdn': 0.873, 'B<-A all_but_last': 0.002, 'B<-A top_layer_top_heads': 0.433, 'B<-A top_layer_other_heads': -0.0, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.861, 'B<-A cross all_gdn': 0.898, 'B<-A c
+450m tilde share of the A-B gap moved: {'B<-A layer10': 0.026, 'B<-A layer11': 0.215, 'B<-A layer12': 0.012, 'B<-A layer13': 0.467, 'B<-A last_group': 0.804, 'B<-A first_group': -0.002, 'B<-A all_gdn': 0.861, 'B<-A all_but_last': 0.022, 'B<-A top_layer_top_heads': 0.207, 'B<-A top_layer_other_heads': 0.006, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.815, 'B<-A cross all_gdn': 0.873, 'B<-A c
+810m spaced share of the A-B gap moved: {'B<-A layer10': 0.013, 'B<-A layer11': 0.072, 'B<-A layer12': 0.538, 'B<-A layer13': 0.081, 'B<-A last_group': 0.873, 'B<-A first_group': -0.002, 'B<-A all_gdn': 0.892, 'B<-A all_but_last': 0.003, 'B<-A top_layer_top_heads': 0.53, 'B<-A top_layer_other_heads': 0.005, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.884, 'B<-A cross all_gdn': 0.92, 'B<-A cro
+810m tilde share of the A-B gap moved: {'B<-A layer10': 0.014, 'B<-A layer11': 0.058, 'B<-A layer12': 0.346, 'B<-A layer13': 0.04, 'B<-A last_group': 0.663, 'B<-A first_group': 0.002, 'B<-A all_gdn': 0.695, 'B<-A all_but_last': 0.013, 'B<-A top_layer_top_heads': 0.343, 'B<-A top_layer_other_heads': 0.002, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.687, 'B<-A cross all_gdn': 0.725, 'B<-A cros
+275m A                            {'spaced': 62, 'ordinary': 1, 'share_spaced': 0.98, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': 0.55, 'margin_comma_last8': 0.98}
+275m B                            {'spaced': 0, 'ordinary': 65, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -5.98, 'margin_comma_last8': -5.58}
+275m B<-A last_group              {'spaced': 117, 'ordinary': 6, 'share_spaced': 0.95, 'passages_mostly_spaced': 11, 'passages_with_punct': 12, 'margin_comma_first8': -1.73, 'margin_comma_last8': 1.49}
+275m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 77, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -5.61, 'margin_comma_last8': -5.56}
+450m A                            {'spaced': 49, 'ordinary': 0, 'share_spaced': 1.0, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': 1.31, 'margin_comma_last8': 1.35}
+450m B                            {'spaced': 0, 'ordinary': 51, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -6.62, 'margin_comma_last8': -6.93}
+450m B<-A last_group              {'spaced': 132, 'ordinary': 4, 'share_spaced': 0.97, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': -0.73, 'margin_comma_last8': 1.52}
+450m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 53, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -6.52, 'margin_comma_last8': -6.52}
+810m A                            {'spaced': 49, 'ordinary': 1, 'share_spaced': 0.98, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': 0.84, 'margin_comma_last8': 1.05}
+810m B                            {'spaced': 0, 'ordinary': 52, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -6.95, 'margin_comma_last8': -6.79}
+810m B<-A last_group              {'spaced': 63, 'ordinary': 2, 'share_spaced': 0.97, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': -1.3, 'margin_comma_last8': 0.52}
+810m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 60, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -6.3, 'margin_comma_last8': -5.86}
+275m all B<-A last_group                share 0.848 [0.83, 0.86]   p(curly) 0.5942
+275m all B<-cross_straight last_group   share 0.008 [-0.04, 0.05]   p(curly) 0.0022
+275m writing B<-A last_group                {'curly': 50, 'straight': 0, 'passages': 12, 'passages_mostly_curly': 12, 'passages_mostly_straight': 0}
+450m all B<-A last_group                share 0.924 [0.91, 0.94]   p(curly) 0.5930
+450m all B<-cross_straight last_group   share 0.004 [-0.04, 0.04]   p(curly) 0.0016
+450m writing B<-A last_group                {'curly': 44, 'straight': 0, 'passages': 12, 'passages_mostly_curly': 12, 'passages_mostly_straight': 0}
+810m all B<-A last_group                share 0.832 [0.81, 0.85]   p(curly) 0.5906
+810m all B<-cross_straight last_group   share 0.003 [-0.03, 0.04]   p(curly) 0.0012
+810m writing B<-A last_group                {'curly': 48, 'straight': 0, 'passages': 12, 'passages_mostly_curly': 12, 'passages_mostly_straight': 0}
+REPRO_EXIT 0

@@ -1,0 +1,50 @@
+450m intact 13.038
+450m frac_L0qnow 0.996
+450m frac_L0know 0.997
+450m frac_L0vnow 1.0
+450m frac_L1qnow 0.998
+450m frac_L1know 1.002
+450m frac_L1vnow 1.001
+450m frac_L2qnow 1.001
+450m frac_L2know 1.001
+450m frac_L2vnow 1.0
+450m frac_L3qnow 1.0
+450m frac_L3know 1.001
+450m frac_L3vnow 0.667
+450m frac_L5qnow 1.002
+450m frac_L5know 1.001
+450m frac_L5vnow 0.976
+450m frac_L6qnow 0.999
+450m frac_L6know 1.035
+450m frac_L6vnow 1.01
+450m frac_L7qnow 1.0
+450m frac_L7know 1.001
+450m frac_L7vnow 0.994
+450m frac_L8qnow 1.0
+450m frac_L8know 1.0
+450m frac_L8vnow 0.249
+450m frac_L10qnow 1.0
+450m frac_L10know 0.997
+450m frac_L10vnow 1.002
+450m frac_L11qnow 1.0
+450m frac_L11know 1.002
+450m frac_L11vnow 1.001
+450m frac_L12qnow 1.0
+450m frac_L12know 0.999
+450m frac_L12vnow 0.999
+450m frac_L13qnow 1.001
+450m frac_L13know 1.0
+450m frac_L13vnow 1.007
+450m carrier 8
+450m n_layers_v_below_0.5 1
+450m frac_carrier_keep_t1 0.998
+450m frac_carrier_no_memory 0.972
+450m target_attn_layer 9
+450m frac_patch_q_proj_only 0.958
+450m frac_patch_k_proj_only 0.152
+450m ind_intact_L4 [0.985, 0.002, 0.036, 0.493, 0.859, 0.024, 0.026, 0.04]
+450m ind_intact_L9 [0.265, 0.154, 0.3, 0.304, 0.105, 0.659, 0.86, 0.852]
+450m ind_intact_L14 [0.018, 0.003, 0.003, 0.004, 0.008, 0.026, 0.023, 0.008]
+450m ind_carrier_vnow_L4 [0.985, 0.002, 0.036, 0.493, 0.859, 0.024, 0.026, 0.04]
+450m ind_carrier_vnow_L9 [0.089, 0.029, 0.114, 0.19, 0.042, 0.015, 0.025, 0.037]
+450m ind_carrier_vnow_L14 [0.016, 0.002, 0.018, 0.014, 0.002, 0.012, 0.011, 0.017]

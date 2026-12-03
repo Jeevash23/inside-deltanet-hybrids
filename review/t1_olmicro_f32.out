@@ -1,0 +1,59 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+./review/t1_olmicro.py:64: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  offdiag = float((dm - torch.eye(64, device="cuda")).abs().max())
+fla in sys.modules: False | kernels: False | training: False | use_cache cfg: True
+ATT [4, 9] GDN [0, 1, 2, 3, 5, 6, 7, 8] conv class OlmicroShortConvolution kernel fn torch_chunk_gated_delta_rule
+
+== 1. tap convention (perturb conv input at position 5 only; which output positions change)
+L3q shape (1024, 1, 4) {'intact': [5, 6, 7, 8], 'zero[:3]': [5], 'zero[:2]': [5, 6], 'only tap2': [6]} OK
+L3k shape (1024, 1, 4) {'intact': [5, 6, 7, 8], 'zero[:3]': [5], 'zero[:2]': [5, 6], 'only tap2': [6]} OK
+L3v shape (2048, 1, 4) {'intact': [5, 6, 7, 8], 'zero[:3]': [5], 'zero[:2]': [5, 6], 'only tap2': [6]} OK
+
+== 3. 'no memory' (A_log = 20): perturb the layer INPUT at t0, see how far the change reaches in the layer OUTPUT
+L0: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.00508 | A_log=20: before 0 local 0.0116 FAR(>t0+3) 0 finite True model-finite True | softplus min 1.13e-06 median 0.253 max 3.12 | A intact [1.394, 1.19, 1.231, 1.33, 0.841, 0.495, 0.576, 0.653] | decay off-diag max 0
+L1: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.014 | A_log=20: before 0 local 0.0226 FAR(>t0+3) 0 finite True model-finite True | softplus min 2.89e-07 median 0.00111 max 2.51 | A intact [0.764, 0.827, 0.691, 0.785, 0.768, 0.664, 0.926, 0.832] | decay off-diag max 0
+L2: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.024 | A_log=20: before 0 local 0.0328 FAR(>t0+3) 0 finite True model-finite True | softplus min 2.94e-05 median 0.0505 max 2.7 | A intact [0.907, 0.925, 0.907, 0.949, 0.882, 0.661, 0.831, 0.776] | decay off-diag max 0
+L3: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.00884 | A_log=20: before 0 local 0.0343 FAR(>t0+3) 0 finite True model-finite True | softplus min 8.06e-06 median 0.0149 max 3.33 | A intact [0.698, 0.802, 0.844, 0.846, 0.786, 0.907, 0.953, 0.878] | decay off-diag max 0
+L5: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.00625 | A_log=20: before 0 local 0.0374 FAR(>t0+3) 0 finite True model-finite True | softplus min 2.85e-06 median 0.0212 max 3.18 | A intact [0.705, 0.826, 0.902, 0.899, 0.846, 0.814, 0.761, 0.732] | decay off-diag max 0
+L6: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.0109 | A_log=20: before 0 local 0.132 FAR(>t0+3) 0 finite True model-finite True | softplus min 0.000268 median 0.0451 max 2.98 | A intact [1.048, 0.767, 0.911, 0.824, 0.851, 0.889, 0.912, 0.832] | decay off-diag max 0
+L7: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.0351 | A_log=20: before 0 local 0.0897 FAR(>t0+3) 0 finite True model-finite True | softplus min 8.83e-06 median 0.00342 max 2.75 | A intact [0.822, 0.876, 0.903, 0.856, 0.933, 0.92, 0.918, 0.938] | decay off-diag max 0
+L8: standalone==in-model maxdiff 0.00e+00 | intact far-reach 0.0121 | A_log=20: before 0 local 0.0813 FAR(>t0+3) 0 finite True model-finite True | softplus min 2.55e-07 median 0.00622 max 3.08 | A intact [0.84, 0.918, 0.957, 0.904, 1.12, 0.888, 0.89, 0.892] | decay off-diag max 0
+
+== 3b. explicit memoryless formula at L3 under A_log = 20
+q,k,v shapes (2, 512, 8, 128) (2, 512, 8, 128) (2, 512, 8, 256) | max |kernel out - (q.k) beta v| = 1.4901161193847656e-08 | out scale 0.0001399968023179099
+
+== 9. per-head v-conv channel layout at L3 (lesion head-h block, which heads of the kernel's value input change)
+nvh 8 vd 256 v weight (2048, 1, 4) num_k_heads 8 | each block changes only its own head: True
+
+== 6. token_losses alignment
+shape (2, 511) max diff vs direct CE 0.0 | first-copy mean 13.370675086975098 second-copy mean 0.22910559177398682 | loss at index L-1 (predicts first token of copy 2) 13.40488052368164
+ls[0,300] == CE(logits[0,300], ids[0,301]): 0.03598165512084961 0.03598165512084961
+
+== 7. attentions layout / alignment
+len(attentions) 2 non-None 2 len(ATT) 2
+L4: shape (2, 8, 128, 128) matches hooked layer True | mass on future keys 0 | row-sum err 2.4e-07 | fancy-index == brute force True | max ind 0.972 | key token == next-after-previous-occurrence True
+L9: shape (2, 8, 128, 128) matches hooked layer True | mass on future keys 0 | row-sum err 2.4e-07 | fancy-index == brute force True | max ind 0.635 | key token == next-after-previous-occurrence True
+
+== 5. path patching hook (carrier 3 -> attention 4)
+clean vs lesioned capture differ: 3.7712883949279785 | batches differ from each other: 4.6075944900512695
+patch q_proj -> inputs seen per batch: [{'q_proj': 'LESIONED', 'k_proj': 'clean', 'v_proj': 'clean', 'attn_gate': 'clean'}, {'q_proj': 'LESIONED', 'k_proj': 'clean', 'v_proj': 'clean', 'attn_gate': 'clean'}]
+patch k_proj -> inputs seen per batch: [{'q_proj': 'clean', 'k_proj': 'LESIONED', 'v_proj': 'clean', 'attn_gate': 'clean'}, {'q_proj': 'clean', 'k_proj': 'LESIONED', 'v_proj': 'clean', 'attn_gate': 'clean'}]
+hooks left on attention: 0
+
+== 4. restoration (classes extracted verbatim from the scripts)
+  [r16] all q: inside -> {'L0.q_conv1d.weight': {'ch': (0, 1024, 1024), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L1.q_conv1d.weight': {'ch': (0, 1024, 1024), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L2.q_conv1d.weight': {'ch': (0, 1024, 1024), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} ...(8 tensors) | leak after exit: False
+  [r16] all qkv: inside -> {'L0.q_conv1d.weight': {'ch': (0, 1024, 1024), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L0.k_conv1d.weight': {'ch': (0, 1024, 1024), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L0.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} ...(24 tensors) | leak after exit: False
+  [r16] all keep t1: inside -> {'L0.q_conv1d.weight': {'ch': (0, 1024, 1024), 'taps': [0, 1], 'block_fully_changed': True, 'now_zero': True}, 'L0.k_conv1d.weight': {'ch': (0, 1024, 1024), 'taps': [0, 1], 'block_fully_changed': True, 'now_zero': True}, 'L0.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1], 'block_fully_changed': True, 'now_zero': True}} ...(24 tensors) | leak after exit: False
+  [r16] all no memory: inside -> {'L0.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 8}, 'L1.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 8}, 'L2.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 8}} ...(8 tensors) | leak after exit: False
+  [r16] carrier v: inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: False
+  [r16] carrier v keep t1: inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: False
+  [r16] carrier no memory: inside -> {'L3.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 8}} | leak after exit: False
+  [r16] all v except carrier: inside -> {'L0.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L1.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L2.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} ...(7 tensors) | leak after exit: False
+  [r17] V([3]): inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: False
+  [r17] V([3, 8]): inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L8.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: False
+  [r17] V([3, 3]) duplicate (not used by scripts): inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: True
+  [r18] V([3]): inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: True
+  [r18] V([3, 8]): inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}, 'L8.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: True
+  [r18] V([3, 3]) duplicate (not used by scripts): inside -> {'L3.v_conv1d.weight': {'ch': (0, 2048, 2048), 'taps': [0, 1, 2], 'block_fully_changed': True, 'now_zero': True}} | leak after exit: True
+leaks: 4 | total param checksum unchanged: False

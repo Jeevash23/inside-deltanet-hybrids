@@ -1,0 +1,64 @@
+1.4b intact 12.504
+1.4b frac_L0qnow 1.001
+1.4b frac_L0know 1.002
+1.4b frac_L0vnow 0.993
+1.4b frac_L1qnow 1.001
+1.4b frac_L1know 1.001
+1.4b frac_L1vnow 1.002
+1.4b frac_L2qnow 1.0
+1.4b frac_L2know 0.997
+1.4b frac_L2vnow 0.992
+1.4b frac_L3qnow 1.0
+1.4b frac_L3know 0.999
+1.4b frac_L3vnow 1.0
+1.4b frac_L5qnow 1.0
+1.4b frac_L5know 1.0
+1.4b frac_L5vnow 0.998
+1.4b frac_L6qnow 1.0
+1.4b frac_L6know 1.001
+1.4b frac_L6vnow 1.003
+1.4b frac_L7qnow 1.001
+1.4b frac_L7know 1.034
+1.4b frac_L7vnow 1.008
+1.4b frac_L8qnow 0.999
+1.4b frac_L8know 1.01
+1.4b frac_L8vnow 1.005
+1.4b frac_L10qnow 0.999
+1.4b frac_L10know 1.0
+1.4b frac_L10vnow 1.005
+1.4b frac_L11qnow 1.0
+1.4b frac_L11know 1.001
+1.4b frac_L11vnow 0.993
+1.4b frac_L12qnow 1.001
+1.4b frac_L12know 1.003
+1.4b frac_L12vnow 1.001
+1.4b frac_L13qnow 0.999
+1.4b frac_L13know 1.014
+1.4b frac_L13vnow 0.235
+1.4b frac_L15qnow 1.0
+1.4b frac_L15know 1.004
+1.4b frac_L15vnow 1.0
+1.4b frac_L16qnow 1.0
+1.4b frac_L16know 1.001
+1.4b frac_L16vnow 1.001
+1.4b frac_L17qnow 1.001
+1.4b frac_L17know 0.999
+1.4b frac_L17vnow 0.999
+1.4b frac_L18qnow 1.001
+1.4b frac_L18know 1.004
+1.4b frac_L18vnow 1.012
+1.4b carrier 13
+1.4b n_layers_v_below_0.5 1
+1.4b frac_carrier_keep_t1 1.0
+1.4b frac_carrier_no_memory 1.008
+1.4b target_attn_layer 14
+1.4b frac_patch_q_proj_only 0.998
+1.4b frac_patch_k_proj_only 0.195
+1.4b ind_intact_L4 [0.017, 0.018, 0.022, 0.118, 0.014, 0.013, 0.014, 0.016, 0.016, 0.015, 0.024, 0.017, 0.018, 0.015, 0.002, 0.022]
+1.4b ind_intact_L9 [0.063, 0.007, 0.095, 0.022, 0.068, 0.004, 0.036, 0.021, 0.038, 0.031, 0.019, 0.117, 0.729, 0.69, 0.037, 0.015]
+1.4b ind_intact_L14 [0.045, 0.3, 0.581, 0.261, 0.755, 0.98, 0.221, 0.076, 0.308, 0.061, 0.284, 0.199, 0.049, 0.307, 0.425, 0.46]
+1.4b ind_intact_L19 [0.004, 0.022, 0.041, 0.014, 0.013, 0.023, 0.21, 0.019, 0.012, 0.017, 0.011, 0.02, 0.093, 0.02, 0.01, 0.002]
+1.4b ind_carrier_vnow_L4 [0.017, 0.018, 0.022, 0.118, 0.014, 0.013, 0.014, 0.016, 0.016, 0.015, 0.024, 0.017, 0.018, 0.015, 0.002, 0.022]
+1.4b ind_carrier_vnow_L9 [0.063, 0.007, 0.095, 0.022, 0.068, 0.004, 0.036, 0.021, 0.038, 0.031, 0.019, 0.117, 0.729, 0.69, 0.037, 0.015]
+1.4b ind_carrier_vnow_L14 [0.021, 0.166, 0.068, 0.042, 0.05, 0.031, 0.049, 0.032, 0.155, 0.031, 0.16, 0.105, 0.035, 0.176, 0.32, 0.294]
+1.4b ind_carrier_vnow_L19 [0.004, 0.012, 0.019, 0.008, 0.01, 0.015, 0.046, 0.014, 0.008, 0.008, 0.009, 0.017, 0.033, 0.012, 0.019, 0.019]

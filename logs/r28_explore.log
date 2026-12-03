@@ -1,0 +1,209 @@
+450m passage 0 done
+450m passage 1 done
+450m passage 2 done
+450m passage 3 done
+450m passage 4 done
+450m passage 5 done
+450m passage 6 done
+450m passage 7 done
+450m passage 8 done
+450m passage 9 done
+450m passage 10 done
+450m passage 11 done
+450m passage 12 done
+450m passage 13 done
+450m passage 14 done
+450m passage 15 done
+450m spaced {"n_items": 192, "margin_A": 4.21, "margin_B": -9.66, "p_conv_A": 0.307, "p_conv_B": 1.9e-05, "p_conv last_group": 0.235, "p_conv all_gdn": 0.256, "p_conv cross last_group": 0.25}
+450m spaced share of the A-B gap moved: {'B<-A layer10': 0.012, 'B<-A layer11': 0.434, 'B<-A layer12': 0.008, 'B<-A layer13': 0.273, 'B<-A last_group': 0.832, 'B<-A first_group': -0.005, 'B<-A all_gdn': 0.859, 'B<-A all_but_last': 0.0, 'B<-A top_layer_top_heads': 0.433, 'B<-A top_layer_other_heads': -0.001, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.851, 'B<-A cross all_gdn': 0.879, 'B<-A cross_plain last_group': -0.002, 'A<-B last_group': 0.795, 'A<-B all_gdn': 0.804}
+450m tilde {"n_items": 128, "margin_A": -1.13, "margin_B": -15.2, "p_conv_A": 0.122, "p_conv_B": 1.98e-07, "p_conv last_group": 0.0109, "p_conv all_gdn": 0.0201, "p_conv cross last_group": 0.0144}
+450m tilde share of the A-B gap moved: {'B<-A layer10': 0.022, 'B<-A layer11': 0.208, 'B<-A layer12': 0.01, 'B<-A layer13': 0.452, 'B<-A last_group': 0.797, 'B<-A first_group': -0.001, 'B<-A all_gdn': 0.858, 'B<-A all_but_last': 0.024, 'B<-A top_layer_top_heads': 0.199, 'B<-A top_layer_other_heads': 0.009, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.816, 'B<-A cross all_gdn': 0.883, 'B<-A cross_plain last_group': -0.002, 'A<-B last_group': 0.728, 'A<-B all_gdn': 0.801}
+450m identity max diff 3.62e-05
+450m R28_MODEL_DONE
+qwen-0.8B passage 0 done
+qwen-0.8B passage 1 done
+qwen-0.8B passage 2 done
+qwen-0.8B passage 3 done
+qwen-0.8B passage 4 done
+qwen-0.8B passage 5 done
+qwen-0.8B passage 6 done
+qwen-0.8B passage 7 done
+qwen-0.8B passage 8 done
+qwen-0.8B passage 9 done
+qwen-0.8B passage 10 done
+qwen-0.8B passage 11 done
+qwen-0.8B passage 12 done
+qwen-0.8B passage 13 done
+qwen-0.8B passage 14 done
+qwen-0.8B passage 15 done
+qwen-0.8B spaced {"n_items": 192, "margin_A": 3.3, "margin_B": -9.17, "p_conv_A": 0.262, "p_conv_B": 2.32e-05, "p_conv last_group": 0.151, "p_conv all_gdn": 0.2, "p_conv cross last_group": 0.154}
+qwen-0.8B spaced share of the A-B gap moved: {'B<-A layer20': 0.01, 'B<-A layer21': 0.354, 'B<-A layer22': 0.215, 'B<-A last_group': 0.766, 'B<-A first_group': -0.001, 'B<-A all_gdn': 0.839, 'B<-A all_but_last': 0.049, 'B<-A top_layer_top_heads': 0.355, 'B<-A top_layer_other_heads': 0.005, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.773, 'B<-A cross all_gdn': 0.839, 'B<-A cross_plain last_group': 0.004, 'A<-B last_group': 0.587, 'A<-B all_gdn': 0.667}
+qwen-0.8B tilde {"n_items": 128, "margin_A": 1.23, "margin_B": -14.8, "p_conv_A": 0.258, "p_conv_B": 2.74e-07, "p_conv last_group": 6.14e-05, "p_conv all_gdn": 0.00203, "p_conv cross last_group": 6.97e-05}
+qwen-0.8B tilde share of the A-B gap moved: {'B<-A layer20': 0.002, 'B<-A layer21': 0.068, 'B<-A layer22': 0.169, 'B<-A last_group': 0.329, 'B<-A first_group': -0.0, 'B<-A all_gdn': 0.57, 'B<-A all_but_last': 0.087, 'B<-A top_layer_top_heads': 0.067, 'B<-A top_layer_other_heads': 0.002, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.33, 'B<-A cross all_gdn': 0.578, 'B<-A cross_plain last_group': 0.001, 'A<-B last_group': 0.302, 'A<-B all_gdn': 0.527}
+qwen-0.8B identity max diff 5.15e-05
+qwen-0.8B R28_MODEL_DONE
+275m passage 0 done
+275m passage 1 done
+275m passage 2 done
+275m passage 3 done
+275m passage 4 done
+275m passage 5 done
+275m passage 6 done
+275m passage 7 done
+275m passage 8 done
+275m passage 9 done
+275m passage 10 done
+275m passage 11 done
+275m passage 12 done
+275m passage 13 done
+275m passage 14 done
+275m passage 15 done
+275m spaced {"n_items": 192, "margin_A": 2.05, "margin_B": -9.16, "p_conv_A": 0.266, "p_conv_B": 2.7e-05, "p_conv last_group": 0.113, "p_conv all_gdn": 0.117, "p_conv cross last_group": 0.132}
+275m spaced share of the A-B gap moved: {'B<-A layer5': 0.005, 'B<-A layer6': 0.001, 'B<-A layer7': 0.044, 'B<-A layer8': 0.628, 'B<-A last_group': 0.766, 'B<-A first_group': 0.003, 'B<-A all_gdn': 0.772, 'B<-A all_but_last': 0.003, 'B<-A top_layer_top_heads': 0.627, 'B<-A top_layer_other_heads': 0.0, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.775, 'B<-A cross all_gdn': 0.788, 'B<-A cross_plain last_group': 0.006, 'A<-B last_group': 0.533, 'A<-B all_gdn': 0.539}
+275m tilde {"n_items": 128, "margin_A": 0.132, "margin_B": -14.7, "p_conv_A": 0.255, "p_conv_B": 4.17e-07, "p_conv last_group": 2.84e-05, "p_conv all_gdn": 3.25e-05, "p_conv cross last_group": 3.69e-05}
+275m tilde share of the A-B gap moved: {'B<-A layer5': 0.029, 'B<-A layer6': 0.001, 'B<-A layer7': 0.012, 'B<-A layer8': 0.186, 'B<-A last_group': 0.308, 'B<-A first_group': 0.002, 'B<-A all_gdn': 0.316, 'B<-A all_but_last': 0.002, 'B<-A top_layer_top_heads': 0.158, 'B<-A top_layer_other_heads': 0.027, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.314, 'B<-A cross all_gdn': 0.326, 'B<-A cross_plain last_group': -0.005, 'A<-B last_group': 0.436, 'A<-B all_gdn': 0.446}
+275m identity max diff 3.62e-05
+275m R28_MODEL_DONE
+810m passage 0 done
+810m passage 1 done
+810m passage 2 done
+810m passage 3 done
+810m passage 4 done
+810m passage 5 done
+810m passage 6 done
+810m passage 7 done
+810m passage 8 done
+810m passage 9 done
+810m passage 10 done
+810m passage 11 done
+810m passage 12 done
+810m passage 13 done
+810m passage 14 done
+810m passage 15 done
+810m spaced {"n_items": 192, "margin_A": 3.78, "margin_B": -9.04, "p_conv_A": 0.304, "p_conv_B": 2.63e-05, "p_conv last_group": 0.244, "p_conv all_gdn": 0.263, "p_conv cross last_group": 0.251}
+810m spaced share of the A-B gap moved: {'B<-A layer10': 0.015, 'B<-A layer11': 0.077, 'B<-A layer12': 0.533, 'B<-A layer13': 0.075, 'B<-A last_group': 0.879, 'B<-A first_group': -0.002, 'B<-A all_gdn': 0.902, 'B<-A all_but_last': 0.004, 'B<-A top_layer_top_heads': 0.527, 'B<-A top_layer_other_heads': 0.004, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.885, 'B<-A cross all_gdn': 0.92, 'B<-A cross_plain last_group': 0.001, 'A<-B last_group': 0.79, 'A<-B all_gdn': 0.797}
+810m tilde {"n_items": 128, "margin_A": -0.378, "margin_B": -16.1, "p_conv_A": 0.125, "p_conv_B": 9.01e-08, "p_conv last_group": 0.00366, "p_conv all_gdn": 0.00457, "p_conv cross last_group": 0.00644}
+810m tilde share of the A-B gap moved: {'B<-A layer10': 0.015, 'B<-A layer11': 0.06, 'B<-A layer12': 0.335, 'B<-A layer13': 0.038, 'B<-A last_group': 0.675, 'B<-A first_group': 0.001, 'B<-A all_gdn': 0.709, 'B<-A all_but_last': 0.014, 'B<-A top_layer_top_heads': 0.332, 'B<-A top_layer_other_heads': 0.002, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.694, 'B<-A cross all_gdn': 0.734, 'B<-A cross_plain last_group': -0.002, 'A<-B last_group': 0.579, 'A<-B all_gdn': 0.605}
+810m identity max diff 2.68e-01
+810m R28_MODEL_DONE
+1.4b passage 0 done
+1.4b passage 1 done
+1.4b passage 2 done
+1.4b passage 3 done
+1.4b passage 4 done
+1.4b passage 5 done
+1.4b passage 6 done
+1.4b passage 7 done
+1.4b passage 8 done
+1.4b passage 9 done
+1.4b passage 10 done
+1.4b passage 11 done
+1.4b passage 12 done
+1.4b passage 13 done
+1.4b passage 14 done
+1.4b passage 15 done
+1.4b spaced {"n_items": 192, "margin_A": 5.05, "margin_B": -9.65, "p_conv_A": 0.321, "p_conv_B": 1.89e-05, "p_conv last_group": 0.266, "p_conv all_gdn": 0.293, "p_conv cross last_group": 0.266}
+1.4b spaced share of the A-B gap moved: {'B<-A layer15': 0.024, 'B<-A layer16': 0.301, 'B<-A layer17': 0.26, 'B<-A layer18': 0.216, 'B<-A last_group': 0.834, 'B<-A first_group': -0.0, 'B<-A all_gdn': 0.897, 'B<-A all_but_last': 0.029, 'B<-A top_layer_top_heads': 0.241, 'B<-A top_layer_other_heads': 0.015, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.843, 'B<-A cross all_gdn': 0.904, 'B<-A cross_plain last_group': 0.003, 'A<-B last_group': 0.865, 'A<-B all_gdn': 0.918}
+1.4b tilde {"n_items": 128, "margin_A": 0.757, "margin_B": -15.3, "p_conv_A": 0.275, "p_conv_B": 3.21e-07, "p_conv last_group": 0.0215, "p_conv all_gdn": 0.0853, "p_conv cross last_group": 0.0208}
+1.4b tilde share of the A-B gap moved: {'B<-A layer15': 0.036, 'B<-A layer16': 0.365, 'B<-A layer17': 0.041, 'B<-A layer18': 0.285, 'B<-A last_group': 0.725, 'B<-A first_group': 0.002, 'B<-A all_gdn': 0.851, 'B<-A all_but_last': 0.054, 'B<-A top_layer_top_heads': 0.025, 'B<-A top_layer_other_heads': 0.015, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.723, 'B<-A cross all_gdn': 0.865, 'B<-A cross_plain last_group': -0.003, 'A<-B last_group': 0.722, 'A<-B all_gdn': 0.845}
+1.4b identity max diff 2.52e-01
+1.4b R28_MODEL_DONE
+qwen-2B passage 0 done
+qwen-2B passage 1 done
+qwen-2B passage 2 done
+qwen-2B passage 3 done
+qwen-2B passage 4 done
+qwen-2B passage 5 done
+qwen-2B passage 6 done
+qwen-2B passage 7 done
+qwen-2B passage 8 done
+qwen-2B passage 9 done
+qwen-2B passage 10 done
+qwen-2B passage 11 done
+qwen-2B passage 12 done
+qwen-2B passage 13 done
+qwen-2B passage 14 done
+qwen-2B passage 15 done
+qwen-2B spaced {"n_items": 192, "margin_A": 5.38, "margin_B": -9.09, "p_conv_A": 0.26, "p_conv_B": 2.14e-05, "p_conv last_group": 0.159, "p_conv all_gdn": 0.222, "p_conv cross last_group": 0.168}
+qwen-2B spaced share of the A-B gap moved: {'B<-A layer20': 0.009, 'B<-A layer21': 0.342, 'B<-A layer22': 0.197, 'B<-A last_group': 0.703, 'B<-A first_group': 0.0, 'B<-A all_gdn': 0.806, 'B<-A all_but_last': 0.069, 'B<-A top_layer_top_heads': 0.342, 'B<-A top_layer_other_heads': 0.001, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.715, 'B<-A cross all_gdn': 0.808, 'B<-A cross_plain last_group': 0.002, 'A<-B last_group': 0.578, 'A<-B all_gdn': 0.669}
+qwen-2B tilde {"n_items": 128, "margin_A": 4.33, "margin_B": -14.8, "p_conv_A": 0.358, "p_conv_B": 2.17e-07, "p_conv last_group": 3.97e-05, "p_conv all_gdn": 0.00243, "p_conv cross last_group": 3.97e-05}
+qwen-2B tilde share of the A-B gap moved: {'B<-A layer20': 0.005, 'B<-A layer21': 0.05, 'B<-A layer22': 0.102, 'B<-A last_group': 0.251, 'B<-A first_group': 0.001, 'B<-A all_gdn': 0.57, 'B<-A all_but_last': 0.052, 'B<-A top_layer_top_heads': 0.049, 'B<-A top_layer_other_heads': 0.0, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.247, 'B<-A cross all_gdn': 0.589, 'B<-A cross_plain last_group': -0.002, 'A<-B last_group': 0.33, 'A<-B all_gdn': 0.527}
+qwen-2B identity max diff 2.53e-01
+qwen-2B R28_MODEL_DONE
+Traceback (most recent call last):
+  File "./src/r28_transplant.py", line 107, in <module>
+    lps = dict(zip(tags, batch(jobs)))
+                         ^^^^^^^^^^^
+  File "./src/r28_transplant.py", line 77, in batch
+    h = m.model(ids, use_cache=False).last_hidden_state
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 1009, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/transformers/modeling_layers.py", line 114, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 882, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 589, in forward
+    output, new_recurrent_state = self.chunk_gated_delta_rule(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./src/r28_transplant.py", line 22, in inner
+    out, st = fn(q, k, v, g=g, beta=beta, **kw)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/modules/transformers_modules/main/1915fd7e6c15c3d2/modeling_olmicro.py", line 362, in torch_chunk_gated_delta_rule
+    attn = q_i @ k_i.transpose(-1, -2) * decay_mask[:, :, i]
+           ~~~~^~~~~~~~~~~~~~~~~~~~~~~
+  File "./.venv/lib/python3.12/site-packages/torch/_native/registry.py", line 1145, in eager_router
+    return _fallback.call_boxed(keyset, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 5.69 GiB of which 16.75 MiB is free. Including non-PyTorch memory, this process has 5.66 GiB memory in use. Of the allocated memory 5.49 GiB is allocated by PyTorch, and 62.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+ROUND28_explore_DONE
+2.7b passage 0 done
+2.7b passage 1 done
+2.7b passage 2 done
+2.7b passage 3 done
+2.7b passage 4 done
+2.7b passage 5 done
+2.7b passage 6 done
+2.7b passage 7 done
+2.7b passage 8 done
+2.7b passage 9 done
+2.7b passage 10 done
+2.7b passage 11 done
+2.7b passage 12 done
+2.7b passage 13 done
+2.7b passage 14 done
+2.7b passage 15 done
+2.7b spaced {"n_items": 192, "margin_A": 4.62, "margin_B": -9.52, "p_conv_A": 0.347, "p_conv_B": 2.84e-05, "p_conv last_group": 0.0415, "p_conv all_gdn": 0.287, "p_conv cross last_group": 0.0472}
+2.7b spaced share of the A-B gap moved: {'B<-A layer25': 0.076, 'B<-A layer26': 0.024, 'B<-A layer27': 0.147, 'B<-A layer28': 0.29, 'B<-A last_group': 0.514, 'B<-A first_group': 0.001, 'B<-A all_gdn': 0.842, 'B<-A all_but_last': 0.237, 'B<-A top_layer_top_heads': 0.085, 'B<-A top_layer_other_heads': 0.059, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.525, 'B<-A cross all_gdn': 0.859, 'B<-A cross_plain last_group': -0.001, 'A<-B last_group': 0.514, 'A<-B all_gdn': 0.779}
+2.7b tilde {"n_items": 128, "margin_A": 3.46, "margin_B": -16.3, "p_conv_A": 0.285, "p_conv_B": 8.9e-08, "p_conv last_group": 0.000115, "p_conv all_gdn": 0.0365, "p_conv cross last_group": 0.000277}
+2.7b tilde share of the A-B gap moved: {'B<-A layer25': 0.037, 'B<-A layer26': 0.02, 'B<-A layer27': 0.14, 'B<-A layer28': 0.022, 'B<-A last_group': 0.295, 'B<-A first_group': 0.001, 'B<-A all_gdn': 0.76, 'B<-A all_but_last': 0.095, 'B<-A top_layer_top_heads': 0.014, 'B<-A top_layer_other_heads': 0.123, 'B<-A identity': 0.0, 'B<-A cross last_group': 0.308, 'B<-A cross all_gdn': 0.795, 'B<-A cross_plain last_group': -0.004, 'A<-B last_group': 0.473, 'A<-B all_gdn': 0.754}
+2.7b identity max diff 3.66e-01
+2.7b R28_MODEL_DONE
+R28_27B_RERUN_DONE

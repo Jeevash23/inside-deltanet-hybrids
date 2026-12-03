@@ -1,0 +1,60 @@
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 275m
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 450m
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 810m
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c qwen-0.8B
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 1.4b
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c qwen-2B
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 2.7b
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 275m stage1-step0000000
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 275m stage1-step0001000
+Traceback (most recent call last):
+  File "./src/r19c_plato_feats.py", line 14, in <module>
+    random.Random(1903).shuffle(ps); ps = ps[:1024]; assert len(ps) == 1024
+                                                            ^^^^^^^^^^^^^^^
+AssertionError
+FAILED r19c 275m stage1-step0002000

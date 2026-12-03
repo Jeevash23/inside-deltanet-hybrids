@@ -1,0 +1,30 @@
+450m passage 0 done
+450m passage 1 done
+450m passage 2 done
+450m passage 3 done
+450m passage 4 done
+450m passage 5 done
+450m passage 6 done
+450m passage 7 done
+450m passage 8 done
+450m passage 9 done
+450m passage 10 done
+450m passage 11 done
+450m passage 12 done
+450m passage 13 done
+450m passage 14 done
+450m passage 15 done
+450m passage 16 done
+450m passage 17 done
+450m passage 18 done
+450m passage 19 done
+450m passage 20 done
+450m passage 21 done
+450m passage 22 done
+450m passage 23 done
+450m spaced {"n_items": 288, "margin_A": 4.75, "margin_B": -9.6, "p_conv_A": 0.285, "p_conv_B": 1.94e-05, "p_conv last_group": 0.237, "p_conv all_gdn": 0.253, "p_conv cross last_group": 0.244}
+450m spaced share of the A-B gap moved: {'B<-A layer10': 0.013, 'B<-A layer11': 0.433, 'B<-A layer12': 0.008, 'B<-A layer13': 0.286, 'B<-A last_group': 0.846, 'B<-A first_group': -0.005, 'B<-A all_gdn': 0.873, 'B<-A all_but_last': 0.002, 'B<-A top_layer_top_heads': 0.433, 'B<-A top_layer_other_heads': -0.0, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.861, 'B<-A cross all_gdn': 0.898, 'B<-A cross_plain last_group': 0.004, 'A<-B last_group': 0.801, 'A<-B all_gdn': 0.81}
+450m tilde {"n_items": 192, "margin_A": -0.937, "margin_B": -15.4, "p_conv_A": 0.102, "p_conv_B": 1.57e-07, "p_conv last_group": 0.0105, "p_conv all_gdn": 0.0189, "p_conv cross last_group": 0.0127}
+450m tilde share of the A-B gap moved: {'B<-A layer10': 0.026, 'B<-A layer11': 0.215, 'B<-A layer12': 0.012, 'B<-A layer13': 0.467, 'B<-A last_group': 0.804, 'B<-A first_group': -0.002, 'B<-A all_gdn': 0.861, 'B<-A all_but_last': 0.022, 'B<-A top_layer_top_heads': 0.207, 'B<-A top_layer_other_heads': 0.006, 'B<-A identity': -0.0, 'B<-A cross last_group': 0.815, 'B<-A cross all_gdn': 0.873, 'B<-A cross_plain last_group': -0.003, 'A<-B last_group': 0.739, 'A<-B all_gdn': 0.81}
+450m identity max diff 4.20e-05
+450m R28_MODEL_DONE

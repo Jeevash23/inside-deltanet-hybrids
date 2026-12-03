@@ -1,0 +1,32 @@
+275m fold 0 passage 2 done
+275m fold 0 passage 3 done
+275m {"model": "275m", "mode": "rehearse", "n_items": 4, "top_layer": 8, "last_group": [5, 6, 7, 8], "identity_maxdiff": 1.14e-05, "margin_A spaced": 2.93, "margin_B spaced": -9.74, "margin_A tilde": 0.249, "margin_B tilde": -13.4, "top_head": 0, "top_head_half_life": 579.0, "top_head_half_life_rank_in_layer": 1}
+275m share of the gap moved: {'add spaced -> spaced margin': 0.825, 'add spaced top layer -> spaced margin': 0.691, 'add spaced rank1 -> spaced margin': 0.761, 'add spaced rank2 -> spaced margin': 0.812, 'add spaced rank4 -> spaced margin': 0.815, 'add spaced rank8 -> spaced margin': 0.826, 'add tilde -> spaced margin': 0.164, 'add tilde top layer -> spaced margin': 0.109, 'add tilde rank1 -> spaced margin': 0.132, 'add tilde rank2 -> spaced margin': 0.142, 'add tilde rank4 -> spaced margin': 0.152, 'add tilde rank8 -> spaced margin': 0.161, 'A spaced minus -> spaced margin (share removed)': 0.529, 'add spaced -> tilde margin': 0.302, 'add spaced top layer -> tilde margin': 0.204, 'add spaced rank1 -> tilde margin': 0.248, 'add spaced rank2 -> tilde margin': 0.288, 'add spaced rank4 -> tilde margin': 0.287, 'add spaced rank8 -> tilde margin': 0.293, 'add tilde -> tilde margin': 0.215, 'add tilde top layer -> tilde margin': 0.134, 'add tilde rank1 -> tilde margin': 0.162, 'add tilde rank2 -> tilde margin': 0.18, 'add tilde rank4 -> tilde margin': 0.2, 'add tilde rank8 -> tilde margin': 0.206, 'A tilde minus -> tilde margin (share removed)': 0.417}
+275m probabilities: {'B | p  ,': 3.07e-05, 'A spaced | p  ,': 0.381, 'add spaced | p  ,': 0.254, 'add spaced rank1 | p  ,': 0.218, 'add tilde | p  ,': 0.000198, 'B | p  ~': 4.2e-06, 'A tilde | p  ~': 0.252, 'add tilde | p  ~': 2.44e-05, 'add tilde rank1 | p  ~': 1.58e-05, 'add spaced | p  ~': 2.95e-05}
+275m half-lives of the top layer's heads (tokens): [578.6, 4.7, 7.0, 7.9, 0.6, 278.5, 510.7, 282.4]
+275m R29_MODEL_DONE
+script finished in 87 s
+folds [([0, 1], [2, 3])] top 8 last [5, 6, 7, 8] rows 4
+margins checked 144 | largest |script - independent| per condition (nats):
+   3.8e-06  B
+   8.9e-07  p (all)
+   7.6e-06  identity
+   4.3e-06  add spaced
+   5.2e-06  add spaced top layer
+   5.7e-06  add spaced rank1
+   4.8e-06  add spaced rank2
+   4.8e-06  add spaced rank4
+   6.2e-06  add spaced rank8
+   3.8e-06  A spaced
+   4.8e-06  A spaced minus
+   3.8e-06  add tilde
+   5.7e-06  add tilde top layer
+   3.8e-06  add tilde rank1
+   3.8e-06  add tilde rank2
+   5.7e-06  add tilde rank4
+   2.9e-06  add tilde rank8
+   4.3e-06  A tilde
+   3.8e-06  A tilde minus
+summary shares: {'add spaced -> spaced margin': 0.825, 'add spaced top layer -> spaced margin': 0.691, 'add spaced rank1 -> spaced margin': 0.761, 'add spaced rank2 -> spaced margin': 0.812, 'add spaced rank4 -> spaced margin': 0.815, 'add spaced rank8 -> spaced margin': 0.826, 'add tilde -> spaced margin': 0.164, 'add tilde top layer -> spaced margin': 0.109, 'add tilde rank1 -> spaced margin': 0.132, 'add tilde rank2 -> spaced margin': 0.142, 'add tilde rank4 -> spaced margin': 0.152, 'add tilde rank8 -> spaced margin': 0.161, 'A spaced minus -> spaced margin (share removed)': 0.529, 'add spaced -> tilde margin': 0.302, 'add spaced top layer -> tilde margin': 0.204, 'add spaced rank1 -> tilde margin': 0.248, 'add spaced rank2 -> tilde margin': 0.288, 'add spaced rank4 -> tilde margin': 0.287, 'add spaced rank8 -> tilde margin': 0.293, 'add tilde -> tilde margin': 0.215, 'add tilde top layer -> tilde margin': 0.134, 'add tilde rank1 -> tilde margin': 0.162, 'add tilde rank2 -> tilde margin': 0.18, 'add tilde rank4 -> tilde margin': 0.2, 'add tilde rank8 -> tilde margin': 0.206, 'A tilde minus -> tilde margin (share removed)': 0.417}
+summary shares that differ from my recomputation: 0
+script's top-layer half-lives: [578.6, 4.7, 7.0, 7.9, 0.6, 278.5, 510.7, 282.4] | top head 0 578.6302185058594 rank 1

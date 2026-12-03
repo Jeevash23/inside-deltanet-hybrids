@@ -1,0 +1,16 @@
+dtype torch.float32 GDN [0, 1, 2, 4, 5, 6] last [4, 5, 6] first [0, 1, 2]
+capture keys [0, 1, 2, 4, 5, 6] state dtype torch.float32 (1, 4, 16, 16)
+cache state vs capture(), per layer (relative): ['0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00']
+unpatched batch() vs single-row unpadded forward: ['4.8e-07', '4.8e-07', '4.8e-07']
+identity     batch() vs cache route ['4.8e-07', '9.5e-07', '4.8e-07'] | moved from plain B by ['4.8e-07', '4.8e-07', '4.8e-07']
+last_group   batch() vs cache route ['4.8e-07', '4.8e-07', '4.8e-07'] | moved from plain B by ['1.4e-01', '1.3e-01', '1.4e-01']
+first_group  batch() vs cache route ['4.8e-07', '4.8e-07', '4.8e-07'] | moved from plain B by ['1.7e-01', '1.3e-01', '2.2e-01']
+all_gdn      batch() vs cache route ['4.8e-07', '4.8e-07', '4.8e-07'] | moved from plain B by ['2.8e-01', '1.8e-01', '2.0e-01']
+layer0       batch() vs cache route ['4.8e-07', '4.8e-07', '4.8e-07'] | moved from plain B by ['5.8e-02', '7.3e-02', '1.5e-01']
+layer1       batch() vs cache route ['4.8e-07', '9.5e-07', '4.8e-07'] | moved from plain B by ['1.1e-01', '8.6e-02', '1.3e-01']
+layer2       batch() vs cache route ['4.8e-07', '9.5e-07', '4.8e-07'] | moved from plain B by ['8.9e-02', '8.7e-02', '7.7e-02']
+layer4       batch() vs cache route ['4.8e-07', '4.8e-07', '9.5e-07'] | moved from plain B by ['1.6e-01', '1.3e-01', '9.9e-02']
+layer5       batch() vs cache route ['9.5e-07', '4.8e-07', '4.8e-07'] | moved from plain B by ['6.4e-02', '4.5e-02', '3.7e-02']
+layer6       batch() vs cache route ['4.8e-07', '4.8e-07', '9.5e-07'] | moved from plain B by ['9.3e-02', '4.4e-02', '4.5e-02']
+mixed rows in one batch (different prefixes, layers, endings) vs cache route: 4.8e-07 4.8e-07 4.8e-07
+power: state of layer 4 given to layer 5 vs right cache route: 1.3e-01

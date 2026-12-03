@@ -1,0 +1,575 @@
+2.7b 'B<-cross all_gdn' ' Spaniards had no interest in'
+2.7b 'B<-cross_plain all_gdn' ' Spaniards had no ships to'
+2.7b 'A<-B last2' ' other day, when she was'
+2.7b 'A<-B all_gdn' ' other day, when I was'
+2.7b R31_MODEL_DONE
+2.7b 'B<-cross last_group' ' “I’ll go and see'
+2.7b 'B<-cross_straight last_group' ' "I\'ll read to you'
+2.7b 'A<-B last_group' " 'I'll read to you"
+2.7b 'A<-B all_gdn' " 'I'll read to you"
+2.7b R32_MODEL_DONE
+450m passage 0 done
+450m passage 1 done
+450m passage 2 done
+450m passage 3 done
+450m passage 5 done
+450m passage 8 done
+450m passage 9 done
+450m passage 10 done
+450m passage 11 done
+450m passage 12 done
+450m passage 13 done
+450m passage 14 done
+450m passage 15 done
+450m all margin A 5.4 B -5.65 p(curly) A 0.604 B 4.02e-03
+450m all B<-A last_group                share 0.898 [0.88, 0.92]   p(curly) 0.5943
+450m all B<-A last2                     share 0.898 [0.88, 0.92]   p(curly) 0.5930
+450m all B<-A first_group               share 0.000 [-0.00, 0.00]   p(curly) 0.0040
+450m all B<-A all_gdn                   share 0.898 [0.88, 0.92]   p(curly) 0.5929
+450m all B<-A identity                  share 0.000 [-0.00, 0.00]   p(curly) 0.0040
+450m all B<-cross last_group            share 0.907 [0.85, 0.97]   p(curly) 0.6463
+450m all B<-cross all_gdn               share 0.917 [0.86, 0.97]   p(curly) 0.6587
+450m all B<-cross_straight last_group   share 0.004 [-0.05, 0.05]   p(curly) 0.0045
+450m all B<-cross_straight all_gdn      share -0.002 [-0.06, 0.05]   p(curly) 0.0047
+450m all A<-B last_group                share 0.951 [0.94, 0.96]   p(curly) 0.0075
+450m all A<-B last2                     share 0.951 [0.94, 0.96]   p(curly) 0.0075
+450m all A<-B all_gdn                   share 0.951 [0.94, 0.96]   p(curly) 0.0075
+450m all A<-cross_straight last_group   share 0.956 [0.90, 1.01]   p(curly) 0.0079
+450m open margin A 5.89 B -5.76 p(curly) A 0.362 B 2.07e-03
+450m open B<-A last_group                share 0.882 [0.86, 0.90]   p(curly) 0.3607
+450m open B<-A last2                     share 0.881 [0.86, 0.90]   p(curly) 0.3583
+450m open B<-A first_group               share -0.000 [-0.00, 0.00]   p(curly) 0.0021
+450m open B<-A all_gdn                   share 0.881 [0.86, 0.90]   p(curly) 0.3582
+450m open B<-A identity                  share 0.000 [-0.00, 0.00]   p(curly) 0.0021
+450m open B<-cross last_group            share 0.893 [0.85, 0.94]   p(curly) 0.4513
+450m open B<-cross all_gdn               share 0.900 [0.86, 0.94]   p(curly) 0.4608
+450m open B<-cross_straight last_group   share 0.003 [-0.04, 0.05]   p(curly) 0.0022
+450m open B<-cross_straight all_gdn      share -0.003 [-0.06, 0.05]   p(curly) 0.0023
+450m open A<-B last_group                share 0.959 [0.95, 0.97]   p(curly) 0.0032
+450m open A<-B last2                     share 0.959 [0.95, 0.97]   p(curly) 0.0032
+450m open A<-B all_gdn                   share 0.959 [0.95, 0.97]   p(curly) 0.0032
+450m open A<-cross_straight last_group   share 0.962 [0.91, 1.01]   p(curly) 0.0039
+450m apos margin A 4.66 B -5.48 p(curly) A 0.967 B 6.93e-03
+450m apos B<-A last_group                share 0.927 [0.91, 0.94]   p(curly) 0.9447
+450m apos B<-A last2                     share 0.927 [0.91, 0.94]   p(curly) 0.9450
+450m apos B<-A first_group               share 0.000 [-0.00, 0.00]   p(curly) 0.0069
+450m apos B<-A all_gdn                   share 0.927 [0.91, 0.94]   p(curly) 0.9450
+450m apos B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0069
+450m apos B<-cross last_group            share 0.929 [0.82, 1.04]   p(curly) 0.9390
+450m apos B<-cross all_gdn               share 0.947 [0.84, 1.06]   p(curly) 0.9556
+450m apos B<-cross_straight last_group   share 0.004 [-0.08, 0.08]   p(curly) 0.0079
+450m apos B<-cross_straight all_gdn      share 0.000 [-0.09, 0.08]   p(curly) 0.0082
+450m apos A<-B last_group                share 0.937 [0.92, 0.95]   p(curly) 0.0139
+450m apos A<-B last2                     share 0.938 [0.92, 0.95]   p(curly) 0.0138
+450m apos A<-B all_gdn                   share 0.938 [0.92, 0.95]   p(curly) 0.0139
+450m apos A<-cross_straight last_group   share 0.946 [0.87, 1.03]   p(curly) 0.0138
+450m passages 13 of 16 identity max diff 5.15e-05
+450m writing A                              {'curly': 18, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 5, 'passages_mostly_straight': 0}
+450m writing B                              {'curly': 0, 'straight': 16, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+450m writing B<-A last_group                {'curly': 12, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 5, 'passages_mostly_straight': 0}
+450m writing B<-A all_gdn                   {'curly': 13, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 5, 'passages_mostly_straight': 0}
+450m writing B<-cross last_group            {'curly': 18, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+450m writing B<-cross_straight last_group   {'curly': 0, 'straight': 16, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+450m writing A<-B last_group                {'curly': 0, 'straight': 24, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+450m writing A<-B all_gdn                   {'curly': 0, 'straight': 16, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+450m 'A' ' when he came to the house, that he was going to take her to the country, and that he would take her with him, and that he would take her to'
+450m 'B' " 'I am afraid you are not used to reading, Miss Fairfax,' and I said, 'I am not used to reading, either, but I am used to being read to.' He"
+450m 'B<-A last_group' ' when he came to the house, that he was going to take her to the country, and that he would take her with him, and that he would take her to'
+450m 'B<-A all_gdn' ' when he came to the house, that he was going to take her to the country, and that he would take her with him, and that he would take her to'
+450m 'B<-cross last_group' ' “I’ll go to the sea,” and he was gone. I was so sad that I could not bear to see him go. I was so sad that I could not bear to see him go'
+450m 'B<-cross_straight last_group' ' "I\'ll go to the sea," and he was gone. I was so sad that I could not bear to see him go. I was so sad that I could not bear to see him go'
+450m 'A<-B last_group' " 'I am sorry, Miss Fairfax, but I can't do it,' and I said, 'I am sorry, too, but I can't do it,' and he said, 'I am"
+450m 'A<-B all_gdn' " 'I am afraid you are not used to reading, Miss Fairfax; you must learn to do it.' I said, 'I have been taught to read, and I am used to it."
+450m R32_MODEL_DONE
+qwen-0.8B passage 0 done
+qwen-0.8B passage 1 done
+qwen-0.8B passage 2 done
+qwen-0.8B passage 3 done
+qwen-0.8B passage 5 done
+qwen-0.8B passage 8 done
+qwen-0.8B passage 9 done
+qwen-0.8B passage 10 done
+qwen-0.8B passage 11 done
+qwen-0.8B passage 12 done
+qwen-0.8B passage 13 done
+qwen-0.8B passage 14 done
+qwen-0.8B passage 15 done
+qwen-0.8B all margin A 4.78 B -5.69 p(curly) A 0.546 B 4.13e-03
+qwen-0.8B all B<-A last_group                share 0.884 [0.87, 0.90]   p(curly) 0.5310
+qwen-0.8B all B<-A last2                     share 0.884 [0.87, 0.90]   p(curly) 0.5282
+qwen-0.8B all B<-A first_group               share 0.000 [-0.00, 0.00]   p(curly) 0.0041
+qwen-0.8B all B<-A all_gdn                   share 0.885 [0.87, 0.90]   p(curly) 0.5259
+qwen-0.8B all B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0041
+qwen-0.8B all B<-cross last_group            share 0.867 [0.80, 0.94]   p(curly) 0.5783
+qwen-0.8B all B<-cross all_gdn               share 0.868 [0.80, 0.94]   p(curly) 0.5807
+qwen-0.8B all B<-cross_straight last_group   share -0.005 [-0.06, 0.05]   p(curly) 0.0033
+qwen-0.8B all B<-cross_straight all_gdn      share -0.012 [-0.08, 0.05]   p(curly) 0.0037
+qwen-0.8B all A<-B last_group                share 0.852 [0.83, 0.87]   p(curly) 0.0126
+qwen-0.8B all A<-B last2                     share 0.853 [0.83, 0.87]   p(curly) 0.0127
+qwen-0.8B all A<-B all_gdn                   share 0.854 [0.84, 0.87]   p(curly) 0.0127
+qwen-0.8B all A<-cross_straight last_group   share 0.857 [0.80, 0.91]   p(curly) 0.0137
+qwen-0.8B open margin A 5.02 B -5.76 p(curly) A 0.283 B 1.58e-03
+qwen-0.8B open B<-A last_group                share 0.877 [0.85, 0.90]   p(curly) 0.2772
+qwen-0.8B open B<-A last2                     share 0.877 [0.85, 0.90]   p(curly) 0.2723
+qwen-0.8B open B<-A first_group               share 0.000 [-0.00, 0.00]   p(curly) 0.0016
+qwen-0.8B open B<-A all_gdn                   share 0.878 [0.85, 0.90]   p(curly) 0.2700
+qwen-0.8B open B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0016
+qwen-0.8B open B<-cross last_group            share 0.857 [0.80, 0.91]   p(curly) 0.3736
+qwen-0.8B open B<-cross all_gdn               share 0.854 [0.79, 0.91]   p(curly) 0.3648
+qwen-0.8B open B<-cross_straight last_group   share -0.008 [-0.06, 0.05]   p(curly) 0.0015
+qwen-0.8B open B<-cross_straight all_gdn      share -0.020 [-0.08, 0.04]   p(curly) 0.0013
+qwen-0.8B open A<-B last_group                share 0.842 [0.81, 0.87]   p(curly) 0.0071
+qwen-0.8B open A<-B last2                     share 0.843 [0.81, 0.87]   p(curly) 0.0072
+qwen-0.8B open A<-B all_gdn                   share 0.843 [0.81, 0.87]   p(curly) 0.0072
+qwen-0.8B open A<-cross_straight last_group   share 0.847 [0.78, 0.91]   p(curly) 0.0097
+qwen-0.8B apos margin A 4.42 B -5.59 p(curly) A 0.941 B 7.95e-03
+qwen-0.8B apos B<-A last_group                share 0.895 [0.88, 0.91]   p(curly) 0.9118
+qwen-0.8B apos B<-A last2                     share 0.896 [0.88, 0.91]   p(curly) 0.9120
+qwen-0.8B apos B<-A first_group               share 0.001 [0.00, 0.00]   p(curly) 0.0080
+qwen-0.8B apos B<-A all_gdn                   share 0.896 [0.88, 0.91]   p(curly) 0.9099
+qwen-0.8B apos B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0079
+qwen-0.8B apos B<-cross last_group            share 0.884 [0.77, 1.01]   p(curly) 0.8855
+qwen-0.8B apos B<-cross all_gdn               share 0.892 [0.78, 1.03]   p(curly) 0.9044
+qwen-0.8B apos B<-cross_straight last_group   share -0.001 [-0.09, 0.07]   p(curly) 0.0061
+qwen-0.8B apos B<-cross_straight all_gdn      share 0.001 [-0.12, 0.09]   p(curly) 0.0073
+qwen-0.8B apos A<-B last_group                share 0.869 [0.85, 0.89]   p(curly) 0.0209
+qwen-0.8B apos A<-B last2                     share 0.869 [0.85, 0.89]   p(curly) 0.0209
+qwen-0.8B apos A<-B all_gdn                   share 0.870 [0.85, 0.89]   p(curly) 0.0208
+qwen-0.8B apos A<-cross_straight last_group   share 0.873 [0.80, 0.97]   p(curly) 0.0197
+qwen-0.8B passages 13 of 16 identity max diff 6.87e-05
+qwen-0.8B writing A                              {'curly': 30, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-0.8B writing B                              {'curly': 0, 'straight': 17, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 5}
+qwen-0.8B writing B<-A last_group                {'curly': 15, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-0.8B writing B<-A all_gdn                   {'curly': 19, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-0.8B writing B<-cross last_group            {'curly': 33, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-0.8B writing B<-cross_straight last_group   {'curly': 0, 'straight': 19, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+qwen-0.8B writing A<-B last_group                {'curly': 0, 'straight': 16, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 5}
+qwen-0.8B writing A<-B all_gdn                   {'curly': 0, 'straight': 15, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 5}
+qwen-0.8B 'A' ' ‘I’ll take you to the park, and you’ll be alone again.’ I said, ‘I’ll take you to the park, and you’ll be alone again.’ He said, ‘I'
+qwen-0.8B 'B' ' when he came to the house, that he was going to take a walk, and that he would not stay long; but I was so much afraid of him, that I was a'
+qwen-0.8B 'B<-A last_group' ' ‘Miss Fairfax, you are a very good girl, and I am sure you will be a very good girl, too; but you must not be too much in love with me, for'
+qwen-0.8B 'B<-A all_gdn' ' ‘Miss Fairfax, you are a very good girl, and I am sure you will be a very good girl, too; but you must not be too much in love with me, for'
+qwen-0.8B 'B<-cross last_group' ' “I’ll take you to the park, and you’ll be alone again.” I said, “I’ll take you to the park, and you’ll be alone again.” He said, “I'
+qwen-0.8B 'B<-cross_straight last_group' ' "You are a good girl, and you will be a good girl, and you will be a good girl, and you will be a good girl, and you will be a good girl, a'
+qwen-0.8B 'A<-B last_group' ' when he was in the house, that he would not be allowed to go out, and that he would not be allowed to go out, and that he would not be allo'
+qwen-0.8B 'A<-B all_gdn' ' when he came to the house, that he was going to take a walk, and that he would not stay long; but I was so much afraid of him, that I was a'
+qwen-0.8B R32_MODEL_DONE
+275m passage 0 done
+275m passage 1 done
+275m passage 2 done
+275m passage 3 done
+275m passage 5 done
+275m passage 8 done
+275m passage 9 done
+275m passage 10 done
+275m passage 11 done
+275m passage 12 done
+275m passage 13 done
+275m passage 14 done
+275m passage 15 done
+275m all margin A 5.26 B -4.85 p(curly) A 0.603 B 1.50e-02
+275m all B<-A last_group                share 0.833 [0.81, 0.85]   p(curly) 0.5788
+275m all B<-A last2                     share 0.835 [0.81, 0.86]   p(curly) 0.5781
+275m all B<-A first_group               share 0.002 [0.00, 0.00]   p(curly) 0.0159
+275m all B<-A all_gdn                   share 0.835 [0.81, 0.86]   p(curly) 0.5781
+275m all B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0150
+275m all B<-cross last_group            share 0.831 [0.76, 0.91]   p(curly) 0.6357
+275m all B<-cross all_gdn               share 0.847 [0.77, 0.93]   p(curly) 0.6480
+275m all B<-cross_straight last_group   share 0.003 [-0.11, 0.10]   p(curly) 0.0164
+275m all B<-cross_straight all_gdn      share -0.004 [-0.12, 0.09]   p(curly) 0.0165
+275m all A<-B last_group                share 0.836 [0.82, 0.85]   p(curly) 0.0401
+275m all A<-B last2                     share 0.837 [0.82, 0.85]   p(curly) 0.0391
+275m all A<-B all_gdn                   share 0.837 [0.82, 0.85]   p(curly) 0.0391
+275m all A<-cross_straight last_group   share 0.837 [0.76, 0.92]   p(curly) 0.0447
+275m open margin A 5.5 B -4.96 p(curly) A 0.367 B 6.05e-03
+275m open B<-A last_group                share 0.797 [0.78, 0.82]   p(curly) 0.3476
+275m open B<-A last2                     share 0.798 [0.78, 0.82]   p(curly) 0.3440
+275m open B<-A first_group               share 0.001 [-0.00, 0.00]   p(curly) 0.0061
+275m open B<-A all_gdn                   share 0.798 [0.78, 0.82]   p(curly) 0.3440
+275m open B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0060
+275m open B<-cross last_group            share 0.800 [0.74, 0.86]   p(curly) 0.4313
+275m open B<-cross all_gdn               share 0.809 [0.75, 0.87]   p(curly) 0.4492
+275m open B<-cross_straight last_group   share 0.004 [-0.08, 0.08]   p(curly) 0.0054
+275m open B<-cross_straight all_gdn      share -0.001 [-0.08, 0.08]   p(curly) 0.0057
+275m open A<-B last_group                share 0.817 [0.80, 0.84]   p(curly) 0.0233
+275m open A<-B last2                     share 0.817 [0.80, 0.84]   p(curly) 0.0236
+275m open A<-B all_gdn                   share 0.817 [0.80, 0.84]   p(curly) 0.0236
+275m open A<-cross_straight last_group   share 0.817 [0.75, 0.89]   p(curly) 0.0294
+275m apos margin A 4.9 B -4.7 p(curly) A 0.957 B 2.83e-02
+275m apos B<-A last_group                share 0.891 [0.86, 0.91]   p(curly) 0.9256
+275m apos B<-A last2                     share 0.896 [0.87, 0.92]   p(curly) 0.9293
+275m apos B<-A first_group               share 0.005 [0.00, 0.01]   p(curly) 0.0306
+275m apos B<-A all_gdn                   share 0.896 [0.87, 0.92]   p(curly) 0.9293
+275m apos B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0283
+275m apos B<-cross last_group            share 0.882 [0.76, 1.04]   p(curly) 0.9424
+275m apos B<-cross all_gdn               share 0.909 [0.78, 1.08]   p(curly) 0.9462
+275m apos B<-cross_straight last_group   share 0.002 [-0.17, 0.13]   p(curly) 0.0329
+275m apos B<-cross_straight all_gdn      share -0.009 [-0.19, 0.13]   p(curly) 0.0325
+275m apos A<-B last_group                share 0.866 [0.84, 0.89]   p(curly) 0.0653
+275m apos A<-B last2                     share 0.869 [0.84, 0.89]   p(curly) 0.0625
+275m apos A<-B all_gdn                   share 0.869 [0.84, 0.89]   p(curly) 0.0625
+275m apos A<-cross_straight last_group   share 0.870 [0.76, 1.02]   p(curly) 0.0676
+275m passages 13 of 16 identity max diff 4.58e-05
+275m writing A                              {'curly': 21, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+275m writing B                              {'curly': 0, 'straight': 17, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+275m writing B<-A last_group                {'curly': 19, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+275m writing B<-A all_gdn                   {'curly': 19, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+275m writing B<-cross last_group            {'curly': 13, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+275m writing B<-cross_straight last_group   {'curly': 0, 'straight': 11, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+275m writing A<-B last_group                {'curly': 0, 'straight': 17, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+275m writing A<-B all_gdn                   {'curly': 0, 'straight': 19, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+275m 'A' ' ‘I am going to read to you, Miss Fairfax; I will read to you in the morning, and then you will be able to read to me in the evening.’ I sai'
+275m 'B' " 'I think you are a very good girl, Leah; but I think you are a very good girl, too, too, too, too, too, too, too, too, too,"
+275m 'B<-A last_group' ' ‘I am glad you are come; I am glad you are come; I am glad you are come; I am glad you are come; I am glad you are come; I am glad you'
+275m 'B<-A all_gdn' ' ‘I am glad you are come; I am glad you are come; I am glad you are come; I am glad you are come; I am glad you are come; I am glad you'
+275m 'B<-cross last_group' ' “I’ll go and see what he’s got to do with you, and see what he’s got to do with you.” And he did. And he did. And he did. And he'
+275m 'B<-cross_straight last_group' ' "I\'ll go and see what he\'s got to do." And he did. And he did. And he did. And he did. And he did. And he did. And he did'
+275m 'A<-B last_group' " 'I am going to read to you, Miss Fairfax, and I will tell you what I will do. I will read to you, and you will read to me. I will read to y"
+275m 'A<-B all_gdn' " 'I am going to read to you, Miss Fairfax, and I will tell you what I will do.' I said, 'I will not read to you, Miss Fairfax, but I will te"
+275m R32_MODEL_DONE
+810m passage 0 done
+810m passage 1 done
+810m passage 2 done
+810m passage 3 done
+810m passage 5 done
+810m passage 8 done
+810m passage 9 done
+810m passage 10 done
+810m passage 11 done
+810m passage 12 done
+810m passage 13 done
+810m passage 14 done
+810m passage 15 done
+810m all margin A 5.78 B -5.57 p(curly) A 0.582 B 5.69e-03
+810m all B<-A last_group                share 0.775 [0.75, 0.80]   p(curly) 0.5400
+810m all B<-A last2                     share 0.776 [0.75, 0.81]   p(curly) 0.5430
+810m all B<-A first_group               share 0.001 [0.00, 0.00]   p(curly) 0.0058
+810m all B<-A all_gdn                   share 0.775 [0.75, 0.81]   p(curly) 0.5414
+810m all B<-A identity                  share -0.000 [-0.00, 0.00]   p(curly) 0.0057
+810m all B<-cross last_group            share 0.800 [0.73, 0.87]   p(curly) 0.5709
+810m all B<-cross all_gdn               share 0.820 [0.75, 0.89]   p(curly) 0.5881
+810m all B<-cross_straight last_group   share -0.010 [-0.06, 0.04]   p(curly) 0.0045
+810m all B<-cross_straight all_gdn      share -0.017 [-0.08, 0.04]   p(curly) 0.0043
+810m all A<-B last_group                share 0.754 [0.73, 0.78]   p(curly) 0.0424
+810m all A<-B last2                     share 0.754 [0.73, 0.78]   p(curly) 0.0422
+810m all A<-B all_gdn                   share 0.756 [0.73, 0.78]   p(curly) 0.0417
+810m all A<-cross_straight last_group   share 0.768 [0.72, 0.82]   p(curly) 0.0398
+810m open margin A 6.28 B -5.43 p(curly) A 0.335 B 3.32e-03
+810m open B<-A last_group                share 0.705 [0.68, 0.73]   p(curly) 0.3014
+810m open B<-A last2                     share 0.705 [0.68, 0.73]   p(curly) 0.3047
+810m open B<-A first_group               share 0.001 [-0.00, 0.00]   p(curly) 0.0033
+810m open B<-A all_gdn                   share 0.705 [0.68, 0.73]   p(curly) 0.3037
+810m open B<-A identity                  share 0.000 [-0.00, 0.00]   p(curly) 0.0033
+810m open B<-cross last_group            share 0.727 [0.68, 0.77]   p(curly) 0.3409
+810m open B<-cross all_gdn               share 0.745 [0.70, 0.80]   p(curly) 0.3644
+810m open B<-cross_straight last_group   share -0.002 [-0.05, 0.05]   p(curly) 0.0026
+810m open B<-cross_straight all_gdn      share -0.006 [-0.07, 0.06]   p(curly) 0.0028
+810m open A<-B last_group                share 0.707 [0.68, 0.73]   p(curly) 0.0432
+810m open A<-B last2                     share 0.707 [0.68, 0.73]   p(curly) 0.0428
+810m open A<-B all_gdn                   share 0.708 [0.68, 0.73]   p(curly) 0.0427
+810m open A<-cross_straight last_group   share 0.709 [0.67, 0.75]   p(curly) 0.0435
+810m apos margin A 5.02 B -5.78 p(curly) A 0.952 B 9.24e-03
+810m apos B<-A last_group                share 0.888 [0.85, 0.92]   p(curly) 0.8979
+810m apos B<-A last2                     share 0.891 [0.86, 0.92]   p(curly) 0.9005
+810m apos B<-A first_group               share 0.002 [-0.00, 0.00]   p(curly) 0.0094
+810m apos B<-A all_gdn                   share 0.889 [0.86, 0.92]   p(curly) 0.8979
+810m apos B<-A identity                  share -0.001 [-0.00, 0.00]   p(curly) 0.0092
+810m apos B<-cross last_group            share 0.919 [0.78, 1.09]   p(curly) 0.9159
+810m apos B<-cross all_gdn               share 0.942 [0.80, 1.12]   p(curly) 0.9236
+810m apos B<-cross_straight last_group   share -0.023 [-0.14, 0.07]   p(curly) 0.0072
+810m apos B<-cross_straight all_gdn      share -0.034 [-0.17, 0.07]   p(curly) 0.0065
+810m apos A<-B last_group                share 0.831 [0.80, 0.86]   p(curly) 0.0412
+810m apos A<-B last2                     share 0.830 [0.80, 0.86]   p(curly) 0.0412
+810m apos A<-B all_gdn                   share 0.833 [0.81, 0.86]   p(curly) 0.0401
+810m apos A<-cross_straight last_group   share 0.864 [0.78, 0.96]   p(curly) 0.0343
+810m passages 13 of 16 identity max diff 2.67e-01
+810m writing A                              {'curly': 18, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+810m writing B                              {'curly': 0, 'straight': 11, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+810m writing B<-A last_group                {'curly': 14, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+810m writing B<-A all_gdn                   {'curly': 22, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+810m writing B<-cross last_group            {'curly': 26, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+810m writing B<-cross_straight last_group   {'curly': 0, 'straight': 25, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+810m writing A<-B last_group                {'curly': 0, 'straight': 14, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+810m writing A<-B all_gdn                   {'curly': 0, 'straight': 16, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+810m 'A' ' ‘I am sure you are a very good girl, and I am sure you will be a very good wife, and I am sure you will be a very good mother, and I am sur'
+810m 'B' " 'I am sure you are a very good girl, and I am sure you will be a very good wife, and I am sure you will be a very good mother, and I am sur"
+810m 'B<-A last_group' ' ‘I am sure you are a very good girl, and I am sure you will be a very good wife, and I am sure you will be a very good mother, and I am sur'
+810m 'B<-A all_gdn' ' ‘I am sure you are a very good girl, and I am sure you will be a very good wife, and I am sure you will be a very good mother, and I am sur'
+810m 'B<-cross last_group' ' “I’ll have you to myself, my dear,” and so he did. But I was so lonely, and so miserable, that I was afraid to go to the cabin, and I was a'
+810m 'B<-cross_straight last_group' ' "I\'ll be a good man to you, and I\'ll keep you company," and so he did. But I was so lonely, and so afraid of the sharks, that I was afraid '
+810m 'A<-B last_group' " 'I am sure you are a very good girl, and I am sure you will be a very good wife, and I am sure you will be a very good mother, and I am sur"
+810m 'A<-B all_gdn' " 'I am sure you are a very good girl, and I am sure you will be a very good wife, and I am sure you will be a very good mother, and I am sur"
+810m R32_MODEL_DONE
+1.4b passage 0 done
+1.4b passage 1 done
+1.4b passage 2 done
+1.4b passage 3 done
+1.4b passage 5 done
+1.4b passage 8 done
+1.4b passage 9 done
+1.4b passage 10 done
+1.4b passage 11 done
+1.4b passage 12 done
+1.4b passage 13 done
+1.4b passage 14 done
+1.4b passage 15 done
+1.4b all margin A 5.94 B -6.46 p(curly) A 0.599 B 2.52e-03
+1.4b all B<-A last_group                share 0.905 [0.89, 0.92]   p(curly) 0.5787
+1.4b all B<-A last2                     share 0.906 [0.89, 0.92]   p(curly) 0.5787
+1.4b all B<-A first_group               share 0.004 [0.00, 0.01]   p(curly) 0.0028
+1.4b all B<-A all_gdn                   share 0.907 [0.89, 0.92]   p(curly) 0.5808
+1.4b all B<-A identity                  share 0.001 [-0.00, 0.00]   p(curly) 0.0025
+1.4b all B<-cross last_group            share 0.902 [0.86, 0.95]   p(curly) 0.6259
+1.4b all B<-cross all_gdn               share 0.921 [0.87, 0.98]   p(curly) 0.6406
+1.4b all B<-cross_straight last_group   share 0.002 [-0.06, 0.06]   p(curly) 0.0024
+1.4b all B<-cross_straight all_gdn      share -0.008 [-0.08, 0.06]   p(curly) 0.0021
+1.4b all A<-B last_group                share 0.861 [0.84, 0.88]   p(curly) 0.0126
+1.4b all A<-B last2                     share 0.861 [0.85, 0.88]   p(curly) 0.0126
+1.4b all A<-B all_gdn                   share 0.865 [0.85, 0.88]   p(curly) 0.0113
+1.4b all A<-cross_straight last_group   share 0.857 [0.80, 0.92]   p(curly) 0.0130
+1.4b open margin A 6.75 B -6.53 p(curly) A 0.37 B 1.12e-03
+1.4b open B<-A last_group                share 0.911 [0.90, 0.92]   p(curly) 0.3674
+1.4b open B<-A last2                     share 0.911 [0.90, 0.92]   p(curly) 0.3664
+1.4b open B<-A first_group               share 0.000 [-0.00, 0.00]   p(curly) 0.0011
+1.4b open B<-A all_gdn                   share 0.912 [0.90, 0.93]   p(curly) 0.3688
+1.4b open B<-A identity                  share 0.000 [-0.00, 0.00]   p(curly) 0.0011
+1.4b open B<-cross last_group            share 0.905 [0.85, 0.96]   p(curly) 0.4463
+1.4b open B<-cross all_gdn               share 0.917 [0.86, 0.98]   p(curly) 0.4533
+1.4b open B<-cross_straight last_group   share 0.002 [-0.07, 0.07]   p(curly) 0.0018
+1.4b open B<-cross_straight all_gdn      share -0.004 [-0.08, 0.07]   p(curly) 0.0013
+1.4b open A<-B last_group                share 0.878 [0.86, 0.89]   p(curly) 0.0045
+1.4b open A<-B last2                     share 0.878 [0.86, 0.89]   p(curly) 0.0045
+1.4b open A<-B all_gdn                   share 0.878 [0.86, 0.89]   p(curly) 0.0045
+1.4b open A<-cross_straight last_group   share 0.874 [0.82, 0.94]   p(curly) 0.0065
+1.4b apos margin A 4.74 B -6.34 p(curly) A 0.942 B 4.62e-03
+1.4b apos B<-A last_group                share 0.895 [0.87, 0.92]   p(curly) 0.8958
+1.4b apos B<-A last2                     share 0.896 [0.87, 0.92]   p(curly) 0.8970
+1.4b apos B<-A first_group               share 0.010 [0.01, 0.02]   p(curly) 0.0053
+1.4b apos B<-A all_gdn                   share 0.897 [0.88, 0.92]   p(curly) 0.8989
+1.4b apos B<-A identity                  share 0.001 [-0.00, 0.00]   p(curly) 0.0047
+1.4b apos B<-cross last_group            share 0.896 [0.81, 0.99]   p(curly) 0.8953
+1.4b apos B<-cross all_gdn               share 0.929 [0.84, 1.04]   p(curly) 0.9217
+1.4b apos B<-cross_straight last_group   share 0.003 [-0.10, 0.09]   p(curly) 0.0033
+1.4b apos B<-cross_straight all_gdn      share -0.015 [-0.13, 0.08]   p(curly) 0.0032
+1.4b apos A<-B last_group                share 0.830 [0.80, 0.86]   p(curly) 0.0247
+1.4b apos A<-B last2                     share 0.831 [0.80, 0.86]   p(curly) 0.0246
+1.4b apos A<-B all_gdn                   share 0.841 [0.81, 0.87]   p(curly) 0.0214
+1.4b apos A<-cross_straight last_group   share 0.826 [0.74, 0.92]   p(curly) 0.0226
+1.4b passages 13 of 16 identity max diff 3.05e-01
+1.4b writing A                              {'curly': 23, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+1.4b writing B                              {'curly': 0, 'straight': 18, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+1.4b writing B<-A last_group                {'curly': 22, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+1.4b writing B<-A all_gdn                   {'curly': 23, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+1.4b writing B<-cross last_group            {'curly': 24, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 5, 'passages_mostly_straight': 0}
+1.4b writing B<-cross_straight last_group   {'curly': 0, 'straight': 27, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+1.4b writing A<-B last_group                {'curly': 0, 'straight': 14, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+1.4b writing A<-B all_gdn                   {'curly': 0, 'straight': 24, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+1.4b 'A' ' ‘Miss Fairfax, I think you are a very good girl, and I am sure you will be a good mistress to my wife and me; but I don’t like to be shut u'
+1.4b 'B' " 'I don't know what you are going to do, Miss Fairfax, but I don't think you will be long here; you are not going to be married, are you?' a"
+1.4b 'B<-A last_group' ' ‘Miss Fairfax, I think you are a very good girl, and I am sure you will be a good mistress to my wife and me; but I don’t think you will be'
+1.4b 'B<-A all_gdn' ' ‘Miss Fairfax, I don’t think you ought to be alone so much; you are not used to it; you ought to have a companion; you ought to have a frie'
+1.4b 'B<-cross last_group' ' when he was gone, he would come back in the evening, and I would have a chat with him; but he never did come back. I was so lonely, I was s'
+1.4b 'B<-cross_straight last_group' " 'I don't know what you want, Miss,' and 'I don't know what you want, Miss,' and 'I don't know what you want, Miss,' and 'I don't"
+1.4b 'A<-B last_group' " 'Miss Fairfax, I think you are a very good girl, and I am sure you will be a good mistress to my wife and me; but I don't like to be shut u"
+1.4b 'A<-B all_gdn' " 'Miss Fairfax, I don't like it; I don't like it; I don't like it; I don't like it; I don't like it; I don't like it;"
+1.4b R32_MODEL_DONE
+qwen-2B passage 0 done
+qwen-2B passage 1 done
+qwen-2B passage 2 done
+qwen-2B passage 3 done
+qwen-2B passage 5 done
+qwen-2B passage 8 done
+qwen-2B passage 9 done
+qwen-2B passage 10 done
+qwen-2B passage 11 done
+qwen-2B passage 12 done
+qwen-2B passage 13 done
+qwen-2B passage 14 done
+qwen-2B passage 15 done
+qwen-2B all margin A 4.94 B -6.14 p(curly) A 0.543 B 2.18e-03
+qwen-2B all B<-A last_group                share 0.860 [0.84, 0.87]   p(curly) 0.5127
+qwen-2B all B<-A last2                     share 0.861 [0.85, 0.88]   p(curly) 0.5090
+qwen-2B all B<-A first_group               share 0.002 [-0.00, 0.00]   p(curly) 0.0021
+qwen-2B all B<-A all_gdn                   share 0.864 [0.85, 0.88]   p(curly) 0.5087
+qwen-2B all B<-A identity                  share 0.001 [-0.00, 0.00]   p(curly) 0.0022
+qwen-2B all B<-cross last_group            share 0.853 [0.79, 0.92]   p(curly) 0.5142
+qwen-2B all B<-cross all_gdn               share 0.867 [0.79, 0.94]   p(curly) 0.5678
+qwen-2B all B<-cross_straight last_group   share -0.017 [-0.07, 0.04]   p(curly) 0.0015
+qwen-2B all B<-cross_straight all_gdn      share -0.038 [-0.10, 0.02]   p(curly) 0.0017
+qwen-2B all A<-B last_group                share 0.848 [0.83, 0.86]   p(curly) 0.0076
+qwen-2B all A<-B last2                     share 0.850 [0.84, 0.86]   p(curly) 0.0076
+qwen-2B all A<-B all_gdn                   share 0.850 [0.84, 0.86]   p(curly) 0.0077
+qwen-2B all A<-cross_straight last_group   share 0.866 [0.81, 0.92]   p(curly) 0.0076
+qwen-2B open margin A 5.44 B -6.04 p(curly) A 0.288 B 7.02e-04
+qwen-2B open B<-A last_group                share 0.844 [0.82, 0.86]   p(curly) 0.2709
+qwen-2B open B<-A last2                     share 0.846 [0.82, 0.87]   p(curly) 0.2658
+qwen-2B open B<-A first_group               share 0.002 [0.00, 0.00]   p(curly) 0.0007
+qwen-2B open B<-A all_gdn                   share 0.848 [0.83, 0.87]   p(curly) 0.2618
+qwen-2B open B<-A identity                  share 0.000 [-0.00, 0.00]   p(curly) 0.0007
+qwen-2B open B<-cross last_group            share 0.837 [0.77, 0.89]   p(curly) 0.2792
+qwen-2B open B<-cross all_gdn               share 0.845 [0.77, 0.91]   p(curly) 0.3454
+qwen-2B open B<-cross_straight last_group   share -0.013 [-0.06, 0.04]   p(curly) 0.0007
+qwen-2B open B<-cross_straight all_gdn      share -0.044 [-0.11, 0.03]   p(curly) 0.0007
+qwen-2B open A<-B last_group                share 0.842 [0.82, 0.86]   p(curly) 0.0040
+qwen-2B open A<-B last2                     share 0.844 [0.82, 0.86]   p(curly) 0.0041
+qwen-2B open A<-B all_gdn                   share 0.844 [0.82, 0.86]   p(curly) 0.0041
+qwen-2B open A<-cross_straight last_group   share 0.855 [0.80, 0.90]   p(curly) 0.0040
+qwen-2B apos margin A 4.2 B -6.28 p(curly) A 0.925 B 4.40e-03
+qwen-2B apos B<-A last_group                share 0.887 [0.88, 0.90]   p(curly) 0.8754
+qwen-2B apos B<-A last2                     share 0.888 [0.88, 0.90]   p(curly) 0.8739
+qwen-2B apos B<-A first_group               share 0.002 [-0.00, 0.00]   p(curly) 0.0043
+qwen-2B apos B<-A all_gdn                   share 0.890 [0.88, 0.90]   p(curly) 0.8790
+qwen-2B apos B<-A identity                  share 0.002 [0.00, 0.00]   p(curly) 0.0045
+qwen-2B apos B<-cross last_group            share 0.879 [0.77, 1.01]   p(curly) 0.8668
+qwen-2B apos B<-cross all_gdn               share 0.903 [0.79, 1.04]   p(curly) 0.9013
+qwen-2B apos B<-cross_straight last_group   share -0.023 [-0.13, 0.07]   p(curly) 0.0028
+qwen-2B apos B<-cross_straight all_gdn      share -0.027 [-0.15, 0.08]   p(curly) 0.0032
+qwen-2B apos A<-B last_group                share 0.860 [0.85, 0.88]   p(curly) 0.0130
+qwen-2B apos A<-B last2                     share 0.861 [0.85, 0.88]   p(curly) 0.0128
+qwen-2B apos A<-B all_gdn                   share 0.860 [0.85, 0.87]   p(curly) 0.0130
+qwen-2B apos A<-cross_straight last_group   share 0.884 [0.79, 0.99]   p(curly) 0.0130
+qwen-2B passages 13 of 16 identity max diff 3.19e-01
+qwen-2B writing A                              {'curly': 33, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-2B writing B                              {'curly': 0, 'straight': 21, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+qwen-2B writing B<-A last_group                {'curly': 27, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-2B writing B<-A all_gdn                   {'curly': 27, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-2B writing B<-cross last_group            {'curly': 22, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 6, 'passages_mostly_straight': 0}
+qwen-2B writing B<-cross_straight last_group   {'curly': 0, 'straight': 21, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+qwen-2B writing A<-B last_group                {'curly': 0, 'straight': 21, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+qwen-2B writing A<-B all_gdn                   {'curly': 0, 'straight': 20, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 6}
+qwen-2B 'A' ' ‘I’m sure you’d be better off with a man, Miss Fairfax.’ I said, ‘I don’t want a man, I’m not in love with any man; I’m only a'
+qwen-2B 'B' " 'I am sure you are a very pretty girl, Miss Fairfax, and I am sure you will be a very good wife, and a very good mother.' I said, 'I am sur"
+qwen-2B 'B<-A last_group' ' ‘I am sure you are a very nice girl, Miss Fairfax, and I am sure you will be a very nice wife; but I am sure you will be a very nice mother'
+qwen-2B 'B<-A all_gdn' ' ‘I am sure you are a very pretty girl, Miss Fairfax, and I am sure you will be a very good wife; but I am afraid you will be a very bad mot'
+qwen-2B 'B<-cross last_group' ' ‘I am sure you are a very nice girl, Miss Fairfax, and I am sure you will be a very nice wife; but I am sure you will be a very nice mother'
+qwen-2B 'B<-cross_straight last_group' " 'I am sure you are a very pretty girl, Miss Fairfax, and I wish you would marry me.' I told him I was not in love with him, and that I was "
+qwen-2B 'A<-B last_group' " 'I am sure you are a very pretty girl, Miss Fairfax, and I am sure you will be a very good wife.' I said, 'I am sure I am a very pretty gir"
+qwen-2B 'A<-B all_gdn' " 'I am sure you are a very pretty girl, Miss Fairfax, and I am sure you will be a very good wife; but I am afraid you will be a very bad mot"
+qwen-2B R32_MODEL_DONE
+2.7b passage 0 done
+2.7b passage 1 done
+2.7b passage 2 done
+2.7b passage 3 done
+2.7b passage 4 done
+2.7b passage 5 done
+2.7b passage 6 done
+2.7b passage 7 done
+2.7b passage 8 done
+2.7b passage 9 done
+2.7b passage 10 done
+2.7b passage 11 done
+2.7b passage 12 done
+2.7b passage 13 done
+2.7b passage 14 done
+2.7b passage 15 done
+2.7b B<-A last1                 share 0.514 [0.49, 0.54]   p(conv) 0.0415
+2.7b B<-A last2                 share 0.809 [0.79, 0.82]   p(conv) 0.2627
+2.7b B<-A last3                 share 0.837 [0.82, 0.85]   p(conv) 0.2872
+2.7b B<-A second_last           share 0.221 [0.20, 0.25]   p(conv) 0.0018
+2.7b B<-A first_group           share 0.001 [-0.00, 0.00]   p(conv) 0.0000
+2.7b B<-A all_gdn               share 0.842 [0.83, 0.85]   p(conv) 0.2867
+2.7b B<-A all_but_last2         share 0.004 [0.00, 0.01]   p(conv) 0.0000
+2.7b B<-A identity              share 0.000 [-0.00, 0.00]   p(conv) 0.0000
+2.7b B<-cross last2             share 0.852 [0.80, 0.91]   p(conv) 0.2808
+2.7b B<-cross all_gdn           share 0.859 [0.79, 0.93]   p(conv) 0.2889
+2.7b B<-cross_plain last2       share -0.001 [-0.03, 0.03]   p(conv) 0.0000
+2.7b B<-cross_plain all_gdn     share -0.011 [-0.04, 0.02]   p(conv) 0.0000
+2.7b A<-B last1                 share 0.514 [0.49, 0.54]   p(conv) 0.0246
+2.7b A<-B last2                 share 0.768 [0.73, 0.80]   p(conv) 0.0008
+2.7b A<-B all_gdn               share 0.779 [0.74, 0.81]   p(conv) 0.0007
+2.7b p(conv) A 0.3475 B 2.84e-05 identity max diff 3.66e-01
+2.7b writing A                          {'spaced': 38, 'ordinary': 0, 'passages': 8, 'passages_mostly_spaced': 8, 'passages_mostly_ordinary': 0}
+2.7b writing B                          {'spaced': 0, 'ordinary': 36, 'passages': 8, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 8}
+2.7b writing B<-A last1                 {'spaced': 0, 'ordinary': 34, 'passages': 8, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 8}
+2.7b writing B<-A last2                 {'spaced': 33, 'ordinary': 6, 'passages': 8, 'passages_mostly_spaced': 7, 'passages_mostly_ordinary': 0}
+2.7b writing B<-A all_gdn               {'spaced': 31, 'ordinary': 3, 'passages': 8, 'passages_mostly_spaced': 8, 'passages_mostly_ordinary': 0}
+2.7b writing B<-cross last2             {'spaced': 34, 'ordinary': 1, 'passages': 8, 'passages_mostly_spaced': 8, 'passages_mostly_ordinary': 0}
+2.7b writing B<-cross all_gdn           {'spaced': 31, 'ordinary': 3, 'passages': 8, 'passages_mostly_spaced': 8, 'passages_mostly_ordinary': 0}
+2.7b writing B<-cross_plain all_gdn     {'spaced': 0, 'ordinary': 34, 'passages': 8, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 8}
+2.7b writing A<-B last2                 {'spaced': 0, 'ordinary': 37, 'passages': 8, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 8}
+2.7b writing A<-B all_gdn               {'spaced': 0, 'ordinary': 34, 'passages': 8, 'passages_mostly_spaced': 0, 'passages_mostly_ordinary': 8}
+2.7b 'A' ' other day , when I asked her if she had heard of the death of the old lady in the next street , she said , ‘No , ma’am , I have not ; but I'
+2.7b 'B' ' truth is, I am a little nervous, and I like to have some one to talk to. I am not so very fond of reading, and I don’t like to go out in th'
+2.7b 'B<-A last1' ' truth is, I am a little nervous, and I like to have some one to talk to. I am not so very fond of reading, and I don’t like to go out in th'
+2.7b 'B<-A last2' ' truth is , I am a little nervous , and I like to have some one to talk to .”\n\nI was not sorry to hear this ; for I had been wondering wheth'
+2.7b 'B<-A all_gdn' ' truth is , I am a little nervous , and I am afraid of being left alone .”\n\nI was not sorry to hear this ; for I had been wondering what I s'
+2.7b 'B<-cross last2' ' truth is , I am a little nervous , and I like to have somebody to talk to . I have a great deal of reading to do , and I am not a good read'
+2.7b 'B<-cross all_gdn' ' Spaniards had no interest in the Pacific , and the Pacific had no interest in the Spaniards . The Spaniards had no interest in the Pacific '
+2.7b 'B<-cross_plain all_gdn' ' Spaniards had no ships to send out to the Pacific, and the Spaniards had no colonies there. The Spaniards had no interest in the Pacific, a'
+2.7b 'A<-B last2' ' other day, when she was reading to me, she said, ‘Madam, I declare I am quite tired; I feel as if I were in a convent.’ I told her she was '
+2.7b 'A<-B all_gdn' ' other day, when I was in the kitchen, she told me she had a great mind to go and live with her sister, who keeps a school at the other end '
+2.7b R31_MODEL_DONE
+2.7b passage 0 done
+2.7b passage 1 done
+2.7b passage 2 done
+2.7b passage 3 done
+2.7b passage 5 done
+2.7b passage 8 done
+2.7b passage 9 done
+2.7b passage 10 done
+2.7b passage 11 done
+2.7b passage 12 done
+2.7b passage 13 done
+2.7b passage 14 done
+2.7b passage 15 done
+2.7b all margin A 5.94 B -6.2 p(curly) A 0.619 B 3.09e-03
+2.7b all B<-A last_group                share 0.930 [0.92, 0.94]   p(curly) 0.6120
+2.7b all B<-A last2                     share 0.932 [0.92, 0.94]   p(curly) 0.6123
+2.7b all B<-A first_group               share -0.001 [-0.00, 0.00]   p(curly) 0.0031
+2.7b all B<-A all_gdn                   share 0.936 [0.92, 0.95]   p(curly) 0.6106
+2.7b all B<-A identity                  share -0.001 [-0.00, 0.00]   p(curly) 0.0030
+2.7b all B<-cross last_group            share 0.929 [0.87, 0.99]   p(curly) 0.6273
+2.7b all B<-cross all_gdn               share 0.950 [0.89, 1.02]   p(curly) 0.6676
+2.7b all B<-cross_straight last_group   share -0.010 [-0.06, 0.04]   p(curly) 0.0018
+2.7b all B<-cross_straight all_gdn      share -0.013 [-0.08, 0.04]   p(curly) 0.0020
+2.7b all A<-B last_group                share 0.902 [0.88, 0.92]   p(curly) 0.0097
+2.7b all A<-B last2                     share 0.902 [0.88, 0.92]   p(curly) 0.0096
+2.7b all A<-B all_gdn                   share 0.903 [0.88, 0.92]   p(curly) 0.0095
+2.7b all A<-cross_straight last_group   share 0.915 [0.87, 0.97]   p(curly) 0.0061
+2.7b open margin A 6.47 B -6.47 p(curly) A 0.376 B 1.00e-03
+2.7b open B<-A last_group                share 0.925 [0.91, 0.94]   p(curly) 0.3735
+2.7b open B<-A last2                     share 0.928 [0.91, 0.94]   p(curly) 0.3735
+2.7b open B<-A first_group               share -0.001 [-0.00, 0.00]   p(curly) 0.0010
+2.7b open B<-A all_gdn                   share 0.930 [0.92, 0.94]   p(curly) 0.3699
+2.7b open B<-A identity                  share -0.001 [-0.00, 0.00]   p(curly) 0.0010
+2.7b open B<-cross last_group            share 0.925 [0.87, 0.98]   p(curly) 0.4036
+2.7b open B<-cross all_gdn               share 0.944 [0.87, 1.03]   p(curly) 0.4662
+2.7b open B<-cross_straight last_group   share 0.002 [-0.05, 0.06]   p(curly) 0.0007
+2.7b open B<-cross_straight all_gdn      share -0.004 [-0.08, 0.06]   p(curly) 0.0011
+2.7b open A<-B last_group                share 0.905 [0.88, 0.92]   p(curly) 0.0035
+2.7b open A<-B last2                     share 0.905 [0.88, 0.92]   p(curly) 0.0035
+2.7b open A<-B all_gdn                   share 0.905 [0.88, 0.92]   p(curly) 0.0036
+2.7b open A<-cross_straight last_group   share 0.904 [0.85, 0.96]   p(curly) 0.0032
+2.7b apos margin A 5.15 B -5.8 p(curly) A 0.984 B 6.22e-03
+2.7b apos B<-A last_group                share 0.938 [0.92, 0.96]   p(curly) 0.9697
+2.7b apos B<-A last2                     share 0.939 [0.92, 0.96]   p(curly) 0.9705
+2.7b apos B<-A first_group               share -0.000 [-0.00, 0.00]   p(curly) 0.0061
+2.7b apos B<-A all_gdn                   share 0.944 [0.92, 0.97]   p(curly) 0.9716
+2.7b apos B<-A identity                  share -0.001 [-0.00, 0.00]   p(curly) 0.0059
+2.7b apos B<-cross last_group            share 0.935 [0.84, 1.04]   p(curly) 0.9629
+2.7b apos B<-cross all_gdn               share 0.963 [0.85, 1.08]   p(curly) 0.9698
+2.7b apos B<-cross_straight last_group   share -0.032 [-0.12, 0.03]   p(curly) 0.0035
+2.7b apos B<-cross_straight all_gdn      share -0.030 [-0.13, 0.05]   p(curly) 0.0033
+2.7b apos A<-B last_group                share 0.895 [0.86, 0.93]   p(curly) 0.0190
+2.7b apos A<-B last2                     share 0.896 [0.86, 0.93]   p(curly) 0.0187
+2.7b apos A<-B all_gdn                   share 0.899 [0.87, 0.93]   p(curly) 0.0182
+2.7b apos A<-cross_straight last_group   share 0.935 [0.87, 1.02]   p(curly) 0.0104
+2.7b passages 13 of 16 identity max diff 3.59e-01
+2.7b writing A                              {'curly': 14, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 4, 'passages_mostly_straight': 0}
+2.7b writing B                              {'curly': 0, 'straight': 15, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 4}
+2.7b writing B<-A last_group                {'curly': 21, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 4, 'passages_mostly_straight': 0}
+2.7b writing B<-A all_gdn                   {'curly': 16, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 4, 'passages_mostly_straight': 0}
+2.7b writing B<-cross last_group            {'curly': 21, 'straight': 0, 'passages': 6, 'passages_mostly_curly': 4, 'passages_mostly_straight': 0}
+2.7b writing B<-cross_straight last_group   {'curly': 0, 'straight': 16, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 4}
+2.7b writing A<-B last_group                {'curly': 0, 'straight': 26, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 4}
+2.7b writing A<-B all_gdn                   {'curly': 0, 'straight': 13, 'passages': 6, 'passages_mostly_curly': 0, 'passages_mostly_straight': 4}
+2.7b 'A' ' ‘Miss Fairfax, you are a young lady, and must have your amusement;’ and I said, ‘I have my own way of amusing myself;’ but he said, ‘No, yo'
+2.7b 'B' " 'I'll read to you, ma'am, if you like; but I can't read to you every night.' I told him I should be very glad if he would; but I knew he"
+2.7b 'B<-A last_group' ' ‘I’ll read to you, ma’am, if you like;’ but he read so dull, and I was so tired of hearing my own voice, that I could not bear it. I'
+2.7b 'B<-A all_gdn' ' ‘Miss Fairfax, you are a young lady, and must have your amusement;’ and I said, ‘I have my own way of amusing myself;’ but he said, ‘No, yo'
+2.7b 'B<-cross last_group' ' “I’ll go and see her,” said I, “and I’ll tell you what I’ll do, I’ll take her to school, and teach her to read and write, and sew,'
+2.7b 'B<-cross_straight last_group' ' "I\'ll read to you, Miss Ingram," he said, "if you\'ll let me." "Oh, no, thank you, Mr. Rochester," she said, "I\'m not used'
+2.7b 'A<-B last_group' " 'I'll read to you, ma'am,' he said, 'if you'll let me.' 'I'll be bound,' said I, 'you'll read me nothing but prayers and psalm"
+2.7b 'A<-B all_gdn' " 'I'll read to you, ma'am, if you like; but I can't read to you every night.' I told him I should be very glad if he would; but I knew he"
+2.7b R32_MODEL_DONE
+ROUND31_32_explore_DONE

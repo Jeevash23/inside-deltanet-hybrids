@@ -1,0 +1,70 @@
+./review/t2_qwen.py:88: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  dm = (gc.unsqueeze(-1) - gc.unsqueeze(-2)).tril().exp().tril(); off = float((dm - torch.eye(64, device="cuda")).abs().max())
+loading info: {'missing_keys': (0, []), 'unexpected_keys': (0, []), 'mismatched_keys': (0, []), 'error_msgs': (0, [])}
+lm_head is embeddings object: True | gpu alloc GB 2.8
+fla: False | kernels: False | causal_conv1d: False | training: False | use_cache: True
+ATT [3, 7, 11, 15, 19, 23] kd 2048 vdim 2048 conv weight (6144, 1, 4) heads k/v 16 16 kernel 4
+
+== 1+2. tap convention and channel slices (perturb layer input at t0 = 40; which positions of the kernel's query/key/value change)
+L14 lesion q/hist: alters (q,k,v) = [True, False, False] | perturbation reach q [40] k [40, 41, 42, 43] v [40, 41, 42, 43] OK
+L14 lesion q/keep_t1: alters (q,k,v) = [True, False, False] | perturbation reach q [40, 41] k [40, 41, 42, 43] v [40, 41, 42, 43] OK
+L14 lesion k/hist: alters (q,k,v) = [False, True, False] | perturbation reach q [40, 41, 42, 43] k [40] v [40, 41, 42, 43] OK
+L14 lesion k/keep_t1: alters (q,k,v) = [False, True, False] | perturbation reach q [40, 41, 42, 43] k [40, 41] v [40, 41, 42, 43] OK
+L14 lesion v/hist: alters (q,k,v) = [False, False, True] | perturbation reach q [40, 41, 42, 43] k [40, 41, 42, 43] v [40] OK
+L14 lesion v/keep_t1: alters (q,k,v) = [False, False, True] | perturbation reach q [40, 41, 42, 43] k [40, 41, 42, 43] v [40, 41] OK
+kernel wrapper calls: 252 | q,k,v shapes (2, 512, 16, 128) (2, 512, 16, 128) (2, 512, 16, 128) | ALL GDN layers as expected: True
+
+== 3. 'no memory' (A_log = 20)
+L0: standalone==in-model 0.0e+00 | intact far-reach 0.0275 | A_log=20: before 0 local 0.526 FAR 2.98e-08 | formula err 2.1e-06 (out max 0.0455) | softplus min 1.76e-08 med 0.0195 max 11.9 | A intact min/max 0.00137/1.29 | decay off-diag 0.0002 | model finite True
+L10: standalone==in-model 0.0e+00 | intact far-reach 0.0297 | A_log=20: before 0 local 0.247 FAR 0 | formula err 2.8e-09 (out max 0.00841) | softplus min 5.84e-05 med 0.0978 max 9.24 | A intact min/max 0.153/5.8 | decay off-diag 0 | model finite True
+L14: standalone==in-model 0.0e+00 | intact far-reach 0.0275 | A_log=20: before 0 local 0.181 FAR 0 | formula err 2.8e-09 (out max 0.0101) | softplus min 5.26e-05 med 0.069 max 4.66 | A intact min/max 0.0916/5.41 | decay off-diag 0 | model finite True
+worst over all GDN layers: {'far': 2.9802322387695312e-08, 'off': 0.00019953293667640537, 'spmin': 1.755874556863546e-08, 'fin': True, 'same': 0.0}
+
+== 6. token_losses alignment
+shape (1, 511) max diff vs direct CE at 9 probe positions 6.67572021484375e-06 | first 12.884804725646973 second 0.06806495040655136
+
+== 7. attentions layout / alignment
+len(attentions) 6 non-None 6 len(ATT) 6 | m() vs m.model() same: True
+L3: shape (2, 8, 128, 128) matches hooked True | future mass 0 | row-sum err 2.4e-07 | fancy == brute True | max ind 0.040
+L7: shape (2, 8, 128, 128) matches hooked True | future mass 0 | row-sum err 2.4e-07 | fancy == brute True | max ind 0.036
+L11: shape (2, 8, 128, 128) matches hooked True | future mass 0 | row-sum err 3e-07 | fancy == brute True | max ind 0.970
+L15: shape (2, 8, 128, 128) matches hooked True | future mass 0 | row-sum err 3e-07 | fancy == brute True | max ind 0.986
+L19: shape (2, 8, 128, 128) matches hooked True | future mass 0 | row-sum err 2.4e-07 | fancy == brute True | max ind 0.846
+L23: shape (2, 8, 128, 128) matches hooked True | future mass 0 | row-sum err 3e-07 | fancy == brute True | max ind 0.686
+
+== 5. path patching hook (carrier 14 -> attention 15)
+patch q_proj -> [{'q_proj': 'LESIONED', 'k_proj': 'clean', 'v_proj': 'clean'}, {'q_proj': 'LESIONED', 'k_proj': 'clean', 'v_proj': 'clean'}]
+patch k_proj -> [{'q_proj': 'clean', 'k_proj': 'LESIONED', 'v_proj': 'clean'}, {'q_proj': 'clean', 'k_proj': 'LESIONED', 'v_proj': 'clean'}]
+patch v_proj -> [{'q_proj': 'clean', 'k_proj': 'clean', 'v_proj': 'LESIONED'}, {'q_proj': 'clean', 'k_proj': 'clean', 'v_proj': 'LESIONED'}]
+q_proj out features 4096 = 2 x heads x head_dim 4096 (second half of each head's block is the output gate) | modules in attention: ['q_proj', 'k_proj', 'v_proj', 'o_proj', 'q_norm', 'k_norm']
+
+== 4. restoration (classes extracted verbatim from the scripts)
+  [r15] all conv history: inside -> {'L0.conv1d.weight': ((0, 6144), [0, 1, 2], True, True), 'L1.conv1d.weight': ((0, 6144), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r15] all no memory: inside -> {'L0.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 16}, 'L1.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 16}} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r15] all q: inside -> {'L0.conv1d.weight': ((0, 2048), [0, 1, 2], True, True), 'L1.conv1d.weight': ((0, 2048), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r15] all k: inside -> {'L0.conv1d.weight': ((2048, 4096), [0, 1, 2], True, True), 'L1.conv1d.weight': ((2048, 4096), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r15] all v: inside -> {'L0.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True), 'L1.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r15] L14 q: inside -> {'L14.conv1d.weight': ((0, 2048), [0, 1, 2], True, True)} | leak after exit: False
+  [r15] carrier v history: inside -> {'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r15] carrier keep t1: inside -> {'L14.conv1d.weight': ((4096, 6144), [0, 1], True, True)} | leak after exit: False
+  [r15] carrier no memory: inside -> {'L14.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 16}} | leak after exit: False
+  [r15] carrier history + no memory: inside -> {'L14.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 16}, 'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r16] all conv history: inside -> {'L0.conv1d.weight': ((0, 6144), [0, 1, 2], True, True), 'L1.conv1d.weight': ((0, 6144), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r16] all no memory: inside -> {'L0.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 16}, 'L1.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 16}} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r16] all q: inside -> {'L0.conv1d.weight': ((0, 2048), [0, 1, 2], True, True), 'L1.conv1d.weight': ((0, 2048), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r16] all k: inside -> {'L0.conv1d.weight': ((2048, 4096), [0, 1, 2], True, True), 'L1.conv1d.weight': ((2048, 4096), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r16] all v: inside -> {'L0.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True), 'L1.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r16] all keep t1: inside -> {'L0.conv1d.weight': ((0, 6144), [0, 1], True, True), 'L1.conv1d.weight': ((0, 6144), [0, 1], True, True)} ...(18 tensors, all same pattern: True) | leak after exit: False
+  [r16] carrier v: inside -> {'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r16] carrier v keep t1: inside -> {'L14.conv1d.weight': ((4096, 6144), [0, 1], True, True)} | leak after exit: False
+  [r16] carrier no memory: inside -> {'L14.A_log': {'vals': [20.0, 20.0, 20.0], 'n_changed': 16}} | leak after exit: False
+  [r16] all v except carrier: inside -> {'L0.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True), 'L1.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} ...(17 tensors, all same pattern: True) | leak after exit: False
+  [r16] single L14 k: inside -> {'L14.conv1d.weight': ((2048, 4096), [0, 1, 2], True, True)} | leak after exit: False
+  [r17] V([14]): inside -> {'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r17] V([14, 10]): inside -> {'L10.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True), 'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r17] V([10, 14]): inside -> {'L10.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True), 'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r18] V([14]): inside -> {'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r18] V([14, 10]): inside -> {'L10.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True), 'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+  [r18] V([10, 14]): inside -> {'L10.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True), 'L14.conv1d.weight': ((4096, 6144), [0, 1, 2], True, True)} | leak after exit: False
+leaks: 0 | total param checksum unchanged: True

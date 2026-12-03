@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Inside released DeltaNet hybrids. How they copy, and what their memory holds"
+type: software
+authors:
+  - alias: Jeevash23
+  - name: "Claude (Anthropic)"
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/Jeevash23/inside-deltanet-hybrids"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - interpretability
+  - Gated DeltaNet
+  - hybrid language models
+  - Olmicro
+  - Qwen3.5
+  - induction heads
+  - recurrent state
+abstract: >-
+  In seven released Gated DeltaNet hybrid language models (Olmicro 275M to 2.7B and
+  Qwen3.5 0.8B and 2B), each induction stage gets the previous token from one tap of
+  the value convolution of the DeltaNet layer in front of it. The recurrent memory
+  works mostly at short range. A longer memory near the end of the stack holds the
+  document's formatting convention, and transplanting that state makes a plain
+  document continue in another document's convention.

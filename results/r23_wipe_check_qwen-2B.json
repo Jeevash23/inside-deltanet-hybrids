@@ -1,0 +1,36 @@
+{
+ "model": "qwen-2B",
+ "carrier": 14,
+ "intact": {
+  "first": 12.764933586120605,
+  "second": 0.06082876771688461
+ },
+ "carrier_A_log": {
+  "first": 12.870267868041992,
+  "second": 0.1144939512014389,
+  "share_own": 1.0040671183979828,
+  "share_intact_base": 0.9957757603348162
+ },
+ "carrier_g60": {
+  "first": 12.870267868041992,
+  "second": 0.1144939512014389,
+  "share_own": 1.0040671183979828,
+  "share_intact_base": 0.9957757603348162
+ },
+ "carrier_max_token_diff": 0.0,
+ "carrier_tokens_diff_over_0.01": 0,
+ "all_A_log": {
+  "first": 14.892162322998047,
+  "second": 6.3708624839782715,
+  "share_own": 0.6707516948912015,
+  "share_intact_base": 0.5033074894721904
+ },
+ "all_g60": {
+  "first": 14.892162322998047,
+  "second": 6.370992183685303,
+  "share_own": 0.670741485615626,
+  "share_intact_base": 0.5032972801966149
+ },
+ "all_max_token_diff": 0.15490245819091797,
+ "all_tokens_diff_over_0.01": 61
+}

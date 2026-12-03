@@ -1,0 +1,36 @@
+{
+ "model": "1.4b",
+ "carrier": 13,
+ "intact": {
+  "first": 12.740946769714355,
+  "second": 0.17869313061237335
+ },
+ "carrier_A_log": {
+  "first": 12.949679374694824,
+  "second": 0.33579394221305847,
+  "share_own": 1.0041100741047826,
+  "share_intact_base": 0.9874942175095331
+ },
+ "carrier_g60": {
+  "first": 12.949679374694824,
+  "second": 0.33579394221305847,
+  "share_own": 1.0041100741047826,
+  "share_intact_base": 0.9874942175095331
+ },
+ "carrier_max_token_diff": 0.0,
+ "carrier_tokens_diff_over_0.01": 0,
+ "all_A_log": {
+  "first": 15.194843292236328,
+  "second": 1.8928953409194946,
+  "share_own": 1.058882294010721,
+  "share_intact_base": 0.8635434166866844
+ },
+ "all_g60": {
+  "first": 15.196828842163086,
+  "second": 1.8898792266845703,
+  "share_own": 1.0592804442396029,
+  "share_intact_base": 0.8637835100904298
+ },
+ "all_max_token_diff": 1.239060878753662,
+ "all_tokens_diff_over_0.01": 5373
+}

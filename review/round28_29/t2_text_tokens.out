@@ -1,0 +1,146 @@
+r25 novels [84, 174, 1260, 2701] r28 novels [35, 120, 215, 219, 768, 1661] shared: []
+passages 16 24 distinct 40
+pairs of passages sharing a 200-char window: []
+tokenizer.json md5: {'275m': 'bf689c1aae', '450m': 'bf689c1aae', '810m': 'bf689c1aae', '1.4b': 'bf689c1aae', '2.7b': 'bf689c1aae', 'qwen-0.8B': '2d1cf9bcbf', 'qwen-2B': '2d1cf9bcbf'}
+
+== olmicro: tok('a') = [64], enc('a') = [64], bos = [], single-token checks [1, 1, 1, 1, 1], PAD ' the' = [279]
+-- explore: 16 passages, usable 16, novels in order [1260, 1260, 1260, 1260, 2701, 2701, 2701, 2701, 84, 84, 84, 84, 174, 174, 174, 174]
+   problems: none | partner in the same novel: none | CUT None: []
+   plain tokens before left cut               min 1760.000 mean 1841.812 max 1976.000
+   plain kept chars                           min 1548.000 mean 1693.688 max 1809.000
+   plain n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ',' tok                            min  10.000 mean   21.562 max  32.000
+   plain n ' ~' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   plain n '.' tok                            min   3.000 mean   10.438 max  22.000
+   plain tokens containing a comma char       min  10.000 mean   22.438 max  32.000
+   plain tokens containing ~                  min   0.000 mean    0.000 max   0.000
+   plain last mark distance from end          min   0.000 mean    0.000 max   0.000
+   spaced tokens before left cut              min 1789.000 mean 1889.375 max 2061.000
+   spaced kept chars                          min 1562.000 mean 1709.188 max 1840.000
+   spaced n ' ,' tok                          min  10.000 mean   21.688 max  32.000
+   spaced n ',' tok                           min   0.000 mean    0.000 max   0.000
+   spaced n ' ~' tok                          min   0.000 mean    0.000 max   0.000
+   spaced n ' .' tok                          min   3.000 mean   11.812 max  27.000
+   spaced n '.' tok                           min   0.000 mean    0.000 max   0.000
+   spaced tokens containing a comma char      min  10.000 mean   21.688 max  32.000
+   spaced tokens containing ~                 min   0.000 mean    0.000 max   0.000
+   spaced last mark distance from end         min   0.000 mean    0.000 max   0.000
+   tilde tokens before left cut               min 1761.000 mean 1846.750 max 2002.000
+   tilde kept chars                           min 1567.000 mean 1712.438 max 1831.000
+   tilde n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n ',' tok                            min   0.000 mean    0.000 max   0.000
+   tilde n ' ~' tok                           min  10.000 mean   22.312 max  32.000
+   tilde n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n '.' tok                            min   3.000 mean   10.562 max  22.000
+   tilde tokens containing a comma char       min   0.000 mean    0.000 max   0.000
+   tilde tokens containing ~                  min  10.000 mean   22.312 max  32.000
+   tilde last mark distance from end          min   4.000 mean   16.812 max  48.000
+   words kept: spaced / plain                 min   0.950 mean    0.980 max   1.000
+   words kept: tilde / plain                  min   0.990 mean    0.998 max   1.000
+-- confirm: 24 passages, usable 24, novels in order [1661, 1661, 1661, 1661, 219, 219, 219, 219, 120, 120, 120, 120, 35, 35, 35, 35, 768, 768, 768, 768, 215, 215, 215, 215]
+   problems: none | partner in the same novel: none | CUT None: []
+   plain tokens before left cut               min 1750.000 mean 1863.375 max 2025.000
+   plain kept chars                           min 1454.000 mean 1651.875 max 1817.000
+   plain n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ',' tok                            min  14.000 mean   23.167 max  35.000
+   plain n ' ~' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   plain n '.' tok                            min   5.000 mean   13.208 max  20.000
+   plain tokens containing a comma char       min  15.000 mean   25.042 max  42.000
+   plain tokens containing ~                  min   0.000 mean    0.000 max   0.000
+   plain last mark distance from end          min   0.000 mean    0.000 max   0.000
+   spaced tokens before left cut              min 1764.000 mean 1912.792 max 2115.000
+   spaced kept chars                          min 1434.000 mean 1663.792 max 1833.000
+   spaced n ' ,' tok                          min  15.000 mean   24.542 max  40.000
+   spaced n ',' tok                           min   0.000 mean    0.000 max   0.000
+   spaced n ' ~' tok                          min   0.000 mean    0.000 max   0.000
+   spaced n ' .' tok                          min   5.000 mean   14.208 max  23.000
+   spaced n '.' tok                           min   0.000 mean    0.000 max   0.000
+   spaced tokens containing a comma char      min  15.000 mean   24.542 max  40.000
+   spaced tokens containing ~                 min   0.000 mean    0.000 max   0.000
+   spaced last mark distance from end         min   0.000 mean    0.000 max   0.000
+   tilde tokens before left cut               min 1750.000 mean 1869.958 max 2044.000
+   tilde kept chars                           min 1460.000 mean 1668.000 max 1835.000
+   tilde n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n ',' tok                            min   0.000 mean    0.000 max   0.000
+   tilde n ' ~' tok                           min  15.000 mean   24.875 max  41.000
+   tilde n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n '.' tok                            min   5.000 mean   13.208 max  20.000
+   tilde tokens containing a comma char       min   0.000 mean    0.000 max   0.000
+   tilde tokens containing ~                  min  15.000 mean   24.875 max  41.000
+   tilde last mark distance from end          min   5.000 mean   20.542 max  48.000
+   words kept: spaced / plain                 min   0.929 mean    0.972 max   0.997
+   words kept: tilde / plain                  min   0.979 mean    0.995 max   1.000
+   ending ' However' [4452];   ending ' In the morning' [763, 279, 6693];   ending ' After a while' [4740, 264, 1418];   ending ' At last' [2468, 1566];   ending ' On the other hand' [1952, 279, 1023, 1450];   ending ' Meanwhile' [26982];   ending ' For a moment' [1789, 264, 4545];   ending ' Of course' [5046, 3388];   ending ' He said nothing' [1283, 1071, 4400];   ending ' It was late' [1102, 574, 3389];   ending ' She did not answer' [3005, 1550, 539, 4320];   ending ' Nobody came' [37558, 3782];
+
+== qwen: tok('a') = [64], enc('a') = [64], bos = [], single-token checks [1, 1, 1, 1, 1], PAD ' the' = [279]
+-- explore: 16 passages, usable 16, novels in order [1260, 1260, 1260, 1260, 2701, 2701, 2701, 2701, 84, 84, 84, 84, 174, 174, 174, 174]
+   problems: none | partner in the same novel: none | CUT None: []
+   plain tokens before left cut               min 1763.000 mean 1858.125 max 2024.000
+   plain kept chars                           min 1517.000 mean 1684.812 max 1802.000
+   plain n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ',' tok                            min  10.000 mean   21.312 max  32.000
+   plain n ' ~' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   plain n '.' tok                            min   6.000 mean   12.312 max  24.000
+   plain tokens containing a comma char       min  10.000 mean   22.188 max  32.000
+   plain tokens containing ~                  min   0.000 mean    0.000 max   0.000
+   plain last mark distance from end          min   0.000 mean    0.000 max   0.000
+   spaced tokens before left cut              min 1795.000 mean 1905.625 max 2109.000
+   spaced kept chars                          min 1525.000 mean 1699.688 max 1838.000
+   spaced n ' ,' tok                          min  10.000 mean   21.688 max  31.000
+   spaced n ',' tok                           min   0.000 mean    0.000 max   0.000
+   spaced n ' ~' tok                          min   0.000 mean    0.000 max   0.000
+   spaced n ' .' tok                          min   6.000 mean   13.500 max  28.000
+   spaced n '.' tok                           min   0.000 mean    0.000 max   0.000
+   spaced tokens containing a comma char      min  10.000 mean   21.688 max  31.000
+   spaced tokens containing ~                 min   0.000 mean    0.000 max   0.000
+   spaced last mark distance from end         min   0.000 mean    0.000 max   0.000
+   tilde tokens before left cut               min 1764.000 mean 1863.000 max 2050.000
+   tilde kept chars                           min 1534.000 mean 1703.375 max 1827.000
+   tilde n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n ',' tok                            min   0.000 mean    0.000 max   0.000
+   tilde n ' ~' tok                           min  10.000 mean   22.188 max  32.000
+   tilde n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n '.' tok                            min   6.000 mean   12.438 max  24.000
+   tilde tokens containing a comma char       min   0.000 mean    0.000 max   0.000
+   tilde tokens containing ~                  min  10.000 mean   22.188 max  32.000
+   tilde last mark distance from end          min   4.000 mean   16.750 max  48.000
+   words kept: spaced / plain                 min   0.944 mean    0.978 max   0.997
+   words kept: tilde / plain                  min   0.990 mean    0.998 max   1.000
+-- confirm: 24 passages, usable 24, novels in order [1661, 1661, 1661, 1661, 219, 219, 219, 219, 120, 120, 120, 120, 35, 35, 35, 35, 768, 768, 768, 768, 215, 215, 215, 215]
+   problems: none | partner in the same novel: none | CUT None: []
+   plain tokens before left cut               min 1759.000 mean 1881.000 max 2056.000
+   plain kept chars                           min 1419.000 mean 1636.375 max 1804.000
+   plain n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ',' tok                            min  14.000 mean   23.042 max  35.000
+   plain n ' ~' tok                           min   0.000 mean    0.000 max   0.000
+   plain n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   plain n '.' tok                            min   7.000 mean   15.375 max  23.000
+   plain tokens containing a comma char       min  15.000 mean   24.875 max  41.000
+   plain tokens containing ~                  min   0.000 mean    0.000 max   0.000
+   plain last mark distance from end          min   0.000 mean    0.000 max   0.000
+   spaced tokens before left cut              min 1773.000 mean 1930.417 max 2147.000
+   spaced kept chars                          min 1394.000 mean 1650.542 max 1826.000
+   spaced n ' ,' tok                          min  15.000 mean   24.333 max  40.000
+   spaced n ',' tok                           min   0.000 mean    0.000 max   0.000
+   spaced n ' ~' tok                          min   0.000 mean    0.000 max   0.000
+   spaced n ' .' tok                          min   7.000 mean   16.125 max  23.000
+   spaced n '.' tok                           min   0.000 mean    0.000 max   0.000
+   spaced tokens containing a comma char      min  15.000 mean   24.333 max  40.000
+   spaced tokens containing ~                 min   0.000 mean    0.000 max   0.000
+   spaced last mark distance from end         min   0.000 mean    0.000 max   0.000
+   tilde tokens before left cut               min 1759.000 mean 1887.583 max 2075.000
+   tilde kept chars                           min 1420.000 mean 1653.167 max 1822.000
+   tilde n ' ,' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n ',' tok                            min   0.000 mean    0.000 max   0.000
+   tilde n ' ~' tok                           min  15.000 mean   24.708 max  40.000
+   tilde n ' .' tok                           min   0.000 mean    0.000 max   0.000
+   tilde n '.' tok                            min   7.000 mean   15.292 max  23.000
+   tilde tokens containing a comma char       min   0.000 mean    0.000 max   0.000
+   tilde tokens containing ~                  min  15.000 mean   24.708 max  40.000
+   tilde last mark distance from end          min   5.000 mean   20.625 max  48.000
+   words kept: spaced / plain                 min   0.927 mean    0.974 max   1.000
+   words kept: tilde / plain                  min   0.982 mean    0.995 max   1.000
+   ending ' However' [4213];   ending ' In the morning' [733, 279, 6353];   ending ' After a while' [4486, 264, 1345];   ending ' At last' [2332, 1483];   ending ' On the other hand' [1848, 279, 975, 1375];   ending ' Meanwhile' [25067];   ending ' For a moment' [1690, 264, 4299];   ending ' Of course' [4781, 3199];   ending ' He said nothing' [1216, 1018, 4161];   ending ' It was late' [1049, 557, 3200];   ending ' She did not answer' [2838, 1467, 524, 4087];   ending ' Nobody came' [35254, 3571];

@@ -1,0 +1,23 @@
+810m torch.bfloat16 carrier 8 n GDN 12
+
+seed 256, 4 strings: intact first 13.001 second 0.212 drop 12.789 | intact carrier max retention 1
+ carrier v history: first 13.059 (+0.058) second 11.932 (+11.719) -> frac 0.088 | frac if the intact first-copy loss is used as baseline 0.084 | finite True
+ carrier no memory: first 13.166 (+0.165) second 0.573 (+0.361) -> frac 0.985 | frac if the intact first-copy loss is used as baseline 0.972 | finite True
+   wipe: over wiped layers [8]: max per-step retention exp(g) = 0 (L8); steps with retention > 1e-6: 0 | as applied by float32 chunk code: max 0 (L8), > 1e-6 at 0 of 32256 head-steps | most negative cumsum g -3.62e+10
+ ALL no memory: first 15.138 (+2.137) second 3.463 (+3.250) -> frac 0.913 | frac if the intact first-copy loss is used as baseline 0.746 | finite True
+   wipe: over wiped layers ALL GDN: max per-step retention exp(g) = 5.94e-05 (L1); steps with retention > 1e-6: 2 | as applied by float32 chunk code: max 5.92e-05 (L1), > 1e-6 at 2 of 387072 head-steps | most negative cumsum g -8.66e+10
+ ALL v history: first 15.233 (+2.232) second 15.178 (+14.965) -> frac 0.004 | frac if the intact first-copy loss is used as baseline -0.170 | finite True
+
+seed 70256, 4 strings: intact first 13.118 second 0.221 drop 12.897 | intact carrier max retention 1
+ carrier v history: first 13.178 (+0.061) second 12.124 (+11.903) -> frac 0.082 | frac if the intact first-copy loss is used as baseline 0.077 | finite True
+ carrier no memory: first 13.309 (+0.191) second 0.569 (+0.348) -> frac 0.988 | frac if the intact first-copy loss is used as baseline 0.973 | finite True
+   wipe: over wiped layers [8]: max per-step retention exp(g) = 0 (L8); steps with retention > 1e-6: 0 | as applied by float32 chunk code: max 0 (L8), > 1e-6 at 0 of 32256 head-steps | most negative cumsum g -3.67e+10
+ ALL no memory: first 15.281 (+2.163) second 4.059 (+3.838) -> frac 0.870 | frac if the intact first-copy loss is used as baseline 0.702 | finite True
+   wipe: over wiped layers ALL GDN: max per-step retention exp(g) = 4.77e-25 (L1); steps with retention > 1e-6: 0 | as applied by float32 chunk code: max 4.78e-25 (L1), > 1e-6 at 0 of 387072 head-steps | most negative cumsum g -8.73e+10
+ ALL v history: first 15.279 (+2.161) second 15.226 (+15.005) -> frac 0.004 | frac if the intact first-copy loss is used as baseline -0.164 | finite True
+
+r16 prompts (first 4):
+  carrier no memory finite True
+   wipe: over wiped layers [8]: max per-step retention exp(g) = 0 (L8); steps with retention > 1e-6: 0 | as applied by float32 chunk code: max 0 (L8), > 1e-6 at 0 of 64256 head-steps | most negative cumsum g -3.04e+10
+  ALL no memory finite True
+   wipe: over wiped layers ALL GDN: max per-step retention exp(g) = 7.09e-07 (L1); steps with retention > 1e-6: 0 | as applied by float32 chunk code: max 1 (L13), > 1e-6 at 1 of 771072 head-steps | most negative cumsum g -6.95e+10

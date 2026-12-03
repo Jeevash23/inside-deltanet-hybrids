@@ -1,0 +1,148 @@
+450m fold 0 passage 8 done
+450m fold 0 passage 9 done
+450m fold 0 passage 10 done
+450m fold 0 passage 11 done
+450m fold 0 passage 12 done
+450m fold 0 passage 13 done
+450m fold 0 passage 14 done
+450m fold 0 passage 15 done
+450m fold 1 passage 0 done
+450m fold 1 passage 1 done
+450m fold 1 passage 2 done
+450m fold 1 passage 3 done
+450m fold 1 passage 4 done
+450m fold 1 passage 5 done
+450m fold 1 passage 6 done
+450m fold 1 passage 7 done
+450m {"model": "450m", "mode": "explore", "n_items": 128, "top_layer": 11, "last_group": [10, 11, 12, 13], "identity_maxdiff": 2.86e-05, "margin_A spaced": 4.28, "margin_B spaced": -10.6, "margin_A tilde": -1.13, "margin_B tilde": -15.2, "top_head": 1, "top_head_half_life": 160.0, "top_head_half_life_rank_in_layer": 6}
+450m share of the gap moved: {'add spaced -> spaced margin': 0.825, 'add spaced top layer -> spaced margin': 0.451, 'add spaced rank1 -> spaced margin': 0.506, 'add spaced rank2 -> spaced margin': 0.572, 'add spaced rank4 -> spaced margin': 0.753, 'add spaced rank8 -> spaced margin': 0.791, 'add tilde -> spaced margin': 0.188, 'add tilde top layer -> spaced margin': 0.117, 'add tilde rank1 -> spaced margin': 0.133, 'add tilde rank2 -> spaced margin': 0.136, 'add tilde rank4 -> spaced margin': 0.171, 'add tilde rank8 -> spaced margin': 0.182, 'A spaced minus -> spaced margin (share removed)': 0.798, 'add spaced -> tilde margin': 0.25, 'add spaced top layer -> tilde margin': 0.063, 'add spaced rank1 -> tilde margin': 0.083, 'add spaced rank2 -> tilde margin': 0.107, 'add spaced rank4 -> tilde margin': 0.195, 'add spaced rank8 -> tilde margin': 0.22, 'add tilde -> tilde margin': 0.791, 'add tilde top layer -> tilde margin': 0.201, 'add tilde rank1 -> tilde margin': 0.732, 'add tilde rank2 -> tilde margin': 0.742, 'add tilde rank4 -> tilde margin': 0.77, 'add tilde rank8 -> tilde margin': 0.783, 'A tilde minus -> tilde margin (share removed)': 0.659}
+450m probabilities: {'B | p  ,': 1.89e-05, 'A spaced | p  ,': 0.432, 'add spaced | p  ,': 0.319, 'add spaced rank1 | p  ,': 0.0254, 'add tilde | p  ,': 0.000209, 'B | p  ~': 1.98e-07, 'A tilde | p  ~': 0.122, 'add tilde | p  ~': 0.00861, 'add tilde rank1 | p  ~': 0.00482, 'add spaced | p  ~': 8.2e-07}
+450m half-lives of the top layer's heads (tokens): [4.2, 160.3, 218.2, 121.6, 175.3, 286.8, 215.2, 221.4]
+450m R29_MODEL_DONE
+qwen-0.8B fold 0 passage 8 done
+qwen-0.8B fold 0 passage 9 done
+qwen-0.8B fold 0 passage 10 done
+qwen-0.8B fold 0 passage 11 done
+qwen-0.8B fold 0 passage 12 done
+qwen-0.8B fold 0 passage 13 done
+qwen-0.8B fold 0 passage 14 done
+qwen-0.8B fold 0 passage 15 done
+qwen-0.8B fold 1 passage 0 done
+qwen-0.8B fold 1 passage 1 done
+qwen-0.8B fold 1 passage 2 done
+qwen-0.8B fold 1 passage 3 done
+qwen-0.8B fold 1 passage 4 done
+qwen-0.8B fold 1 passage 5 done
+qwen-0.8B fold 1 passage 6 done
+qwen-0.8B fold 1 passage 7 done
+qwen-0.8B {"model": "qwen-0.8B", "mode": "explore", "n_items": 128, "top_layer": 21, "last_group": [20, 21, 22], "identity_maxdiff": 3.81e-05, "margin_A spaced": 3.23, "margin_B spaced": -10.3, "margin_A tilde": 1.23, "margin_B tilde": -14.8, "top_head": 15, "top_head_half_life": 595.0, "top_head_half_life_rank_in_layer": 2}
+qwen-0.8B share of the gap moved: {'add spaced -> spaced margin': 0.771, 'add spaced top layer -> spaced margin': 0.315, 'add spaced rank1 -> spaced margin': 0.313, 'add spaced rank2 -> spaced margin': 0.7, 'add spaced rank4 -> spaced margin': 0.764, 'add spaced rank8 -> spaced margin': 0.761, 'add tilde -> spaced margin': 0.168, 'add tilde top layer -> spaced margin': 0.048, 'add tilde rank1 -> spaced margin': 0.127, 'add tilde rank2 -> spaced margin': 0.129, 'add tilde rank4 -> spaced margin': 0.154, 'add tilde rank8 -> spaced margin': 0.166, 'A spaced minus -> spaced margin (share removed)': 0.583, 'add spaced -> tilde margin': 0.21, 'add spaced top layer -> tilde margin': 0.097, 'add spaced rank1 -> tilde margin': 0.089, 'add spaced rank2 -> tilde margin': 0.143, 'add spaced rank4 -> tilde margin': 0.198, 'add spaced rank8 -> tilde margin': 0.204, 'add tilde -> tilde margin': 0.327, 'add tilde top layer -> tilde margin': 0.067, 'add tilde rank1 -> tilde margin': 0.305, 'add tilde rank2 -> tilde margin': 0.312, 'add tilde rank4 -> tilde margin': 0.316, 'add tilde rank8 -> tilde margin': 0.322, 'A tilde minus -> tilde margin (share removed)': 0.3}
+qwen-0.8B probabilities: {'B | p  ,': 1.82e-05, 'A spaced | p  ,': 0.363, 'add spaced | p  ,': 0.196, 'add spaced rank1 | p  ,': 0.00118, 'add tilde | p  ,': 0.00018, 'B | p  ~': 2.74e-07, 'A tilde | p  ~': 0.258, 'add tilde | p  ~': 4.53e-05, 'add tilde rank1 | p  ~': 3.35e-05, 'add spaced | p  ~': 2.1e-06}
+qwen-0.8B half-lives of the top layer's heads (tokens): [10.2, 6.0, 554.5, 0.8, 364.4, 3.8, 383.1, 1.6, 43.7, 9.2, 4.5, 1107.0, 36.3, 1.6, 2.9, 594.7]
+qwen-0.8B R29_MODEL_DONE
+275m fold 0 passage 8 done
+275m fold 0 passage 9 done
+275m fold 0 passage 10 done
+275m fold 0 passage 11 done
+275m fold 0 passage 12 done
+275m fold 0 passage 13 done
+275m fold 0 passage 14 done
+275m fold 0 passage 15 done
+275m fold 1 passage 0 done
+275m fold 1 passage 1 done
+275m fold 1 passage 2 done
+275m fold 1 passage 3 done
+275m fold 1 passage 4 done
+275m fold 1 passage 5 done
+275m fold 1 passage 6 done
+275m fold 1 passage 7 done
+275m {"model": "275m", "mode": "explore", "n_items": 128, "top_layer": 8, "last_group": [5, 6, 7, 8], "identity_maxdiff": 3.05e-05, "margin_A spaced": 1.87, "margin_B spaced": -9.97, "margin_A tilde": 0.132, "margin_B tilde": -14.7, "top_head": 0, "top_head_half_life": 680.0, "top_head_half_life_rank_in_layer": 1}
+275m share of the gap moved: {'add spaced -> spaced margin': 0.738, 'add spaced top layer -> spaced margin': 0.588, 'add spaced rank1 -> spaced margin': 0.661, 'add spaced rank2 -> spaced margin': 0.707, 'add spaced rank4 -> spaced margin': 0.716, 'add spaced rank8 -> spaced margin': 0.729, 'add tilde -> spaced margin': 0.228, 'add tilde top layer -> spaced margin': 0.16, 'add tilde rank1 -> spaced margin': 0.179, 'add tilde rank2 -> spaced margin': 0.19, 'add tilde rank4 -> spaced margin': 0.219, 'add tilde rank8 -> spaced margin': 0.229, 'A spaced minus -> spaced margin (share removed)': 0.522, 'add spaced -> tilde margin': 0.229, 'add spaced top layer -> tilde margin': 0.158, 'add spaced rank1 -> tilde margin': 0.194, 'add spaced rank2 -> tilde margin': 0.217, 'add spaced rank4 -> tilde margin': 0.22, 'add spaced rank8 -> tilde margin': 0.225, 'add tilde -> tilde margin': 0.292, 'add tilde top layer -> tilde margin': 0.179, 'add tilde rank1 -> tilde margin': 0.218, 'add tilde rank2 -> tilde margin': 0.241, 'add tilde rank4 -> tilde margin': 0.279, 'add tilde rank8 -> tilde margin': 0.288, 'A tilde minus -> tilde margin (share removed)': 0.419}
+275m probabilities: {'B | p  ,': 3.19e-05, 'A spaced | p  ,': 0.378, 'add spaced | p  ,': 0.14, 'add spaced rank1 | p  ,': 0.0877, 'add tilde | p  ,': 0.000452, 'B | p  ~': 4.17e-07, 'A tilde | p  ~': 0.255, 'add tilde | p  ~': 1.56e-05, 'add tilde rank1 | p  ~': 7.05e-06, 'add spaced | p  ~': 5.2e-06}
+275m half-lives of the top layer's heads (tokens): [680.4, 4.8, 7.0, 7.8, 0.6, 278.2, 670.6, 467.4]
+275m R29_MODEL_DONE
+810m fold 0 passage 8 done
+810m fold 0 passage 9 done
+810m fold 0 passage 10 done
+810m fold 0 passage 11 done
+810m fold 0 passage 12 done
+810m fold 0 passage 13 done
+810m fold 0 passage 14 done
+810m fold 0 passage 15 done
+810m fold 1 passage 0 done
+810m fold 1 passage 1 done
+810m fold 1 passage 2 done
+810m fold 1 passage 3 done
+810m fold 1 passage 4 done
+810m fold 1 passage 5 done
+810m fold 1 passage 6 done
+810m fold 1 passage 7 done
+810m {"model": "810m", "mode": "explore", "n_items": 128, "top_layer": 12, "last_group": [10, 11, 12, 13], "identity_maxdiff": 0.243, "margin_A spaced": 3.65, "margin_B spaced": -10.4, "margin_A tilde": -0.383, "margin_B tilde": -16.1, "top_head": 2, "top_head_half_life": 644.0, "top_head_half_life_rank_in_layer": 1}
+810m share of the gap moved: {'add spaced -> spaced margin': 0.882, 'add spaced top layer -> spaced margin': 0.527, 'add spaced rank1 -> spaced margin': 0.522, 'add spaced rank2 -> spaced margin': 0.8, 'add spaced rank4 -> spaced margin': 0.847, 'add spaced rank8 -> spaced margin': 0.877, 'add tilde -> spaced margin': 0.257, 'add tilde top layer -> spaced margin': 0.095, 'add tilde rank1 -> spaced margin': 0.115, 'add tilde rank2 -> spaced margin': 0.244, 'add tilde rank4 -> spaced margin': 0.248, 'add tilde rank8 -> spaced margin': 0.254, 'A spaced minus -> spaced margin (share removed)': 0.769, 'add spaced -> tilde margin': 0.262, 'add spaced top layer -> tilde margin': 0.066, 'add spaced rank1 -> tilde margin': 0.067, 'add spaced rank2 -> tilde margin': 0.205, 'add spaced rank4 -> tilde margin': 0.232, 'add spaced rank8 -> tilde margin': 0.254, 'add tilde -> tilde margin': 0.664, 'add tilde top layer -> tilde margin': 0.328, 'add tilde rank1 -> tilde margin': 0.358, 'add tilde rank2 -> tilde margin': 0.614, 'add tilde rank4 -> tilde margin': 0.634, 'add tilde rank8 -> tilde margin': 0.656, 'A tilde minus -> tilde margin (share removed)': 0.541}
+810m probabilities: {'B | p  ,': 2.15e-05, 'A spaced | p  ,': 0.432, 'add spaced | p  ,': 0.333, 'add spaced rank1 | p  ,': 0.0233, 'add tilde | p  ,': 0.000496, 'B | p  ~': 9e-08, 'A tilde | p  ~': 0.125, 'add tilde | p  ~': 0.00221, 'add tilde rank1 | p  ~': 2.79e-05, 'add spaced | p  ~': 4.46e-07}
+810m half-lives of the top layer's heads (tokens): [3.2, 292.0, 644.4, 263.0, 373.8, 147.5, 2.1, 492.8, 2.2, 176.9, 416.2, 2.6, 409.1, 1.5, 3.9, 1.3]
+810m R29_MODEL_DONE
+1.4b fold 0 passage 8 done
+1.4b fold 0 passage 9 done
+1.4b fold 0 passage 10 done
+1.4b fold 0 passage 11 done
+1.4b fold 0 passage 12 done
+1.4b fold 0 passage 13 done
+1.4b fold 0 passage 14 done
+1.4b fold 0 passage 15 done
+1.4b fold 1 passage 0 done
+1.4b fold 1 passage 1 done
+1.4b fold 1 passage 2 done
+1.4b fold 1 passage 3 done
+1.4b fold 1 passage 4 done
+1.4b fold 1 passage 5 done
+1.4b fold 1 passage 6 done
+1.4b fold 1 passage 7 done
+1.4b {"model": "1.4b", "mode": "explore", "n_items": 128, "top_layer": 17, "last_group": [15, 16, 17, 18], "identity_maxdiff": 0.218, "margin_A spaced": 5.4, "margin_B spaced": -11.1, "margin_A tilde": 0.757, "margin_B tilde": -15.3, "top_head": 14, "top_head_half_life": 221.0, "top_head_half_life_rank_in_layer": 8}
+1.4b share of the gap moved: {'add spaced -> spaced margin': 0.843, 'add spaced top layer -> spaced margin': 0.264, 'add spaced rank1 -> spaced margin': 0.519, 'add spaced rank2 -> spaced margin': 0.787, 'add spaced rank4 -> spaced margin': 0.828, 'add spaced rank8 -> spaced margin': 0.841, 'add tilde -> spaced margin': 0.122, 'add tilde top layer -> spaced margin': 0.043, 'add tilde rank1 -> spaced margin': 0.084, 'add tilde rank2 -> spaced margin': 0.095, 'add tilde rank4 -> spaced margin': 0.122, 'add tilde rank8 -> spaced margin': 0.12, 'A spaced minus -> spaced margin (share removed)': 0.834, 'add spaced -> tilde margin': 0.367, 'add spaced top layer -> tilde margin': 0.03, 'add spaced rank1 -> tilde margin': 0.154, 'add spaced rank2 -> tilde margin': 0.303, 'add spaced rank4 -> tilde margin': 0.345, 'add spaced rank8 -> tilde margin': 0.363, 'add tilde -> tilde margin': 0.708, 'add tilde top layer -> tilde margin': 0.037, 'add tilde rank1 -> tilde margin': 0.661, 'add tilde rank2 -> tilde margin': 0.687, 'add tilde rank4 -> tilde margin': 0.702, 'add tilde rank8 -> tilde margin': 0.705, 'A tilde minus -> tilde margin (share removed)': 0.608}
+1.4b probabilities: {'B | p  ,': 1.1e-05, 'A spaced | p  ,': 0.463, 'add spaced | p  ,': 0.393, 'add spaced rank1 | p  ,': 0.0536, 'add tilde | p  ,': 6.59e-05, 'B | p  ~': 3.21e-07, 'A tilde | p  ~': 0.275, 'add tilde | p  ~': 0.0157, 'add tilde rank1 | p  ~': 0.00942, 'add spaced | p  ~': 4.94e-06}
+1.4b half-lives of the top layer's heads (tokens): [282.2, 210.1, 268.3, 804.6, 247.7, 326.4, 2.9, 88.8, 1.0, 8.3, 3.1, 661.2, 0.3, 975.0, 220.8, 2.9]
+1.4b R29_MODEL_DONE
+qwen-2B fold 0 passage 8 done
+qwen-2B fold 0 passage 9 done
+qwen-2B fold 0 passage 10 done
+qwen-2B fold 0 passage 11 done
+qwen-2B fold 0 passage 12 done
+qwen-2B fold 0 passage 13 done
+qwen-2B fold 0 passage 14 done
+qwen-2B fold 0 passage 15 done
+qwen-2B fold 1 passage 0 done
+qwen-2B fold 1 passage 1 done
+qwen-2B fold 1 passage 2 done
+qwen-2B fold 1 passage 3 done
+qwen-2B fold 1 passage 4 done
+qwen-2B fold 1 passage 5 done
+qwen-2B fold 1 passage 6 done
+qwen-2B fold 1 passage 7 done
+qwen-2B {"model": "qwen-2B", "mode": "explore", "n_items": 128, "top_layer": 21, "last_group": [20, 21, 22], "identity_maxdiff": 0.222, "margin_A spaced": 5.61, "margin_B spaced": -10.2, "margin_A tilde": 4.33, "margin_B tilde": -14.8, "top_head": 15, "top_head_half_life": 464.0, "top_head_half_life_rank_in_layer": 3}
+qwen-2B share of the gap moved: {'add spaced -> spaced margin': 0.702, 'add spaced top layer -> spaced margin': 0.288, 'add spaced rank1 -> spaced margin': 0.285, 'add spaced rank2 -> spaced margin': 0.584, 'add spaced rank4 -> spaced margin': 0.693, 'add spaced rank8 -> spaced margin': 0.699, 'add tilde -> spaced margin': 0.159, 'add tilde top layer -> spaced margin': 0.037, 'add tilde rank1 -> spaced margin': 0.081, 'add tilde rank2 -> spaced margin': 0.142, 'add tilde rank4 -> spaced margin': 0.138, 'add tilde rank8 -> spaced margin': 0.149, 'A spaced minus -> spaced margin (share removed)': 0.585, 'add spaced -> tilde margin': 0.18, 'add spaced top layer -> tilde margin': 0.074, 'add spaced rank1 -> tilde margin': 0.057, 'add spaced rank2 -> tilde margin': 0.101, 'add spaced rank4 -> tilde margin': 0.173, 'add spaced rank8 -> tilde margin': 0.18, 'add tilde -> tilde margin': 0.246, 'add tilde top layer -> tilde margin': 0.047, 'add tilde rank1 -> tilde margin': 0.217, 'add tilde rank2 -> tilde margin': 0.232, 'add tilde rank4 -> tilde margin': 0.24, 'add tilde rank8 -> tilde margin': 0.241, 'A tilde minus -> tilde margin (share removed)': 0.331}
+qwen-2B probabilities: {'B | p  ,': 1.92e-05, 'A spaced | p  ,': 0.366, 'add spaced | p  ,': 0.218, 'add spaced rank1 | p  ,': 0.00174, 'add tilde | p  ,': 0.000221, 'B | p  ~': 2.17e-07, 'A tilde | p  ~': 0.358, 'add tilde | p  ~': 3.19e-05, 'add tilde rank1 | p  ~': 2.21e-05, 'add spaced | p  ~': 1.37e-06}
+qwen-2B half-lives of the top layer's heads (tokens): [10.6, 7.6, 670.7, 1.3, 335.0, 4.1, 218.8, 3.1, 39.6, 11.5, 6.1, 610.7, 79.4, 5.7, 3.5, 463.7]
+qwen-2B R29_MODEL_DONE
+2.7b fold 0 passage 8 done
+2.7b fold 0 passage 9 done
+2.7b fold 0 passage 10 done
+2.7b fold 0 passage 11 done
+2.7b fold 0 passage 12 done
+2.7b fold 0 passage 13 done
+2.7b fold 0 passage 14 done
+2.7b fold 0 passage 15 done
+2.7b fold 1 passage 0 done
+2.7b fold 1 passage 1 done
+2.7b fold 1 passage 2 done
+2.7b fold 1 passage 3 done
+2.7b fold 1 passage 4 done
+2.7b fold 1 passage 5 done
+2.7b fold 1 passage 6 done
+2.7b fold 1 passage 7 done
+2.7b {"model": "2.7b", "mode": "explore", "n_items": 128, "top_layer": 27, "last_group": [25, 26, 27, 28], "identity_maxdiff": 0.246, "margin_A spaced": 4.56, "margin_B spaced": -10.8, "margin_A tilde": 3.46, "margin_B tilde": -16.3, "top_head": 15, "top_head_half_life": 137.0, "top_head_half_life_rank_in_layer": 3}
+2.7b share of the gap moved: {'add spaced -> spaced margin': 0.502, 'add spaced top layer -> spaced margin': 0.137, 'add spaced rank1 -> spaced margin': 0.368, 'add spaced rank2 -> spaced margin': 0.456, 'add spaced rank4 -> spaced margin': 0.488, 'add spaced rank8 -> spaced margin': 0.497, 'add tilde -> spaced margin': 0.081, 'add tilde top layer -> spaced margin': 0.044, 'add tilde rank1 -> spaced margin': 0.002, 'add tilde rank2 -> spaced margin': 0.052, 'add tilde rank4 -> spaced margin': 0.082, 'add tilde rank8 -> spaced margin': 0.08, 'A spaced minus -> spaced margin (share removed)': 0.499, 'add spaced -> tilde margin': 0.079, 'add spaced top layer -> tilde margin': 0.032, 'add spaced rank1 -> tilde margin': 0.046, 'add spaced rank2 -> tilde margin': 0.057, 'add spaced rank4 -> tilde margin': 0.069, 'add spaced rank8 -> tilde margin': 0.074, 'add tilde -> tilde margin': 0.276, 'add tilde top layer -> tilde margin': 0.138, 'add tilde rank1 -> tilde margin': 0.217, 'add tilde rank2 -> tilde margin': 0.245, 'add tilde rank4 -> tilde margin': 0.271, 'add tilde rank8 -> tilde margin': 0.275, 'A tilde minus -> tilde margin (share removed)': 0.415}
+2.7b probabilities: {'B | p  ,': 1.99e-05, 'A spaced | p  ,': 0.487, 'add spaced | p  ,': 0.0458, 'add spaced rank1 | p  ,': 0.0125, 'add tilde | p  ,': 8.55e-05, 'B | p  ~': 8.9e-08, 'A tilde | p  ~': 0.285, 'add tilde | p  ~': 8.89e-05, 'add tilde rank1 | p  ~': 3.28e-05, 'add spaced | p  ~': 5.88e-07}
+2.7b half-lives of the top layer's heads (tokens): [0.7, 48.2, 34.4, 0.8, 29.4, 2.6, 149.2, 128.0, 2.7, 213.5, 8.6, 0.5, 0.6, 0.9, 24.8, 137.1]
+2.7b R29_MODEL_DONE
+ROUND29_explore_DONE

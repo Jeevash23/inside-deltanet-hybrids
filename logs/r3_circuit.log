@@ -1,0 +1,27 @@
+intact {'drop': 13.215, 'sd': 0.136}
+A|vconv_now_L0 {'drop': 12.577, 'sd': 0.141}
+A|vconv_now_L1 {'drop': 13.233, 'sd': 0.125}
+A|vconv_now_L2 {'drop': 13.075, 'sd': 0.137}
+A|vconv_now_L3 {'drop': 3.848, 'sd': 0.39}
+A|vconv_now_L5 {'drop': 13.293, 'sd': 0.131}
+A|vconv_now_L6 {'drop': 12.467, 'sd': 0.194}
+A|vconv_now_L7 {'drop': 13.237, 'sd': 0.137}
+A|vconv_now_L8 {'drop': 12.393, 'sd': 0.172}
+B|L3_keep_t-1 {'drop': 13.218, 'sd': 0.143}
+B|L3_keep_t-2 {'drop': 4.927, 'sd': 0.429}
+B|L3_keep_t-3 {'drop': 4.081, 'sd': 0.376}
+B|L3_keep_t-1,t-2 {'drop': 13.214, 'sd': 0.137}
+C|L3_head0 {'drop': 13.227, 'sd': 0.138}
+C|L3_head1 {'drop': 13.189, 'sd': 0.135}
+C|L3_head2 {'drop': 13.215, 'sd': 0.14}
+C|L3_head3 {'drop': 13.214, 'sd': 0.136}
+C|L3_head4 {'drop': 13.22, 'sd': 0.129}
+C|L3_head5 {'drop': 7.381, 'sd': 0.391}
+C|L3_head6 {'drop': 13.219, 'sd': 0.136}
+C|L3_head7 {'drop': 13.215, 'sd': 0.133}
+D|patch_L4_q_proj_only {'drop': 12.785, 'sd': 0.186}
+D|patch_L4_k_proj_only {'drop': 4.393, 'sd': 0.51}
+D|patch_L4_v_proj_only {'drop': 13.111, 'sd': 0.134}
+D|patch_L4_attn_gate_only {'drop': 13.188, 'sd': 0.136}
+E|intact {'L4H0': 0.04, 'L4H1': 0.133, 'L4H2': 0.727, 'L4H3': 0.977, 'L4H4': 0.046, 'L4H5': 0.694, 'L4H6': 0.083, 'L4H7': 0.006}
+E|L3_vconv_now {'L4H0': 0.009, 'L4H1': 0.014, 'L4H2': 0.005, 'L4H3': 0.005, 'L4H4': 0.016, 'L4H5': 0.009, 'L4H6': 0.011, 'L4H7': 0.002}

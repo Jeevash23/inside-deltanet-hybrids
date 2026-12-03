@@ -1,0 +1,17 @@
+n attentions 2 [torch.Size([8, 8, 128, 128]), torch.Size([8, 8, 128, 128])]
+L4H0 {'induction': 0.04, 'duplicate': 0.035, 'prev': 0.017, 'first': 0.039, 'self': 0.031}
+L4H1 {'induction': 0.133, 'duplicate': 0.021, 'prev': 0.013, 'first': 0.009, 'self': 0.021}
+L4H2 {'induction': 0.727, 'duplicate': 0.016, 'prev': 0.005, 'first': 0.012, 'self': 0.01}
+L4H3 {'induction': 0.977, 'duplicate': 0.002, 'prev': 0.0, 'first': 0.009, 'self': 0.001}
+L4H4 {'induction': 0.046, 'duplicate': 0.07, 'prev': 0.014, 'first': 0.005, 'self': 0.045}
+L4H5 {'induction': 0.694, 'duplicate': 0.016, 'prev': 0.008, 'first': 0.029, 'self': 0.023}
+L4H6 {'induction': 0.083, 'duplicate': 0.078, 'prev': 0.014, 'first': 0.007, 'self': 0.039}
+L4H7 {'induction': 0.006, 'duplicate': 0.559, 'prev': 0.002, 'first': 0.012, 'self': 0.333}
+L9H0 {'induction': 0.393, 'duplicate': 0.024, 'prev': 0.004, 'first': 0.004, 'self': 0.02}
+L9H1 {'induction': 0.083, 'duplicate': 0.035, 'prev': 0.014, 'first': 0.001, 'self': 0.212}
+L9H2 {'induction': 0.639, 'duplicate': 0.016, 'prev': 0.004, 'first': 0.004, 'self': 0.01}
+L9H3 {'induction': 0.553, 'duplicate': 0.014, 'prev': 0.013, 'first': 0.004, 'self': 0.022}
+L9H4 {'induction': 0.583, 'duplicate': 0.023, 'prev': 0.004, 'first': 0.004, 'self': 0.013}
+L9H5 {'induction': 0.469, 'duplicate': 0.022, 'prev': 0.004, 'first': 0.004, 'self': 0.012}
+L9H6 {'induction': 0.44, 'duplicate': 0.037, 'prev': 0.004, 'first': 0.004, 'self': 0.025}
+L9H7 {'induction': 0.326, 'duplicate': 0.021, 'prev': 0.004, 'first': 0.001, 'self': 0.019}

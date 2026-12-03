@@ -1,0 +1,33 @@
+r28 : if ST["mode"] == "patch":
+r29c: if ST["mode"] == "capture":
+
+r28 : """Character position of a sentence end such that the plain prefix has at least K tokens."""
+r29c: (no close line)
+
+r28 : cuts = [mm.end() for mm in re.finditer(r"[a-z]\.(?= [A-Z])", s) if mm.end() < 0.9 * len(s)]
+r29c: for c in reversed([mm.end() for mm in re.finditer(r"[a-z]\.(?= [A-Z])", s) if mm.end() < 0.9 * len(s)]):
+
+r28 : for c in reversed(cuts):
+r29c: for patched in (False, True):
+
+r28 : CUT = [cut(s) for s in P]
+r29c: (no close line)
+
+r28 : def prefix(pi, form):
+r29c: def capture(ids, want_g=False):
+
+r28 : f = {"plain": lambda s: s, "spaced": wikify, "tilde": tilde}[form]; return bos + enc(f(P[pi][:CUT[pi]]))[-(K - len(bos)):]
+r29c: FORMS = {"plain": lambda s: s, "spaced": wikify, "tilde": tilde}
+
+r28 : def capture(ids):
+r29c: def cut(s):
+
+r28 : cap = ST["cap"]; ST["mode"], ST["cap"] = None, {}; return cap
+r29c: cap, g = ST["cap"], ST["g"]; ST["mode"], ST["cap"], ST["g"] = None, {}, None
+
+r28 : """rows = [(prefix ids, C ids, own state dict, spec dict or None)]. None = truly unpatched. Returns log-probs after C, one row each."""
+r29c: """rows = [(prefix ids, C ids, own state dict, spec dict or None)]. None = truly unpatched. Returns log-probs after C, one per row."""
+
+r28 : if patched: ST["mode"] = "patch"; ST["init"] = {i: torch.cat([rows[n][3].get(i, rows[n][2][i]) for n in ix], 0).to("cuda") for i in GDN}
+r29c: if patched: ST["mode"] = "patch"; ST["init"] = {i: torch.cat([rows[n][3].get(i, rows[n][2][i]) for n in ix], 0).to("cuda") for i in rows[ix[0]][2]}
+

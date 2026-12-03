@@ -1,0 +1,7 @@
+{
+ "size": "2.7b",
+ "carrier": 18,
+ "key_head": 12,
+ "only_key_head_taps": 1.0024222491607553,
+ "no_taps": 0.3106462819978816
+}

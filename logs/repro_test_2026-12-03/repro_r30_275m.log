@@ -1,0 +1,21 @@
+275m passages up to 4 done
+275m passages up to 10 done
+275m passages up to 16 done
+275m passages up to 22 done
+275m A                            {'spaced': 62, 'ordinary': 1, 'share_spaced': 0.98, 'passages_mostly_spaced': 12, 'passages_with_punct': 12, 'margin_comma_first8': 0.55, 'margin_comma_last8': 0.98}
+275m B                            {'spaced': 0, 'ordinary': 65, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -5.98, 'margin_comma_last8': -5.58}
+275m B<-A last_group              {'spaced': 117, 'ordinary': 6, 'share_spaced': 0.95, 'passages_mostly_spaced': 11, 'passages_with_punct': 12, 'margin_comma_first8': -1.73, 'margin_comma_last8': 1.49}
+275m B<-cross last_group          {'spaced': 123, 'ordinary': 28, 'share_spaced': 0.81, 'passages_mostly_spaced': 9, 'passages_with_punct': 12, 'margin_comma_first8': -1.24, 'margin_comma_last8': 1.79}
+275m B<-cross_plain last_group    {'spaced': 0, 'ordinary': 77, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -5.61, 'margin_comma_last8': -5.56}
+275m A<-B last_group              {'spaced': 0, 'ordinary': 53, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -2.76, 'margin_comma_last8': -3.4}
+275m B+D last_group               {'spaced': 91, 'ordinary': 18, 'share_spaced': 0.83, 'passages_mostly_spaced': 9, 'passages_with_punct': 12, 'margin_comma_first8': -2.17, 'margin_comma_last8': 0.3}
+275m A-D last_group               {'spaced': 0, 'ordinary': 53, 'share_spaced': 0.0, 'passages_mostly_spaced': 0, 'passages_with_punct': 12, 'margin_comma_first8': -2.27, 'margin_comma_last8': -2.7}
+275m 'A' ' date is 4th March , 1889 .”\n\n“Very well ,” I said , “and I shall have to go back to business . I have a letter from Mr . Angel ,'
+275m 'B' ' date is 1870, and the signature is ‘Hosmer Angel.’ I have no doubt that the signature is genuine, but I cannot see how it can be. I have no doubt tha'
+275m 'B<-A last_group' ' signature is in the middle of the page , and the date is in the left hand corner , and the letter is in the right hand corner .”\n\n“Very well ,” I sai'
+275m 'B<-cross last_group' ' only thing I can say is that the captain of the steamer was a very good man, and that he was a very good man . . . .”\n\n“Very good man . . . .'
+275m 'B<-cross_plain last_group' ' only thing I can say is that the captain of the steamer was a very good man, and that he was a very good man. I am sure he was a very good man. I am'
+275m 'A<-B last_group' ' date is 4th April, 1880, and the signature is ‘Hosmer Angel.’”\n\n“Very well,” I said, “I will read it. It is a very simple'
+275m 'B+D last_group' ' date is 4th March, 1870. The signature is in the left hand , and the date is in the right hand , and the signature is in the left hand , and the date'
+275m 'A-D last_group' ' date is 4th April, 1889, and the signature is ‘Hosmer Angel’.”\n\n“Very well,” said Holmes. “I will read the description again, and then I'
+275m R30_MODEL_DONE

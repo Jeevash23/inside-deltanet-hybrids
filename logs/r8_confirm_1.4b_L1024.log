@@ -1,0 +1,5 @@
+1.4b 1024 carrier_vnow 0.129
+1.4b 1024 carrier_keep_t1 1.0
+1.4b 1024 carrier_no_memory 0.992
+1.4b 1024 patch_q_proj_only 0.996
+1.4b 1024 patch_k_proj_only 0.063

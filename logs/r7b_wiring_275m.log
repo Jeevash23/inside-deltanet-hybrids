@@ -1,0 +1,9 @@
+275m GDN0 v-conv removed -> {'attn4H3': 0.922, 'attn9H2': 0.566}
+275m GDN1 v-conv removed -> {'attn4H3': 0.981, 'attn9H2': 0.657}
+275m GDN2 v-conv removed -> {'attn4H3': 0.969, 'attn9H2': 0.542}
+275m GDN3 v-conv removed -> {'attn4H3': 0.005, 'attn9H2': 0.178}
+275m GDN5 v-conv removed -> {'attn4H3': 0.977, 'attn9H2': 0.573}
+275m GDN6 v-conv removed -> {'attn4H3': 0.977, 'attn9H2': 0.495}
+275m GDN7 v-conv removed -> {'attn4H3': 0.977, 'attn9H2': 0.675}
+275m GDN8 v-conv removed -> {'attn4H3': 0.977, 'attn9H2': 0.357}
+275m intact best {'attn4H3': 0.977, 'attn9H2': 0.639} ablate attn: {'frac_ablate_attn_L4': 0.225, 'frac_ablate_attn_L9': 0.807, 'frac_ablate_all_attn': 0.052}

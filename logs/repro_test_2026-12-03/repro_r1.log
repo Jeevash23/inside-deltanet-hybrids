@@ -1,0 +1,62 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+Loading weights:   0%|          | 0/192 [00:00<?, ?it/s]Loading weights:   1%|          | 1/192 [00:04<15:08,  4.76s/it]Loading weights:  21%|██▏       | 41/192 [00:05<00:13, 11.12it/s]Loading weights:  28%|██▊       | 54/192 [00:05<00:08, 15.53it/s]Loading weights:  33%|███▎      | 64/192 [00:05<00:06, 18.50it/s]Loading weights:  41%|████      | 78/192 [00:05<00:05, 21.27it/s]Loading weights:  45%|████▌     | 87/192 [00:06<00:04, 25.60it/s]Loading weights:  51%|█████     | 97/192 [00:06<00:03, 28.83it/s]Loading weights:  58%|█████▊    | 112/192 [00:06<00:02, 36.62it/s]Loading weights:  62%|██████▏   | 119/192 [00:06<00:01, 38.95it/s]Loading weights:  67%|██████▋   | 128/192 [00:06<00:01, 38.14it/s]Loading weights:  70%|██████▉   | 134/192 [00:07<00:01, 36.01it/s]Loading weights:  72%|███████▏  | 139/192 [00:07<00:01, 34.78it/s]Loading weights:  80%|███████▉  | 153/192 [00:07<00:01, 37.23it/s]Loading weights:  82%|████████▏ | 158/192 [00:07<00:01, 32.60it/s]Loading weights:  91%|█████████ | 174/192 [00:08<00:00, 42.15it/s]Loading weights:  94%|█████████▍| 181/192 [00:08<00:00, 39.45it/s]Loading weights: 100%|██████████| 192/192 [00:08<00:00, 23.19it/s]
+16 none {'first': 14.75, 'second': 0.947, 'drop': 13.803, 'drop_sd': 0.736}
+16 L0 {'first': 14.718, 'second': 1.82, 'drop': 12.898, 'drop_sd': 1.067}
+16 L1 {'first': 14.621, 'second': 1.384, 'drop': 13.237, 'drop_sd': 0.691}
+16 L2 {'first': 14.709, 'second': 1.181, 'drop': 13.527, 'drop_sd': 0.838}
+16 L3 {'first': 14.818, 'second': 4.497, 'drop': 10.321, 'drop_sd': 0.751}
+16 L4 {'first': 14.616, 'second': 4.094, 'drop': 10.522, 'drop_sd': 0.741}
+16 L5 {'first': 14.86, 'second': 1.352, 'drop': 13.508, 'drop_sd': 0.7}
+16 L6 {'first': 14.755, 'second': 0.917, 'drop': 13.838, 'drop_sd': 0.664}
+16 L7 {'first': 14.571, 'second': 0.962, 'drop': 13.609, 'drop_sd': 0.711}
+16 L8 {'first': 14.924, 'second': 1.572, 'drop': 13.352, 'drop_sd': 0.91}
+16 L9 {'first': 15.03, 'second': 4.196, 'drop': 10.834, 'drop_sd': 0.832}
+16 attn4+9 {'first': 15.014, 'second': 11.222, 'drop': 3.792, 'drop_sd': 0.808}
+64 none {'first': 13.874, 'second': 0.429, 'drop': 13.445, 'drop_sd': 0.251}
+64 L0 {'first': 14.17, 'second': 0.673, 'drop': 13.497, 'drop_sd': 0.363}
+64 L1 {'first': 13.928, 'second': 0.52, 'drop': 13.408, 'drop_sd': 0.405}
+64 L2 {'first': 14.202, 'second': 0.505, 'drop': 13.697, 'drop_sd': 0.356}
+64 L3 {'first': 14.103, 'second': 6.595, 'drop': 7.508, 'drop_sd': 0.627}
+64 L4 {'first': 13.867, 'second': 7.066, 'drop': 6.801, 'drop_sd': 0.606}
+64 L5 {'first': 14.045, 'second': 0.668, 'drop': 13.377, 'drop_sd': 0.233}
+64 L6 {'first': 13.872, 'second': 0.524, 'drop': 13.348, 'drop_sd': 0.25}
+64 L7 {'first': 13.828, 'second': 0.525, 'drop': 13.302, 'drop_sd': 0.264}
+64 L8 {'first': 14.029, 'second': 1.005, 'drop': 13.024, 'drop_sd': 0.309}
+64 L9 {'first': 14.063, 'second': 3.483, 'drop': 10.58, 'drop_sd': 0.329}
+64 attn4+9 {'first': 14.136, 'second': 12.72, 'drop': 1.417, 'drop_sd': 0.25}
+256 none {'first': 13.49, 'second': 0.275, 'drop': 13.215, 'drop_sd': 0.136}
+256 L0 {'first': 13.676, 'second': 0.354, 'drop': 13.322, 'drop_sd': 0.141}
+256 L1 {'first': 13.593, 'second': 0.31, 'drop': 13.283, 'drop_sd': 0.153}
+256 L2 {'first': 13.789, 'second': 0.3, 'drop': 13.489, 'drop_sd': 0.142}
+256 L3 {'first': 13.761, 'second': 9.195, 'drop': 4.566, 'drop_sd': 0.421}
+256 L4 {'first': 13.538, 'second': 10.58, 'drop': 2.958, 'drop_sd': 0.279}
+256 L5 {'first': 13.73, 'second': 0.43, 'drop': 13.3, 'drop_sd': 0.131}
+256 L6 {'first': 13.488, 'second': 0.318, 'drop': 13.171, 'drop_sd': 0.145}
+256 L7 {'first': 13.496, 'second': 0.36, 'drop': 13.135, 'drop_sd': 0.13}
+256 L8 {'first': 13.693, 'second': 1.168, 'drop': 12.526, 'drop_sd': 0.225}
+256 L9 {'first': 13.667, 'second': 2.961, 'drop': 10.706, 'drop_sd': 0.174}
+256 attn4+9 {'first': 13.794, 'second': 13.105, 'drop': 0.69, 'drop_sd': 0.114}
+1024 none {'first': 13.285, 'second': 0.256, 'drop': 13.029, 'drop_sd': 0.06}
+1024 L0 {'first': 13.441, 'second': 0.287, 'drop': 13.155, 'drop_sd': 0.037}
+1024 L1 {'first': 13.404, 'second': 0.296, 'drop': 13.108, 'drop_sd': 0.072}
+1024 L2 {'first': 13.649, 'second': 0.274, 'drop': 13.375, 'drop_sd': 0.077}
+1024 L3 {'first': 13.545, 'second': 10.518, 'drop': 3.027, 'drop_sd': 0.636}
+1024 L4 {'first': 13.408, 'second': 12.552, 'drop': 0.856, 'drop_sd': 0.176}
+1024 L5 {'first': 13.487, 'second': 0.466, 'drop': 13.021, 'drop_sd': 0.074}
+1024 L6 {'first': 13.267, 'second': 0.275, 'drop': 12.992, 'drop_sd': 0.053}
+1024 L7 {'first': 13.314, 'second': 0.347, 'drop': 12.967, 'drop_sd': 0.056}
+1024 L8 {'first': 13.599, 'second': 1.261, 'drop': 12.338, 'drop_sd': 0.239}
+1024 L9 {'first': 13.486, 'second': 2.713, 'drop': 10.772, 'drop_sd': 0.075}
+1024 attn4+9 {'first': 13.727, 'second': 13.51, 'drop': 0.218, 'drop_sd': 0.063}
+nat none 3.159
+nat L0 3.654
+nat L1 3.39
+nat L2 3.411
+nat L3 3.293
+nat L4 3.25
+nat L5 3.232
+nat L6 3.262
+nat L7 3.332
+nat L8 3.486
+nat L9 3.28
+nat attn4+9 3.476

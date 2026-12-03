@@ -1,0 +1,124 @@
+
+== r31 2.7b: 192 rows, 16 passages, items per passage [12], same-novel pairs []
+   pairs [(0, 4), (1, 5), (2, 6), (3, 7), (4, 8), (5, 9), (6, 10), (7, 11), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 192; smallest passage gap 10.83, mean gap 14.14; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 1.11e-16; identity share 0.0000, identity maxdiff 0.366
+   writing: passages per cond {'A': 8, 'B': 8, 'B<-A last1': 8, 'B<-A last2': 8, 'B<-A all_gdn': 8, 'B<-cross last2': 8, 'B<-cross all_gdn': 8, 'B<-cross_plain all_gdn': 8, 'A<-B last2': 8, 'A<-B all_gdn': 8} lengths [40] passages [0, 2, 4, 6, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   r31 pieces with a mark not at the start: 0 []  ordinary-counted marks that follow a token ending in a space: 0
+
+== r32 275m: 130 rows, 13 passages, items per passage [10], same-novel pairs []
+   pairs [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 130; smallest passage gap 5.00, mean gap 10.11; passages with gap < 1: []
+   [open] items with A-B gap <= 0: 0 of 78; smallest passage gap 5.63, mean gap 10.45; passages with gap < 1: []
+   [apos] items with A-B gap <= 0: 0 of 52; smallest passage gap 4.06, mean gap 9.60; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 2.22e-16; identity share -0.0000, identity maxdiff 0.000
+   writing: passages per cond {'A': 6, 'B': 6, 'B<-A last_group': 6, 'B<-A all_gdn': 6, 'B<-cross last_group': 6, 'B<-cross_straight last_group': 6, 'A<-B last_group': 6, 'A<-B all_gdn': 6} lengths [40] passages [0, 2, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   B                              curly [0, 0, 0, 0, 0, 0] straight [1, 5, 1, 1, 7, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 4, 0]
+   B<-A last_group                curly [1, 9, 1, 1, 5, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 2, 0]
+   A<-B last_group                curly [0, 0, 0, 0, 0, 0] straight [1, 5, 1, 1, 7, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 4, 0]
+   B<-cross_straight last_group   curly [0, 0, 0, 0, 0, 0] straight [4, 2, 1, 2, 1, 1]  of which apostrophes inside words (straight) [2, 0, 0, 0, 0, 0]
+   A                              curly [3, 9, 1, 1, 5, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+
+== r32 450m: 130 rows, 13 passages, items per passage [10], same-novel pairs []
+   pairs [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 130; smallest passage gap 7.99, mean gap 11.04; passages with gap < 1: []
+   [open] items with A-B gap <= 0: 0 of 78; smallest passage gap 8.49, mean gap 11.65; passages with gap < 1: []
+   [apos] items with A-B gap <= 0: 0 of 52; smallest passage gap 7.25, mean gap 10.14; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 3.33e-16; identity share 0.0000, identity maxdiff 0.000
+   writing: passages per cond {'A': 6, 'B': 6, 'B<-A last_group': 6, 'B<-A all_gdn': 6, 'B<-cross last_group': 6, 'B<-cross_straight last_group': 6, 'A<-B last_group': 6, 'A<-B all_gdn': 6} lengths [40] passages [0, 2, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   B                              curly [0, 0, 0, 0, 0, 0] straight [4, 3, 1, 3, 3, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   B<-A last_group                curly [0, 3, 1, 3, 3, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   A<-B last_group                curly [0, 0, 0, 0, 0, 0] straight [7, 3, 1, 7, 4, 2]  of which apostrophes inside words (straight) [2, 0, 0, 0, 0, 0]
+   B<-cross_straight last_group   curly [0, 0, 0, 0, 0, 0] straight [3, 3, 1, 2, 5, 2]  of which apostrophes inside words (straight) [1, 0, 0, 0, 0, 0]
+   A                              curly [0, 3, 3, 3, 7, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+
+== r32 810m: 130 rows, 13 passages, items per passage [10], same-novel pairs []
+   pairs [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 130; smallest passage gap 7.94, mean gap 11.35; passages with gap < 1: []
+   [open] items with A-B gap <= 0: 0 of 78; smallest passage gap 8.12, mean gap 11.71; passages with gap < 1: []
+   [apos] items with A-B gap <= 0: 0 of 52; smallest passage gap 6.84, mean gap 10.80; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 2.22e-16; identity share -0.0002, identity maxdiff 0.267
+   writing: passages per cond {'A': 6, 'B': 6, 'B<-A last_group': 6, 'B<-A all_gdn': 6, 'B<-cross last_group': 6, 'B<-cross_straight last_group': 6, 'A<-B last_group': 6, 'A<-B all_gdn': 6} lengths [40] passages [0, 2, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   B                              curly [0, 0, 0, 0, 0, 0] straight [1, 2, 1, 4, 1, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   B<-A last_group                curly [1, 3, 1, 6, 1, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   A<-B last_group                curly [0, 0, 0, 0, 0, 0] straight [1, 3, 3, 4, 1, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   B<-cross_straight last_group   curly [0, 0, 0, 0, 0, 0] straight [4, 3, 5, 8, 4, 1]  of which apostrophes inside words (straight) [2, 0, 0, 0, 0, 0]
+   A                              curly [1, 3, 1, 10, 1, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+
+== r32 1.4b: 130 rows, 13 passages, items per passage [10], same-novel pairs []
+   pairs [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 130; smallest passage gap 10.14, mean gap 12.40; passages with gap < 1: []
+   [open] items with A-B gap <= 0: 0 of 78; smallest passage gap 10.79, mean gap 13.28; passages with gap < 1: []
+   [apos] items with A-B gap <= 0: 0 of 52; smallest passage gap 6.63, mean gap 11.08; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 4.44e-16; identity share 0.0006, identity maxdiff 0.305
+   writing: passages per cond {'A': 6, 'B': 6, 'B<-A last_group': 6, 'B<-A all_gdn': 6, 'B<-cross last_group': 6, 'B<-cross_straight last_group': 6, 'A<-B last_group': 6, 'A<-B all_gdn': 6} lengths [40] passages [0, 2, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   B                              curly [0, 0, 0, 0, 0, 0] straight [4, 3, 3, 4, 2, 2]  of which apostrophes inside words (straight) [2, 0, 0, 0, 0, 0]
+   B<-A last_group                curly [2, 7, 2, 7, 2, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [1, 0, 0, 0, 0, 0]
+   A<-B last_group                curly [0, 0, 0, 0, 0, 0] straight [2, 3, 2, 4, 2, 1]  of which apostrophes inside words (straight) [1, 0, 0, 0, 0, 0]
+   B<-cross_straight last_group   curly [0, 0, 0, 0, 0, 0] straight [11, 3, 2, 7, 2, 2]  of which apostrophes inside words (straight) [4, 0, 0, 0, 0, 0]
+   A                              curly [2, 7, 3, 4, 5, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [1, 0, 0, 0, 0, 0]
+
+== r32 2.7b: 130 rows, 13 passages, items per passage [10], same-novel pairs []
+   pairs [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 130; smallest passage gap 9.85, mean gap 12.14; passages with gap < 1: []
+   [open] items with A-B gap <= 0: 0 of 78; smallest passage gap 8.83, mean gap 12.93; passages with gap < 1: []
+   [apos] items with A-B gap <= 0: 0 of 52; smallest passage gap 7.34, mean gap 10.95; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 3.33e-16; identity share -0.0009, identity maxdiff 0.359
+   writing: passages per cond {'A': 6, 'B': 6, 'B<-A last_group': 6, 'B<-A all_gdn': 6, 'B<-cross last_group': 6, 'B<-cross_straight last_group': 6, 'A<-B last_group': 6, 'A<-B all_gdn': 6} lengths [40] passages [0, 2, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   B                              curly [0, 0, 0, 0, 0, 0] straight [5, 5, 0, 3, 2, 0]  of which apostrophes inside words (straight) [3, 0, 0, 0, 1, 0]
+   B<-A last_group                curly [4, 3, 0, 5, 9, 0] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [2, 0, 0, 0, 0, 0]
+   A<-B last_group                curly [0, 0, 0, 0, 0, 0] straight [12, 4, 0, 3, 7, 0]  of which apostrophes inside words (straight) [5, 0, 0, 0, 1, 0]
+   B<-cross_straight last_group   curly [0, 0, 0, 0, 0, 0] straight [10, 3, 0, 1, 2, 0]  of which apostrophes inside words (straight) [3, 0, 0, 0, 1, 0]
+   A                              curly [5, 3, 0, 4, 2, 0] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+
+== r32 qwen-0.8B: 130 rows, 13 passages, items per passage [10], same-novel pairs []
+   pairs [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 130; smallest passage gap 8.33, mean gap 10.48; passages with gap < 1: []
+   [open] items with A-B gap <= 0: 0 of 78; smallest passage gap 8.93, mean gap 10.78; passages with gap < 1: []
+   [apos] items with A-B gap <= 0: 0 of 52; smallest passage gap 5.96, mean gap 10.02; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 3.33e-16; identity share -0.0000, identity maxdiff 0.000
+   writing: passages per cond {'A': 6, 'B': 6, 'B<-A last_group': 6, 'B<-A all_gdn': 6, 'B<-cross last_group': 6, 'B<-cross_straight last_group': 6, 'A<-B last_group': 6, 'A<-B all_gdn': 6} lengths [40] passages [0, 2, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   B                              curly [0, 0, 0, 0, 0, 0] straight [0, 5, 3, 1, 5, 3]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 1]
+   B<-A last_group                curly [1, 3, 3, 1, 4, 3] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 1]
+   A<-B last_group                curly [0, 0, 0, 0, 0, 0] straight [0, 3, 2, 7, 1, 3]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 1]
+   B<-cross_straight last_group   curly [0, 0, 0, 0, 0, 0] straight [1, 3, 1, 4, 7, 3]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 1]
+   A                              curly [9, 3, 3, 9, 3, 3] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [4, 0, 0, 0, 0, 1]
+
+== r32 qwen-2B: 130 rows, 13 passages, items per passage [10], same-novel pairs []
+   pairs [(0, 5), (1, 5), (2, 8), (3, 8), (5, 9), (8, 12), (9, 13), (10, 14), (11, 15), (12, 0), (13, 1), (14, 2), (15, 3)]
+   [all] items with A-B gap <= 0: 0 of 130; smallest passage gap 8.89, mean gap 11.08; passages with gap < 1: []
+   [open] items with A-B gap <= 0: 0 of 78; smallest passage gap 9.46, mean gap 11.49; passages with gap < 1: []
+   [apos] items with A-B gap <= 0: 0 of 52; smallest passage gap 6.17, mean gap 10.47; passages with gap < 1: []
+   shares recomputed: largest difference from saved / from per-passage form 3.33e-16; identity share 0.0008, identity maxdiff 0.319
+   writing: passages per cond {'A': 6, 'B': 6, 'B<-A last_group': 6, 'B<-A all_gdn': 6, 'B<-cross last_group': 6, 'B<-cross_straight last_group': 6, 'A<-B last_group': 6, 'A<-B all_gdn': 6} lengths [40] passages [0, 2, 8, 10, 12, 14]
+   mark counts recomputed, mismatches: 0
+   B                              curly [0, 0, 0, 0, 0, 0] straight [3, 3, 2, 4, 7, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   B<-A last_group                curly [2, 6, 2, 8, 7, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   A<-B last_group                curly [0, 0, 0, 0, 0, 0] straight [3, 3, 2, 4, 7, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   B<-cross_straight last_group   curly [0, 0, 0, 0, 0, 0] straight [2, 6, 2, 4, 5, 2]  of which apostrophes inside words (straight) [0, 0, 0, 0, 0, 0]
+   A                              curly [8, 8, 2, 8, 5, 2] straight [0, 0, 0, 0, 0, 0]  of which apostrophes inside words (straight) [5, 0, 0, 0, 0, 0]
+
+== judge dry run on explore files (same code, paths switched, nothing written)
+W1 HELD  {"last2": 0.809, "last2_lo": 0.795, "last1": 0.514, "last1_hi": 0.541}
+W2 HELD  {"last2": 0.809, "all_gdn": 0.842}
+W3 HELD  {"cross": 0.852, "cross_plain": -0.001, "all_but_last2": 0.004}
+W4 HELD  {"p_last2": 0.263, "p_A": 0.347, "p_B": 0.0}
+W5 FAILED  {"mostly_spaced": {"A": 8, "B": 0, "B<-A last1": 0, "B<-A last2": 7, "B<-A all_gdn": 8, "B<-cross last2": 8, "B<-cross all_gdn": 8, "B<-cross_plain all_gdn": 0, "A<-B last2": 0, "A<-B all_gdn": 0}, "marks": {"A": [38, 0], "B": [0, 36], "B<-A last1": [0, 34], "B<-A last2": [33, 6], "B<-A all_gdn": [31, 3], "B<-cross last2": [34, 1], "B<-cross all_gdn": [31, 3], "B<-cross_plain all_gdn": [0, 34], "A<-B last2": [0, 37], "A<-B all_gdn": [0, 34]}, "passages": 8}
+W6 FAILED  {"share": 0.768, "mostly_ordinary": 8}
+Q1 HELD in 7 of 7 {"by_model": {"275m": [0.833, 13, 13], "450m": [0.898, 13, 13], "810m": [0.775, 13, 13], "1.4b": [0.905, 13, 13], "2.7b": [0.93, 13, 13], "qwen-0.8B": [0.884, 13, 13], "qwen-2B": [0.86, 13, 13]}}
+Q2 HELD in 7 of 7 {"by_model": {"275m": 0.831, "450m": 0.907, "810m": 0.8, "1.4b": 0.902, "2.7b": 0.929, "qwen-0.8B": 0.867, "qwen-2B": 0.853}}
+Q3 HELD in 7 of 7 {"by_model": {"275m": [0.003, 0.002], "450m": [0.004, 0.0], "810m": [-0.01, 0.001], "1.4b": [0.002, 0.004], "2.7b": [-0.01, -0.001], "qwen-0.8B": [-0.005, 0.0], "qwen-2B": [-0.017, 0.002]}}
+Q4 HELD in 7 of 7 {"by_model": {"275m": [0.579, 0.603, 0.015], "450m": [0.594, 0.604, 0.004], "810m": [0.54, 0.582, 0.006], "1.4b": [0.579, 0.599, 0.003], "2.7b": [0.612, 0.619, 0.003], "qwen-0.8B": [0.531, 0.546, 0.004], "qwen-2B": [0.513, 0.543, 0.002]}}
+Q5 HELD in 7 of 7 {"by_model": {"275m": 0.836, "450m": 0.951, "810m": 0.754, "1.4b": 0.861, "2.7b": 0.902, "qwen-0.8B": 0.852, "qwen-2B": 0.848}}
+Q6 HELD in 7 of 7 {"by_model": {"275m": [0.797, 0.891], "450m": [0.882, 0.927], "810m": [0.705, 0.888], "1.4b": [0.911, 0.895], "2.7b": [0.925, 0.938], "qwen-0.8B": [0.877, 0.895], "qwen-2B": [0.844, 0.887]}}
+Q7 HELD in 7 of 7 {"by_model": {"275m": {"A": [21, 0, 6, 0], "B": [0, 17, 0, 6], "B<-A last_group": [19, 0, 6, 0], "B<-A all_gdn": [19, 0, 6, 0], "B<-cross last_group": [13, 0, 6, 0], "B<-cross_straight last_group": [0, 11, 0, 6], "A<-B last_group": [0, 17, 0, 6], "A<-B all_gdn": [0, 19, 0, 6]}, "450m": {"A": [18, 0, 5, 0], "B": [0, 16, 0, 6], "B<-A last_group": [12, 0, 5, 0], "B<-A all_gdn": [13, 0, 5, 0], "B<-cross last_group": [18, 0, 6, 0], "B<-cross_straight last_group": [0, 16, 0, 6], "A<-B last_group": [0, 24, 0, 6], "A<-B all_gdn": [0, 16, 0, 6]}, "810m": {"A": [18, 0, 6, 0], "B": [0, 11, 0, 6], "B<-A last_group": [14, 0, 6, 0], "B<-A all_gdn": [22, 0, 6, 0], "B<-cross last_group": [26, 0, 6, 0], "B<-cross_straight last_group": [0, 25, 0, 6], "A<-B last_group": [0, 14, 0, 6], "A<-B all_gdn": [0, 16, 0, 6]}, "1.4b": {"A": [23, 0, 6, 0], "B": [0, 18, 0, 6], "B<-A last_group": [22, 0, 6, 0], "B<-A al
+Q8 HELD  {"quotes_last_group_2.7b": 0.93, "spaced_last_group_2.7b": 0.514}
+identity max diff {'r31 2.7b': 0.366, '275m': 0.0, '450m': 0.0, '810m': 0.267, '1.4b': 0.305, '2.7b': 0.359, 'qwen-0.8B': 0.0, 'qwen-2B': 0.319}
+identity share {'r31 2.7b': 0.0, '275m': -0.0, '450m': 0.0, '810m': -0.0, '1.4b': 0.001, '2.7b': -0.001, 'qwen-0.8B': -0.0, 'qwen-2B': 0.001}

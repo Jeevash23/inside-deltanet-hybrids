@@ -1,0 +1,26 @@
+64 none {'drop': 13.445, 'sd': 0.251, 'second': 0.429}
+64 conv_now_qkv {'drop': 8.035, 'sd': 0.737, 'second': 6.085}
+64 conv_now_q {'drop': 13.43, 'sd': 0.256, 'second': 0.444}
+64 conv_now_k {'drop': 13.377, 'sd': 0.295, 'second': 0.475}
+64 conv_now_v {'drop': 7.316, 'sd': 0.723, 'second': 6.757}
+64 no_memory {'drop': 13.289, 'sd': 0.329, 'second': 0.671}
+64 no_memory+conv_now_qkv {'drop': 7.241, 'sd': 0.589, 'second': 6.938}
+1024 none {'drop': 13.029, 'sd': 0.06, 'second': 0.256}
+1024 conv_now_qkv {'drop': 1.745, 'sd': 0.275, 'second': 11.861}
+1024 conv_now_q {'drop': 13.036, 'sd': 0.054, 'second': 0.267}
+1024 conv_now_k {'drop': 12.998, 'sd': 0.1, 'second': 0.3}
+1024 conv_now_v {'drop': 1.879, 'sd': 0.21, 'second': 11.624}
+1024 no_memory {'drop': 13.07, 'sd': 0.098, 'second': 0.33}
+1024 no_memory+conv_now_qkv {'drop': 1.787, 'sd': 0.286, 'second': 11.929}
+nat none 3.159
+nat conv_now_qkv 3.425
+nat conv_now_q 3.16
+nat conv_now_k 3.218
+nat conv_now_v 3.425
+nat no_memory 3.277
+nat no_memory+conv_now_qkv 3.602
+Traceback (most recent call last):
+  File "./src/r2_layer3.py", line 42, in <module>
+    A = out.attentions[i].float()  # [B, H, T, T]
+        ~~~~~~~~~~~~~~^^^
+IndexError: tuple index out of range
